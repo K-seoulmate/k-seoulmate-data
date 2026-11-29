@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:47:06.559Z",
+ "updated": "2026-11-29T16:47:25.728Z",
  "poll": {
   "q": "Team danse ou team voix ? 🎤",
   "o": [
@@ -93,6 +93,71 @@
  ],
  "posts": [
   {
+   "id": "n93",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "MEOMURU",
+   "title": "Inkigayo : le projet IA MEOMURU décroche sa 1re victoire 🏆",
+   "at": "2026-11-29T16:14:22+01:00",
+   "c": "#38bdf8",
+   "txt": "Sur Inkigayo ce dimanche 29 novembre, le projet IA MEOMURU remporte sa première victoire avec « The Adult I Dreamed Of ». TXT, ENHYPEN et Nayeon figuraient aussi parmi les performances de l'émission.",
+   "url": "https://www.soompi.com/article/1891824wpp/watch-ai-project-meomuru-takes-1st-win-for-the-adult-i-dreamed-of-on-inkigayo-performances-by-txt-enhypen-nayeon-and-more",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/11/30000447/MEOMURU-Inkigayo.jpg"
+  },
+  {
+   "id": "n94",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "NMIXX",
+   "title": "NMIXX : le concert de clôture retardé par un souci technique, JYP s'excuse 🙏",
+   "at": "2026-11-29T05:38:00+01:00",
+   "c": "#fb7185",
+   "txt": "Lors de la 2e soirée du concert « EPISODE 1: ZERO FRONTIER » à Incheon le 28 novembre, une panne d'équipement de scène a retardé le début d'environ 30 minutes. D'après JYP, le show a été mis en pause pour une inspection de sécurité urgente avant de reprendre, et une vérification technique complète va suivre.",
+   "url": "https://www.soompi.com/article/1891662wpp/jyp-apologizes-for-nmixx-concert-delay-caused-by-stage-equipment-malfunction",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/11/29143749/NMIXX.jpeg"
+  },
+  {
+   "id": "n95",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "IVE",
+   "title": "IVE présentera le single « Renegade » à l'ouverture des PUBG UNITED 2026 🎮",
+   "at": "2026-11-29T06:42:00+01:00",
+   "c": "#a78bfa",
+   "txt": "PUBG a annoncé le 28 novembre qu'IVE se produira lors du 1er jour des Grand Finals PUBG UNITED 2026, à Istanbul à partir du 11 décembre. Le groupe y dévoilera « Renegade », un single du projet musical THE SQUAD, prévu le 2 décembre.",
+   "url": "https://www.soompi.com/article/1891661wpp/ive-to-perform-at-pubg-united-2026-opening-ceremony",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/11/29154126/IVE-PUBG.jpeg"
+  },
+  {
+   "id": "n96",
+   "kind": "news",
+   "vtype": "K-drama",
+   "artist": "100 Days of Deception",
+   "title": "« 100 Days of Deception » : finale ce soir, premières images du final 🎬",
+   "at": "2026-11-29T08:58:53+01:00",
+   "c": "#fbbf24",
+   "txt": "tvN diffuse ce 29 novembre à 21 h 10 (heure de Séoul) le final de « 100 Days of Deception ». De nouvelles images dévoilent la scène clé à la gare de Gyeongseong, où Lee Ga Kyeong joue l'interprète anglaise lors d'un discours.",
+   "url": "https://www.soompi.com/article/1891701wpp/kim-you-jung-takes-park-jinyoungs-place-by-jin-sun-kyus-side-in-100-days-of-deception-finale",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/11/29165507/100-Days-of-Deception-9.jpg"
+  },
+  {
+   "id": "rc-20261129",
+   "kind": "news",
+   "vtype": "Récap",
+   "artist": "K-Seoulmate",
+   "title": "La semaine K-pop en 5 infos 🗓️",
+   "at": "2026-11-29T18:00:00+01:00",
+   "c": "#a78bfa",
+   "txt": "• Jeudi 26 nov : une tournée mondiale de TWICE en 2027 est évoquée par une prévision d'iM Securities, sans confirmation de JYP.\n• Vendredi 27 nov : aespa sort une version anglaise de « KISS N TELL ».\n• Vendredi 27 nov : TXT décroche une 2e victoire pour « Angel Bite » à Music Bank.\n• Vendredi 27 nov : ENHYPEN sera en tête d'affiche du festival Mad Cool, à Madrid, le 9 juillet 2027.\n• Samedi 28 nov : PLEDIS annonce que le contrat de Hwang Minhyun (NU'EST) prendra fin le 14 décembre.",
+   "url": "https://www.soompi.com/article/1891101wpp/enhypen-to-headline-mad-cool-2027-in-madrid",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/11/27091454/ENHYPEN.jpeg"
+  },
+  {
    "id": "n76",
    "kind": "news",
    "vtype": "Actu",
@@ -130,18 +195,6 @@
    "url": "https://inmusicblog.com/k-pop/rose-rosie-4-billion-spotify-streams-record/",
    "src": "InMusicBlog",
    "img": "https://inmusicblog.com/wp-content/uploads/2026/06/img_0452.jpg"
-  },
-  {
-   "id": "v36",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "1VERSE",
-   "title": "1VERSE sort « Dancing in the Rain » en pré-sortie ☔",
-   "at": "2026-11-24T12:00:00+09:00",
-   "c": "#22c3ee",
-   "txt": "Avant son 1er EP « UNCHARTED » (9 décembre), 1VERSE dévoile le single « Dancing in the Rain ». À écouter dès maintenant !",
-   "url": "https://www.youtube.com/results?search_query=1VERSE+Dancing+in+the+Rain",
-   "src": "Recherche YouTube"
   },
   {
    "id": "a26",
@@ -264,18 +317,6 @@
    "src": "KpopOfficial"
   },
   {
-   "id": "n71",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "KATSEYE",
-   "title": "KATSEYE ajoute 5 dates à sa tournée mondiale « The Wildworld Tour » 🌍",
-   "at": "2026-11-24T12:00:00+09:00",
-   "c": "#ff6fb5",
-   "txt": "Après des premières dates complètes, le groupe annonce cinq concerts supplémentaires en Asie et en Océanie, à Manille, en Australie et en Nouvelle-Zélande. La tournée passe ainsi à 16 shows. De quoi réjouir les fans qui n'avaient pas pu avoir de places ✨",
-   "url": "https://www.koreajoongangdaily.com/entertainment/katseye-adds-five-asia-and-oceania-dates-to-soldout-world-tour/12987652",
-   "src": "Korea JoongAng Daily"
-  },
-  {
    "id": "v39",
    "kind": "video",
    "vtype": "Single",
@@ -378,42 +419,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/11/26151711/2026-gda-1st-lineup.jpg"
   },
   {
-   "id": "n81",
-   "kind": "news",
-   "vtype": "Tournée",
-   "artist": "TAEMIN (SHINee)",
-   "title": "TAEMIN ajoute sept étapes en Asie à sa tournée « Liminal » ✈️",
-   "at": "2026-11-27T12:00:00+09:00",
-   "c": "#a78bfa",
-   "txt": "Taemin rallonge sa tournée mondiale « Liminal » avec de nouvelles dates début 2027, notamment à Singapour, Macao, Taïwan, en Australie, en Thaïlande et en Malaisie.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/taemin-adds-seven-tour-stops-in-asia-to-liminal-world-tournbsp/12994672",
-   "src": "Korea JoongAng Daily"
-  },
-  {
-   "id": "n82",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "CORTIS",
-   "title": "CORTIS : un photo album de 568 pages avec des clichés d'avant les débuts 📸",
-   "at": "2026-11-27T12:00:00+09:00",
-   "c": "#34d399",
-   "txt": "Le groupe sortira le 11 décembre un photo album intitulé « Smelling Like a Teen », rempli de photos inédites d'avant leur débuts. Un cadeau pour les fans qui fêtent bientôt la première année de leur fandom.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/cortis-to-release-photo-album-filled-with-neverbeforeseen-predebut-photos-on-dec-11/12994598",
-   "src": "Korea JoongAng Daily"
-  },
-  {
-   "id": "n83",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "TWICE (Nayeon)",
-   "title": "Nayeon : un pop-up tout mignon pour le single « BABY ANGEL » 🐰",
-   "at": "2026-11-26T12:00:00+09:00",
-   "c": "#f9a8d4",
-   "txt": "Pour accompagner son single « BABY ANGEL », Nayeon (TWICE) s'associe à Esther Bunny le temps d'un pop-up à Séoul. De quoi plaire aux fans qui aiment les univers kawaii.",
-   "url": "https://www.koreaherald.com/article/10950186",
-   "src": "Korea Herald"
-  },
-  {
    "id": "v44",
    "kind": "video",
    "vtype": "Single",
@@ -513,54 +518,6 @@
    "url": "https://kpop-france.com/twice-tournee-2027/",
    "src": "Kpop France",
    "img": "https://kpop-france.com/wp-content/uploads/2026/11/twice-tournee-2027-concert.webp"
-  },
-  {
-   "id": "n89",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "AB6IX (Jeon Woong)",
-   "title": "Jeon Woong (AB6IX) se lance en solo avec le single « Rewind » 🎤",
-   "at": "2026-11-27T12:00:00+09:00",
-   "c": "#f472b6",
-   "txt": "Membre d’AB6IX, Jeon Woong prépare ses débuts en solo avec un single intitulé « Rewind », selon Korea JoongAng Daily. Les fans de la bande vont découvrir un nouveau visage de lui en tant que chanteur en solo.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/ab6ixs-jeon-woong-to-make-solo-debut-with-single-rewind/12994416",
-   "src": "Korea JoongAng Daily"
-  },
-  {
-   "id": "n90",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Hyolyn",
-   "title": "Hyolyn prépare un single de Noël « My Santa » et un pop-up à Séoul 🎄",
-   "at": "2026-11-27T12:00:00+09:00",
-   "c": "#fb7185",
-   "txt": "Hyolyn sortira un single de Noël intitulé « My Santa » et ouvrira aussi un pop-up à Séoul pour accompagner la sortie, d’après Korea JoongAng Daily. De quoi se mettre dans l’ambiance des fêtes avant l’heure !",
-   "url": "https://www.koreajoongangdaily.com/entertainment/hyolyn-to-release-christmas-single-my-santa-host-seoul-popup/12994393",
-   "src": "Korea JoongAng Daily"
-  },
-  {
-   "id": "n91",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Mnet x Bandai Namco",
-   "title": "Mnet et Bandai Namco lancent un télé-crochet pour un boys band virtuel 🤖",
-   "at": "2026-11-27T12:00:00+09:00",
-   "c": "#60a5fa",
-   "txt": "Mnet s’associe à Bandai Namco pour créer une émission de survie destinée à former un boys band virtuel de K-pop, rapporte Korea JoongAng Daily. Un format inédit qui mélange univers numérique et casting musical.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/mnet-bandai-namco-to-launch-survival-show-for-virtual-kpop-boy-band/12994185",
-   "src": "Korea JoongAng Daily"
-  },
-  {
-   "id": "n92",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS",
-   "title": "BTS en tête du nouveau classement Melon qui réunit Corée, Japon et Chine 📊",
-   "at": "2026-11-26T12:00:00+09:00",
-   "c": "#a78bfa",
-   "txt": "Melon a lancé un classement combiné couvrant la Corée, le Japon et la Chine, et BTS y domine, selon Korea JoongAng Daily.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/bts-dominates-melons-new-combined-kpop-chart-across-korea-japan-and-china/12992283",
-   "src": "Korea JoongAng Daily"
   }
  ],
  "dramas": [
