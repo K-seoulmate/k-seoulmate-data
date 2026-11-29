@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-28T16:47:30.116Z",
+ "updated": "2026-11-29T04:48:12.463Z",
  "poll": {
-  "q": "Ton week-end K-pop idéal ? 🎶",
+  "q": "Team danse ou team voix ? 🎤",
   "o": [
-   "Concert ou fanmeeting 🎤",
-   "Soirée danse entre fans 💃",
-   "Marathon de MV 📺",
-   "K-drama sous la couette 🛋️"
+   "Team danse 💃",
+   "Team voix 🎶",
+   "Team rap 🔥",
+   "Team visuel ✨"
   ]
  },
  "events": [
@@ -130,56 +130,6 @@
    "url": "https://inmusicblog.com/k-pop/rose-rosie-4-billion-spotify-streams-record/",
    "src": "InMusicBlog",
    "img": "https://inmusicblog.com/wp-content/uploads/2026/06/img_0452.jpg"
-  },
-  {
-   "id": "v37",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "CL",
-   "title": "CL revient en solo avec le single « ICONIC » 🖤",
-   "at": "2026-11-20T18:00:00+09:00",
-   "c": "#ff2d87",
-   "txt": "CL signe son grand retour solo après cinq ans avec le single digital « ICONIC », sorti le 20 novembre à 18 h (heure de Séoul), sa première sortie depuis son arrivée chez The Black Label. Retrouve le titre et son univers visuel sur YouTube ✨",
-   "url": "https://www.youtube.com/results?search_query=CL+ICONIC+MV",
-   "src": "Recherche YouTube",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/11/17/news-p.v1.20261117.9e1f0c7d528649f29a8b7411f057674b_P1.png"
-  },
-  {
-   "id": "v33",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "WENDY (Red Velvet)",
-   "title": "WENDY est de retour avec « Before Sunrise » 🌅",
-   "at": "2026-11-23T18:00:00+09:00",
-   "c": "#ff8fb1",
-   "txt": "Wendy de Red Velvet sort son 4e mini-album « Gleam Hour », porté par le titre « Before Sunrise ». Direction YouTube pour découvrir le MV ! 🎧",
-   "url": "https://www.youtube.com/results?search_query=WENDY+Before+Sunrise+MV",
-   "src": "Recherche YouTube"
-  },
-  {
-   "id": "v34",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "NAYEON (TWICE)",
-   "title": "NAYEON dévoile « BABY ANGEL » 😇",
-   "at": "2026-11-20T14:00:00+09:00",
-   "c": "#ff4fa3",
-   "txt": "Nayeon de TWICE revient en solo avec le single album « NA-sty » et son titre « BABY ANGEL ». Le MV est à retrouver sur YouTube.",
-   "url": "https://www.youtube.com/results?search_query=NAYEON+BABY+ANGEL+MV",
-   "src": "Recherche YouTube"
-  },
-  {
-   "id": "v35",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "ENHYPEN",
-   "title": "ENHYPEN : le MV de « I Want You » est là 🖤",
-   "at": "2026-11-20T18:00:00+09:00",
-   "c": "#7a5cff",
-   "txt": "Le single spin-off « THE SIN : PARALLEL WORLD » clôt la série « THE SIN », 3e comeback de l'année pour ENHYPEN. Le titre : « I Want You ».",
-   "url": "https://www.youtube.com/results?search_query=ENHYPEN+I+Want+You+MV",
-   "src": "Recherche YouTube",
-   "img": "https://newsimg.koreatimes.co.kr/2026/11/09/bde8e0ae-ee46-4cf0-920e-7ad925d18f06.jpg"
   },
   {
    "id": "v36",
@@ -336,42 +286,6 @@
    "c": "#ff6fb5",
    "txt": "Après des premières dates complètes, le groupe annonce cinq concerts supplémentaires en Asie et en Océanie, à Manille, en Australie et en Nouvelle-Zélande. La tournée passe ainsi à 16 shows. De quoi réjouir les fans qui n'avaient pas pu avoir de places ✨",
    "url": "https://www.koreajoongangdaily.com/entertainment/katseye-adds-five-asia-and-oceania-dates-to-soldout-world-tour/12987652",
-   "src": "Korea JoongAng Daily"
-  },
-  {
-   "id": "n72",
-   "kind": "news",
-   "vtype": "Record",
-   "artist": "TOMORROW X TOGETHER",
-   "title": "TXT signe un 15e n°1 d'affilée à l'Oricon au Japon 🏆",
-   "at": "2026-11-24T12:00:00+09:00",
-   "c": "#5ac8fa",
-   "txt": "Le 9e mini-album « Perfect Storm » entre directement en tête du classement hebdomadaire d'albums de l'Oricon. C'est un 15e n°1 consécutif, ce qui prolonge le record du groupe pour un artiste international. Bravo aux MOA 💙",
-   "url": "https://www.koreajoongangdaily.com/entertainment/tomorrow-x-together-extends-oricon-record-with-15th-consecutive-no-1-album/12987825",
-   "src": "Korea JoongAng Daily"
-  },
-  {
-   "id": "n73",
-   "kind": "news",
-   "vtype": "Duo",
-   "artist": "SEVENTEEN (Jeonghan)",
-   "title": "Jeonghan (SEVENTEEN) sort un duo avec Ryosuke Yamada le 14 décembre 🎶",
-   "at": "2026-11-24T12:00:00+09:00",
-   "c": "#9b8cff",
-   "txt": "Le duo avec le chanteur japonais Ryosuke Yamada sort le 14 décembre. Les deux artistes sont aussi annoncés au grand festival musical de fin d'année de Fuji TV, le 9 décembre.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/seventeens-jeonghan-to-release-duet-with-japanese-singer-ryosuke-yamada-on-dec-14/12987716",
-   "src": "Korea JoongAng Daily"
-  },
-  {
-   "id": "n74",
-   "kind": "news",
-   "vtype": "Concert",
-   "artist": "RBW Family",
-   "title": "RBW prépare un « Family Concert » à Taipei le 13 février 2027 🎤",
-   "at": "2026-11-24T12:00:00+09:00",
-   "c": "#ffb703",
-   "txt": "Solar et Moonbyul de MAMAMOO ainsi que Oh My Girl sont annoncées pour ce premier concert « famille » de l'agence depuis trois ans, prévu à Taïwan.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/rbw-gathers-mamamoos-solar-and-moonbyul-oh-my-girl-first-family-concert-in-three-years/12988103",
    "src": "Korea JoongAng Daily"
   },
   {
@@ -547,6 +461,71 @@
    "txt": "Kim Jiwoong de ZEROBASEONE sortira son premier EP solo, « Noise in Blue », le 14 décembre.",
    "url": "https://www.koreaherald.com/article/10948880",
    "src": "Korea Herald"
+  },
+  {
+   "id": "n84",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "ILLIT",
+   "title": "ILLIT : Moka reprend peu à peu ses activités, l'agence donne des nouvelles 💗",
+   "at": "2026-11-28T16:34:46+09:00",
+   "c": "#f472b6",
+   "txt": "BELIFT LAB a indiqué que Moka reprendra ses activités progressivement, en commençant par celles qu'elle peut assumer sans se surmener, après son message aux fans sur Weverse le 27 novembre. L'agence précise que sa participation aux activités individuelles pourra ne pas être confirmée à l'avance. Plein de bonnes ondes pour elle !",
+   "url": "https://www.soompi.com/article/1891535wpp/belift-lab-shares-update-on-illits-mokas-return-to-activities",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/11/28163243/Moka.jpg"
+  },
+  {
+   "id": "n85",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "ITZY",
+   "title": "ITZY : Chaeryeong souffre de la grippe, trois fan signs sont reportées 🤧",
+   "at": "2026-11-28T13:49:10+09:00",
+   "c": "#fb7185",
+   "txt": "JYP Entertainment a annoncé le 27 novembre que Chaeryeong avait reçu un diagnostic de grippe A le matin même. Trois fan signs prévues les 27, 28 et 29 novembre sont décalées aux 18, 26 et 27 décembre. On lui souhaite un prompt rétablissement !",
+   "url": "https://www.soompi.com/article/1891512wpp/itzys-chaeryeong-postpones-schedule-after-falling-ill",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/11/28134758/Chaeryeong.jpeg"
+  },
+  {
+   "id": "n86",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Hwang Minhyun",
+   "title": "Hwang Minhyun (NU'EST) quittera PLEDIS après près de 15 ans 🎤",
+   "at": "2026-11-28T13:18:51+09:00",
+   "c": "#60a5fa",
+   "txt": "PLEDIS Entertainment a annoncé le 28 novembre que le contrat exclusif de Hwang Minhyun prendra fin le 14 décembre, les deux parties ayant décidé de ne pas le renouveler. L'agence précise qu'il terminera ses activités prévues avant son départ. Il avait débuté avec NU'EST en 2012, puis rejoint Wanna One et poursuivi une carrière d'acteur.",
+   "url": "https://www.soompi.com/article/1891502wpp/hwang-minhyun-to-leave-pledis-after-nearly-15-years",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/11/28131740/Hwang-Minhyun.jpg"
+  },
+  {
+   "id": "n87",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Stray Kids (Hyunjin)",
+   "title": "Hyunjin (Stray Kids) en égérie de la campagne hiver 2026 de Guess 🧥",
+   "at": "2026-11-28T11:45:32+01:00",
+   "c": "#facc15",
+   "txt": "Hyunjin pose pour la campagne d'hiver 2026 de Guess dans un look rétro inspiré du grunge des années 90, dont les photos ont été dévoilées le 18 novembre. Ambassadeur mondial de la marque depuis mars 2026, il a aussi son pop-up au Lotte World Mall de Séoul. Les STAY sont aux anges !",
+   "url": "https://kpop-france.com/hyunjin-guess-campagne-hiver-2026/",
+   "src": "Kpop France",
+   "img": "https://kpop-france.com/wp-content/uploads/2026/11/hyunjin-guess-campagne-hiver-2026.webp"
+  },
+  {
+   "id": "n88",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "TWICE",
+   "title": "TWICE : une tournée mondiale en 2027 évoquée, la France au programme ? 🇫🇷",
+   "at": "2026-11-26T18:00:00+01:00",
+   "c": "#fb923c",
+   "txt": "Selon une prévision d'iM Securities sur JYP Entertainment, une tournée mondiale de TWICE pourrait avoir lieu au 3e ou 4e trimestre 2027. Ce n'est pas une annonce officielle : JYP n'a rien confirmé, et une étape en France reste pour l'instant une simple hypothèse.",
+   "url": "https://kpop-france.com/twice-tournee-2027/",
+   "src": "Kpop France",
+   "img": "https://kpop-france.com/wp-content/uploads/2026/11/twice-tournee-2027-concert.webp"
   }
  ],
  "dramas": [
