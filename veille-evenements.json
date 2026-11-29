@@ -19,6 +19,31 @@
    "cle": "https://www.44dansestudio.com/stages-intensifs-k-pop/|Stage intensif K-pop (week-end)|2027-03-06",
    "statut": "propose",
    "vu": "2026-11-28"
+  },
+  {
+   "cle": "https://www.kpopisforcoolkids.com/event-details/ive-5th-anniversary-2-au-3-decembre-2026|IVE 5th Anniversary – fan-event au Kick Café|2026-12-02",
+   "statut": "propose",
+   "vu": "2026-11-29"
+  },
+  {
+   "cle": "https://www.kpopisforcoolkids.com/event-details/sunghoon-niki-birthdays-5-au-6-decembre-2026|SUNGHOON & NIKI (ENHYPEN) – Birthdays au Kick Café|2026-12-05",
+   "statut": "propose",
+   "vu": "2026-11-29"
+  },
+  {
+   "cle": "https://www.kpopisforcoolkids.com/event-details/newbeat-1er-idol-barista-a-paris-lundi-14-decembre-2026|NEWBEAT – 1er idol barista à Paris|2026-12-14",
+   "statut": "propose",
+   "vu": "2026-11-29"
+  },
+  {
+   "cle": "https://altselection.ouest-france.fr/seventeen-enhypen-txt-illit-hybe-ouvre-une-boutique-a-paris-juste-avant-noel/|Holiday House : pop-up HYBE MUSIC GROUP à la Fnac Ternes|2026-12-17",
+   "statut": "propose",
+   "vu": "2026-11-29"
+  },
+  {
+   "cle": "https://www.coree-culture.org/?lang=fr|K-Zone – espace K-lifestyle au Centre Culturel Coréen|2026-12-01",
+   "statut": "propose",
+   "vu": "2026-11-29"
   }
  ],
  "candidats": [
@@ -71,6 +96,67 @@
    "price": "115 à 130 €",
    "desc": "Deux jours de chorés K-pop avec Daniel Park et Sovann, 8h de cours sur le week-end des 6 et 7 mars 2027. Tous niveaux, dès 12 ans.",
    "url": "https://www.44dansestudio.com/stages-intensifs-k-pop/"
+  },
+  {
+   "id": "v-20261129-1",
+   "city": "Paris",
+   "by": "Kick Café",
+   "title": "IVE 5th Anniversary – fan-event au Kick Café",
+   "type": "cafe",
+   "date": "2026-12-02",
+   "time": "11:00",
+   "venue": "Kick Café, 12 rue d'Alexandrie, Paris 2e",
+   "desc": "Deux jours pour fêter les 5 ans d'IVE entre fans dans un café K-pop parisien : déco, goodies et ambiance anniversaire, les 2 et 3 décembre de 11h à 19h !",
+   "url": "https://www.kpopisforcoolkids.com/event-details/ive-5th-anniversary-2-au-3-decembre-2026"
+  },
+  {
+   "id": "v-20261129-2",
+   "city": "Paris",
+   "by": "Kick Café",
+   "title": "SUNGHOON & NIKI (ENHYPEN) – Birthdays au Kick Café",
+   "type": "cafe",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "venue": "Kick Café, 12 rue d'Alexandrie, Paris 2e",
+   "desc": "Les anniversaires de Sunghoon et Niki d'ENHYPEN fêtés entre Engenes au Kick Café, les 5 et 6 décembre de 11h à 19h. Viens célébrer tes bias !",
+   "url": "https://www.kpopisforcoolkids.com/event-details/sunghoon-niki-birthdays-5-au-6-decembre-2026"
+  },
+  {
+   "id": "v-20261129-3",
+   "city": "Paris",
+   "by": "Kick Café, Q:U Entertainment, BEAT Interactive",
+   "title": "NEWBEAT – 1er idol barista à Paris",
+   "type": "cafe",
+   "date": "2026-12-14",
+   "time": "14:30",
+   "venue": "Kick Café, 12 rue d'Alexandrie, Paris 2e",
+   "price": "35 € + 0,88 € de frais",
+   "desc": "Les NEWBEAT deviennent baristas le temps d'une session ! Boisson incluse et set de 7 photocards. Deux sessions (14h30 et 15h30), 40 places max, pièce d'identité demandée.",
+   "url": "https://www.kpopisforcoolkids.com/event-details/newbeat-1er-idol-barista-a-paris-lundi-14-decembre-2026"
+  },
+  {
+   "id": "v-20261129-4",
+   "city": "Paris",
+   "by": "HYBE (avec Dreamus Company)",
+   "title": "Holiday House : pop-up HYBE MUSIC GROUP à la Fnac Ternes",
+   "type": "popup",
+   "date": "2026-12-17",
+   "venue": "Fnac Paris-Ternes, 26-30 avenue des Ternes, Paris 17e",
+   "desc": "Pop-up Season's Greetings 2027 de HYBE avec SEVENTEEN, TXT, ENHYPEN, LE SSERAFIM, ILLIT, CORTIS… Paris est la seule étape européenne ! Du 17 décembre au 7 janvier.",
+   "url": "https://altselection.ouest-france.fr/seventeen-enhypen-txt-illit-hybe-ouvre-une-boutique-a-paris-juste-avant-noel/"
+  },
+  {
+   "id": "v-20261129-5",
+   "city": "Paris",
+   "by": "Centre Culturel Coréen",
+   "title": "K-Zone – espace K-lifestyle au Centre Culturel Coréen",
+   "type": "conv",
+   "date": "2026-12-01",
+   "time": "12:00",
+   "venue": "Centre Culturel Coréen, 20 rue La Boétie, Paris 8e",
+   "price": "Gratuit",
+   "desc": "Un nouvel espace dédié au mode de vie coréen avec café et douceurs offertes (200 par jour, selon stocks). Jusqu'au 5 décembre, fermé le dimanche.",
+   "url": "https://www.coree-culture.org/?lang=fr"
   }
  ]
 }
