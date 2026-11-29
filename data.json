@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:48:12.463Z",
+ "updated": "2026-11-29T09:47:06.559Z",
  "poll": {
   "q": "Team danse ou team voix ? 🎤",
   "o": [
@@ -155,19 +155,6 @@
    "url": "https://www.koreaherald.com/article/10939050",
    "src": "The Korea Herald",
    "img": "https://wimg.heraldcorp.com/news/cms/2026/11/16/news-p.v1.20261116.532438c13f8a40a896b042eafa53f412_P1.jpg"
-  },
-  {
-   "id": "n49",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "ILLIT",
-   "title": "ILLIT : l'agence ralentit les activités pour laisser les membres se reposer 🤍",
-   "at": "2026-11-19T17:20:00+09:00",
-   "c": "#ff9bd0",
-   "txt": "L'agence Belift Lab a indiqué que trois membres sont passées par l'hôpital pour de la fièvre et des courbatures, avec une consigne de repos, et que deux membres soignent une blessure à la cheville. Les passages en émissions musicales de la semaine suivante pour le 5e mini-album « Break Even » sont réduits. Le groupe reste prévu aux MAMA Awards, avec une participation qui peut évoluer selon la forme des membres le jour J. Beaucoup de fans leur envoient des messages de soutien 💕",
-   "url": "https://www.koreaherald.com/article/10943077",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/11/19/news-p.v1.20261119.41b8deed675d4bd3963c463826d99420_P1.jpg"
   },
   {
    "id": "c5",
@@ -526,6 +513,54 @@
    "url": "https://kpop-france.com/twice-tournee-2027/",
    "src": "Kpop France",
    "img": "https://kpop-france.com/wp-content/uploads/2026/11/twice-tournee-2027-concert.webp"
+  },
+  {
+   "id": "n89",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "AB6IX (Jeon Woong)",
+   "title": "Jeon Woong (AB6IX) se lance en solo avec le single « Rewind » 🎤",
+   "at": "2026-11-27T12:00:00+09:00",
+   "c": "#f472b6",
+   "txt": "Membre d’AB6IX, Jeon Woong prépare ses débuts en solo avec un single intitulé « Rewind », selon Korea JoongAng Daily. Les fans de la bande vont découvrir un nouveau visage de lui en tant que chanteur en solo.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/ab6ixs-jeon-woong-to-make-solo-debut-with-single-rewind/12994416",
+   "src": "Korea JoongAng Daily"
+  },
+  {
+   "id": "n90",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Hyolyn",
+   "title": "Hyolyn prépare un single de Noël « My Santa » et un pop-up à Séoul 🎄",
+   "at": "2026-11-27T12:00:00+09:00",
+   "c": "#fb7185",
+   "txt": "Hyolyn sortira un single de Noël intitulé « My Santa » et ouvrira aussi un pop-up à Séoul pour accompagner la sortie, d’après Korea JoongAng Daily. De quoi se mettre dans l’ambiance des fêtes avant l’heure !",
+   "url": "https://www.koreajoongangdaily.com/entertainment/hyolyn-to-release-christmas-single-my-santa-host-seoul-popup/12994393",
+   "src": "Korea JoongAng Daily"
+  },
+  {
+   "id": "n91",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Mnet x Bandai Namco",
+   "title": "Mnet et Bandai Namco lancent un télé-crochet pour un boys band virtuel 🤖",
+   "at": "2026-11-27T12:00:00+09:00",
+   "c": "#60a5fa",
+   "txt": "Mnet s’associe à Bandai Namco pour créer une émission de survie destinée à former un boys band virtuel de K-pop, rapporte Korea JoongAng Daily. Un format inédit qui mélange univers numérique et casting musical.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/mnet-bandai-namco-to-launch-survival-show-for-virtual-kpop-boy-band/12994185",
+   "src": "Korea JoongAng Daily"
+  },
+  {
+   "id": "n92",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS",
+   "title": "BTS en tête du nouveau classement Melon qui réunit Corée, Japon et Chine 📊",
+   "at": "2026-11-26T12:00:00+09:00",
+   "c": "#a78bfa",
+   "txt": "Melon a lancé un classement combiné couvrant la Corée, le Japon et la Chine, et BTS y domine, selon Korea JoongAng Daily.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/bts-dominates-melons-new-combined-kpop-chart-across-korea-japan-and-china/12992283",
+   "src": "Korea JoongAng Daily"
   }
  ],
  "dramas": [
