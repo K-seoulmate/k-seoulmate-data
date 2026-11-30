@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:41:48.688Z",
+ "updated": "2026-11-30T16:47:21.324Z",
  "poll": {
   "q": "Quelle sortie du 30 novembre t'attire le plus ? 🎧",
   "o": [
@@ -92,6 +92,18 @@
   }
  ],
  "posts": [
+  {
+   "id": "n101",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ATEEZ, Stray Kids, TXT, ILLIT",
+   "title": "Billboard World Albums : ATEEZ, Stray Kids, TXT, ILLIT et d'autres dominent le classement 📊",
+   "at": "2026-11-30T10:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Le nouveau classement Billboard World Albums est tombé et la K-pop y occupe les premières places : ATEEZ, Stray Kids, LNGSHOT, XLOV, TXT, Chaeryeong (ITZY), P1Harmony et ILLIT figurent parmi les artistes en tête. Un beau coup de projecteur pour les groupes de la 4e et de la 5e génération ! 🎧",
+   "url": "https://www.soompi.com/article/1891836wpp/ateez-stray-kids-lngshot-xlov-txt-chaeryeong-p1harmony-illit-and-more-sweep-top-spots-on-billboard-world-albums-chart",
+   "src": "Soompi"
+  },
   {
    "id": "n93",
    "kind": "news",
