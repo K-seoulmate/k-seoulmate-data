@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T16:47:25.728Z",
+ "updated": "2026-11-30T04:47:45.975Z",
  "poll": {
-  "q": "Team danse ou team voix ? 🎤",
+  "q": "Quelle sortie du 30 novembre t'attire le plus ? 🎧",
   "o": [
-   "Team danse 💃",
-   "Team voix 🎶",
-   "Team rap 🔥",
-   "Team visuel ✨"
+   "TAEYEON · Unspecial 💿",
+   "RIIZE x PLAVE · Lowkey 🤝",
+   "AKMU · The Guest 🎄",
+   "EXO-KASE · Waking Up The City 🌆"
   ]
  },
  "events": [
@@ -197,19 +197,6 @@
    "img": "https://inmusicblog.com/wp-content/uploads/2026/06/img_0452.jpg"
   },
   {
-   "id": "a26",
-   "kind": "soon",
-   "vtype": "Single",
-   "artist": "RIIZE x PLAVE",
-   "title": "RIIZE et PLAVE s'unissent sur le single « Lowkey » le 30 novembre 🤝",
-   "at": "2026-11-30T12:00:00+09:00",
-   "c": "#f59e0b",
-   "txt": "SM Entertainment et Vlast annoncent la sortie de « Lowkey » le 30 novembre à midi (heure de Séoul), avec son MV. Les 11 membres chantent sur ce titre house aux touches UK garage, dont les paroles sont signées Kenzie.",
-   "url": "https://www.koreaherald.com/article/10939050",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/11/16/news-p.v1.20261116.532438c13f8a40a896b042eafa53f412_P1.jpg"
-  },
-  {
    "id": "c5",
    "kind": "live",
    "vtype": "Concert",
@@ -232,18 +219,6 @@
    "txt": "La tournée « BLOOD SAGA » passe par Paris La Défense Arena, à Nanterre 🦇 Heure à confirmer.",
    "url": "https://www.parisladefense.com/en/news/events/enhyphen-concert-paris-defense-arena-saturday-february-27-2027",
    "src": "Paris La Défense"
-  },
-  {
-   "id": "a17",
-   "kind": "soon",
-   "vtype": "Comeback",
-   "artist": "TAEYEON",
-   "title": "TAEYEON prépare son 4e album complet « Unspecial » 💿",
-   "at": "2026-11-30T18:00:00+09:00",
-   "c": "#7b6cf6",
-   "txt": "Sortie annoncée le 30 novembre à 18 h, heure de Séoul (10 h à Paris).",
-   "url": "https://kpopofficial.com/kpop-comeback-schedule-november-2026/",
-   "src": "kpopofficial.com"
   },
   {
    "id": "c7",
@@ -317,30 +292,6 @@
    "src": "KpopOfficial"
   },
   {
-   "id": "v39",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "KISS OF LIFE",
-   "title": "KISS OF LIFE dévoile « Greedy », son premier single d'hiver ❄️",
-   "at": "2026-11-25T18:00:00+09:00",
-   "c": "#ff4d8d",
-   "txt": "Le single d'hiver « Greedy » était annoncé pour le 25 novembre à 18 h heure de Séoul, après un teaser animé au style rétro. Direction YouTube pour le découvrir 💋",
-   "url": "https://www.youtube.com/results?search_query=KISS+OF+LIFE+Greedy+MV",
-   "src": "Recherche YouTube"
-  },
-  {
-   "id": "v40",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "izna",
-   "title": "izna fête ses 2 ans avec « IWALY » (« Let It Remain as Love ») 💌",
-   "at": "2026-11-25T18:00:00+09:00",
-   "c": "#a78bfa",
-   "txt": "Pour le 2e anniversaire de leurs débuts, les izna dévoilent le single digital spécial « IWALY », titre de leur campagne anniversaire. Direction YouTube pour le retrouver ✨",
-   "url": "https://www.youtube.com/results?search_query=izna+IWALY+MV",
-   "src": "Recherche YouTube"
-  },
-  {
    "id": "v41",
    "kind": "video",
    "vtype": "MV",
@@ -365,58 +316,6 @@
    "url": "https://www.youtube.com/results?search_query=TAEYEON+Unspecial+MV+teaser",
    "src": "Recherche YouTube",
    "img": "https://cdn.topstarnews.net/news/photo/202611/16287583_2101056_2225_crop.jpg"
-  },
-  {
-   "id": "n77",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "TOMORROW X TOGETHER",
-   "title": "TXT décroche une 2e victoire pour « Angel Bite » à Music Bank 🏆",
-   "at": "2026-11-27T20:13:06+09:00",
-   "c": "#38bdf8",
-   "txt": "Après Show Champion, TXT remporte un 2e trophée d'émission musicale avec « Angel Bite » sur Music Bank. Le groupe l'emporte avec 9 898 points, devant « BABY ANGEL » de Nayeon. ENHYPEN et Nayeon étaient aussi sur scène ce soir-là.",
-   "url": "https://www.soompi.com/article/1891451wpp/watch-txt-takes-2nd-win-for-angel-bite-on-music-bank-performances-by-nayeon-enhypen-and-more",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/11/27195823/txt-music-bank-2.jpg"
-  },
-  {
-   "id": "n78",
-   "kind": "news",
-   "vtype": "Concert",
-   "artist": "ENHYPEN",
-   "title": "ENHYPEN en tête d'affiche du festival Mad Cool 2027 à Madrid 🎸",
-   "at": "2026-11-27T09:16:06+09:00",
-   "c": "#f472b6",
-   "txt": "Le festival Mad Cool se tiendra du 7 au 10 juillet 2027 à Madrid, et ENHYPEN y jouera le 3e jour, le 9 juillet. Une belle occasion pour les fans européens de voir le groupe sur scène !",
-   "url": "https://www.soompi.com/article/1891101wpp/enhypen-to-headline-mad-cool-2027-in-madrid",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/11/27091454/ENHYPEN.jpeg"
-  },
-  {
-   "id": "n79",
-   "kind": "news",
-   "vtype": "Tournée",
-   "artist": "SUPER JUNIOR-D&E",
-   "title": "SUPER JUNIOR-D&E annonce sa tournée 2027 « D&ESTIVAL: THE 15/15 » 🎤",
-   "at": "2026-11-27T12:19:02+09:00",
-   "c": "#60a5fa",
-   "txt": "Le duo lance sa tournée à Incheon les 9 et 10 janvier 2027, puis enchaîne avec Taipei, Yokohama, Bangkok, Macao, Kobe, Kaohsiung et Hong Kong.",
-   "url": "https://www.soompi.com/article/1891251wpp/super-junior-de-announces-2027-live-tour-destival-the-15-15",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/11/27121633/dE-1.jpeg"
-  },
-  {
-   "id": "n80",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Golden Disc Awards",
-   "title": "Golden Disc Awards : premier line-up d'artistes dévoilé pour Hanoï 🏆",
-   "at": "2026-11-26T15:17:31+09:00",
-   "c": "#fbbf24",
-   "txt": "La 41e cérémonie des Golden Disc Awards dévoile ses premiers artistes sur scène. Le grand show aura lieu les 9 et 10 janvier 2027 à Hanoï, au Vietnam.",
-   "url": "https://www.soompi.com/article/1891014wpp/41st-golden-disc-awards-announces-1st-artist-lineup",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/11/26151711/2026-gda-1st-lineup.jpg"
   },
   {
    "id": "v44",
@@ -518,6 +417,97 @@
    "url": "https://kpop-france.com/twice-tournee-2027/",
    "src": "Kpop France",
    "img": "https://kpop-france.com/wp-content/uploads/2026/11/twice-tournee-2027-concert.webp"
+  },
+  {
+   "id": "v45",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "RIIZE x PLAVE",
+   "title": "RIIZE x PLAVE : le MV de « Lowkey » est sorti 🤝",
+   "at": "2026-11-30T12:00:00+09:00",
+   "c": "#22d3ee",
+   "txt": "Première collab pour RIIZE et le groupe virtuel PLAVE : « Lowkey » est dispo avec son MV depuis midi à Séoul. Un titre dance aux synthés inspirés du UK garage, avec une grosse basse. Dans le MV, les deux groupes atterrissent dans un monde inconnu avant de danser ensemble !",
+   "url": "https://www.youtube.com/results?search_query=RIIZE+PLAVE+Lowkey+MV",
+   "src": "Recherche YouTube",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/11/30/news-p.v1.20261130.b2dc639485f04d04bbeff335ed074134_P1.jpg"
+  },
+  {
+   "id": "v46",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "TAEYEON",
+   "title": "TAEYEON : « Unspecial », 4e album et MV du titre phare 💿",
+   "at": "2026-11-30T18:00:00+09:00",
+   "c": "#a78bfa",
+   "txt": "TAEYEON sort son 4e album « Unspecial » (12 titres, de la R&B à la ballade) accompagné d'un MV pour le titre principal. Elle le décrit comme son album le plus « Taeyeon » de 2026 !",
+   "url": "https://www.youtube.com/results?search_query=TAEYEON+Unspecial+MV",
+   "src": "Recherche YouTube",
+   "img": "https://newsimg.koreatimes.co.kr/2026/11/30/4b9be770-901d-40e2-8d36-aa8099821cf1.jpg"
+  },
+  {
+   "id": "n97",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "ATEEZ",
+   "title": "ATEEZ : 7 villes européennes ajoutées à la tournée « Zero to All », dont la France 🇫🇷",
+   "at": "2026-11-30T11:18:26+09:00",
+   "c": "#f472b6",
+   "txt": "KQ Entertainment annonce l'étape européenne de la tournée mondiale d'ATEEZ : départ à l'O2 Arena de Londres le 31 mars, puis six autres arénas en avril en France, Allemagne, Pologne, Pays-Bas et Belgique. La tournée démarre avec trois concerts à Incheon du 22 au 24 janvier. Les dates exactes en France restent à confirmer côté billetterie !",
+   "url": "https://www.koreaherald.com/article/10953749",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/11/30/news-p.v1.20261130.324b6dc560824a8887ab1ccd1bb71ac3_P1.jpg"
+  },
+  {
+   "id": "n98",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "TAEYEON",
+   "title": "TAEYEON se confie sur « Unspecial » : un pop-up à Séoul et un concert centré sur l'album en 2027 🎤",
+   "at": "2026-11-30T10:29:00+09:00",
+   "c": "#c084fc",
+   "txt": "Dans une interview, TAEYEON cite « In My Head » et « Cheers » parmi ses titres préférés de l'album et annonce que son prochain concert, l'an prochain, sera surtout consacré aux chansons d'« Unspecial ». Côté fans à Séoul : un pop-up de sept jours ouvre à Seongsu du 1er au 7 décembre.",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261130/taeyeon-finds-meaning-in-ordinary-with-deeply-personal-new-album-unspecial",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/11/30/4b9be770-901d-40e2-8d36-aa8099821cf1.jpg"
+  },
+  {
+   "id": "n99",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ENHYPEN",
+   "title": "ENHYPEN : le single « The Sin: Parallel World » numéro 1 du classement quotidien Oricon 🔥",
+   "at": "2026-11-30T10:46:17+09:00",
+   "c": "#fb7185",
+   "txt": "ENHYPEN prend la tête du classement quotidien des singles Oricon avec « The Sin: Parallel World », écoulé à plus de 700 000 exemplaires dès son jour de sortie en Corée. « I Want You » a aussi dominé l'iTunes dans quatre régions. Le groupe fête ses 6 ans et file à Tokyo pour deux concerts au Tokyo Dome les 1er et 2 décembre.",
+   "url": "https://www.koreaherald.com/article/10953641",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/11/30/news-p.v1.20261130.a684834bcb214ceb8619c3ebcc443519_P1.jpg"
+  },
+  {
+   "id": "n100",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Chuu",
+   "title": "Chuu prépare le single de Noël « Christmas Tree » pour le 8 décembre 🎄",
+   "at": "2026-11-30T11:39:00+09:00",
+   "c": "#34d399",
+   "txt": "Chuu annonce un single digital le 8 décembre via sa propre agence, Chu Company. Elle a co-écrit « Christmas Tree » et participé à tous les aspects du projet, MV compris. C'est sa première sortie depuis son album « XO, My Cyberlove » de janvier.",
+   "url": "https://www.koreaherald.com/article/10953850",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/11/30/news-p.v1.20261130.ee3197b8ec7343899e59b46e9c4c68ef_P1.jpg"
+  },
+  {
+   "id": "cl-20261130",
+   "kind": "news",
+   "vtype": "Classement",
+   "artist": "K-Seoulmate",
+   "title": "Classements de la semaine : TXT n°3 au Billboard 200 📊",
+   "at": "2026-11-30T10:22:00+09:00",
+   "c": "#2dd4bf",
+   "txt": "• TOMORROW X TOGETHER · « Perfect Storm » : n°3 au Billboard 200 (63 000 unités, d'après le classement provisoire publié dimanche aux États-Unis)\n• TOMORROW X TOGETHER · « Angel Bite » : n°19 au classement hebdomadaire coréen des titres (20-26 nov.), selon Starnews\n• ENHYPEN · « The Sin: Parallel World » : n°1 au classement quotidien des singles Oricon (Japon)",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261130/txts-perfect-storm-debuts-at-no-3-on-billboard-200",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/11/30/3e8e035b-09cd-40ef-8acf-ab902074944b.jpeg"
   }
  ],
  "dramas": [
