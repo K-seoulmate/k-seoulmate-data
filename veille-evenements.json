@@ -44,6 +44,46 @@
    "cle": "https://www.coree-culture.org/?lang=fr|K-Zone – espace K-lifestyle au Centre Culturel Coréen|2026-12-01",
    "statut": "propose",
    "vu": "2026-11-29"
+  },
+  {
+   "cle": "https://billetterie-indigo-productions.tickandlive.com/reserver/k-pop-forever/144536|K-Pop Forever ! à l'Arkéa Arena|2026-12-13",
+   "statut": "propose",
+   "vu": "2026-11-30"
+  },
+  {
+   "cle": "https://www.fnacspectacles.com/en/event/k-pop-forever-tournee-zenith-de-nantes-metropole-21054301/|K-Pop Forever ! au Zénith de Nantes|2026-12-14",
+   "statut": "propose",
+   "vu": "2026-11-30"
+  },
+  {
+   "cle": "https://www.frequence-sud.fr/art-113805-k-pop_forever___marseille|K-Pop Forever ! au Dôme de Marseille|2026-12-28",
+   "statut": "propose",
+   "vu": "2026-11-30"
+  },
+  {
+   "cle": "https://spectacles.bleucitron.net/reserver/k-pop-forever-zenith-toulouse/8289|K-Pop Forever ! au Zénith de Toulouse|2026-12-29",
+   "statut": "propose",
+   "vu": "2026-11-30"
+  },
+  {
+   "cle": "https://www.jds.fr/montpellier/spectacles/k-pop-forever-tournee-1279465_A|K-Pop Forever ! au Zénith Sud|2026-12-30",
+   "statut": "propose",
+   "vu": "2026-11-30"
+  },
+  {
+   "cle": "https://www.zenith-strasbourg.fr/evenement/k-pop-sensations/|K-Pop Sensations au Zénith de Strasbourg|2027-03-05",
+   "statut": "propose",
+   "vu": "2026-11-30"
+  },
+  {
+   "cle": "https://www.zenith-de-rouen.com/evenement/k-pop-sensations/|K-Pop Sensations au Zénith de Rouen|2027-03-07",
+   "statut": "propose",
+   "vu": "2026-11-30"
+  },
+  {
+   "cle": "https://www.explorenicecotedazur.com/en/event/k-pop-forever/|K-Pop Forever ! au Palais Nikaïa|2027-03-16",
+   "statut": "propose",
+   "vu": "2026-11-30"
   }
  ],
  "candidats": [
@@ -157,6 +197,108 @@
    "price": "Gratuit",
    "desc": "Un nouvel espace dédié au mode de vie coréen avec café et douceurs offertes (200 par jour, selon stocks). Jusqu'au 5 décembre, fermé le dimanche.",
    "url": "https://www.coree-culture.org/?lang=fr"
+  },
+  {
+   "id": "v-20261130-1",
+   "city": "Bordeaux",
+   "by": "Indigo Productions",
+   "title": "K-Pop Forever ! à l'Arkéa Arena",
+   "type": "live",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "venue": "Arkéa Arena, Floirac (Bordeaux)",
+   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
+   "url": "https://billetterie-indigo-productions.tickandlive.com/reserver/k-pop-forever/144536",
+   "price": "dès 45,50 €"
+  },
+  {
+   "id": "v-20261130-2",
+   "city": "Nantes",
+   "by": "Indigo Productions (billetterie Fnac Spectacles)",
+   "title": "K-Pop Forever ! au Zénith de Nantes",
+   "type": "live",
+   "date": "2026-12-14",
+   "time": "19:30",
+   "venue": "Zénith de Nantes Métropole, Saint-Herblain",
+   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
+   "url": "https://www.fnacspectacles.com/en/event/k-pop-forever-tournee-zenith-de-nantes-metropole-21054301/",
+   "price": "44 € à 74 €"
+  },
+  {
+   "id": "v-20261130-3",
+   "city": "Marseille",
+   "by": "Indigo Productions / Taylor Entertainment",
+   "title": "K-Pop Forever ! au Dôme de Marseille",
+   "type": "live",
+   "date": "2026-12-28",
+   "time": "19:30",
+   "venue": "Le Dôme, 48 av. de Saint-Just, Marseille",
+   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
+   "url": "https://www.frequence-sud.fr/art-113805-k-pop_forever___marseille",
+   "price": "54 € à 74 €"
+  },
+  {
+   "id": "v-20261130-4",
+   "city": "Toulouse",
+   "by": "Bleu Citron Productions",
+   "title": "K-Pop Forever ! au Zénith de Toulouse",
+   "type": "live",
+   "date": "2026-12-29",
+   "time": "19:30",
+   "venue": "Zénith Toulouse Métropole",
+   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
+   "url": "https://spectacles.bleucitron.net/reserver/k-pop-forever-zenith-toulouse/8289",
+   "price": "dès 54 €"
+  },
+  {
+   "id": "v-20261130-5",
+   "city": "Montpellier",
+   "by": "Indigo Productions / Taylor Entertainment / Act One Presents",
+   "title": "K-Pop Forever ! au Zénith Sud",
+   "type": "live",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "venue": "Zénith Sud, Montpellier",
+   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
+   "url": "https://www.jds.fr/montpellier/spectacles/k-pop-forever-tournee-1279465_A",
+   "price": "54 € à 74 €"
+  },
+  {
+   "id": "v-20261130-6",
+   "city": "Strasbourg",
+   "by": "Zénith de Strasbourg",
+   "title": "K-Pop Sensations au Zénith de Strasbourg",
+   "type": "live",
+   "date": "2027-03-05",
+   "time": "19:30",
+   "venue": "Zénith de Strasbourg Europe, Eckbolsheim",
+   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
+   "url": "https://www.zenith-strasbourg.fr/evenement/k-pop-sensations/"
+  },
+  {
+   "id": "v-20261130-7",
+   "city": "Rouen",
+   "by": "Zénith de Rouen",
+   "title": "K-Pop Sensations au Zénith de Rouen",
+   "type": "live",
+   "date": "2027-03-07",
+   "time": "17:00",
+   "venue": "Zénith de la Métropole Rouen Normandie, Grand-Quevilly",
+   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
+   "url": "https://www.zenith-de-rouen.com/evenement/k-pop-sensations/"
+  },
+  {
+   "id": "v-20261130-8",
+   "city": "Nice",
+   "by": "Non précisé (page de l'Office de Tourisme Nice Côte d'Azur)",
+   "title": "K-Pop Forever ! au Palais Nikaïa",
+   "type": "live",
+   "date": "2027-03-16",
+   "time": "19:30",
+   "venue": "Palais Nikaïa, 163 bd du Mercantour, Nice",
+   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
+   "url": "https://www.explorenicecotedazur.com/en/event/k-pop-forever/",
+   "price": "54 € à 74 €"
   }
  ]
 }
