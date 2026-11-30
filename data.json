@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:47:45.975Z",
+ "updated": "2026-11-30T09:41:48.688Z",
  "poll": {
   "q": "Quelle sortie du 30 novembre t'attire le plus ? 🎧",
   "o": [
@@ -268,18 +268,6 @@
    "src": "Soompi"
   },
   {
-   "id": "a24",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "KIIRAS",
-   "title": "KIIRAS sort le single album « OVER U » 💫",
-   "at": "2026-11-26T18:00:00+09:00",
-   "c": "#ec4899",
-   "txt": "Le deuxième single album numérique de KIIRAS est sorti le 26 novembre à 18 h heure de Séoul. À découvrir sur les plateformes et la chaîne YouTube du groupe !",
-   "url": "https://www.youtube.com/results?search_query=KIIRAS+OVER+U+MV",
-   "src": "Recherche YouTube"
-  },
-  {
    "id": "a25",
    "kind": "soon",
    "vtype": "EP",
@@ -290,19 +278,6 @@
    "txt": "Une pré-sortie, « Dancing in the Rain », arrive le 24 novembre à 12 h heure de Séoul, avant l’EP complet annoncé pour le 9 décembre.",
    "url": "https://kpopofficial.com/kpop-comeback-schedule-november-2026/",
    "src": "KpopOfficial"
-  },
-  {
-   "id": "v41",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "NAYEON (TWICE)",
-   "title": "NAYEON dévoile le MV de « BOY » 💙",
-   "at": "2026-11-26T13:00:00+09:00",
-   "c": "#ff4fa3",
-   "txt": "Après « BABY ANGEL », Nayeon de TWICE publie le MV de « BOY », titre du single album « NA-sty », avec Kim Jae-won. Heure exacte non précisée par la source (« l'après-midi du 26 »). Direction YouTube pour le regarder ✨",
-   "url": "https://www.youtube.com/results?search_query=NAYEON+BOY+MV",
-   "src": "Recherche YouTube",
-   "img": "https://cdn.topstarnews.net/news/photo/202611/16287578_2101044_2033_crop.jpg"
   },
   {
    "id": "v42",
@@ -508,6 +483,44 @@
    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261130/txts-perfect-storm-debuts-at-no-3-on-billboard-200",
    "src": "The Korea Times",
    "img": "https://newsimg.koreatimes.co.kr/2026/11/30/3e8e035b-09cd-40ef-8acf-ab902074944b.jpeg"
+  },
+  {
+   "id": "v47",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "JACOB (THE BOYZ)",
+   "title": "JACOB (THE BOYZ) dévoile son single solo « gives you hell » 🖤",
+   "at": "2026-11-30T18:00:00+09:00",
+   "c": "#a78bfa",
+   "txt": "Le membre de THE BOYZ sort aujourd'hui son single digital solo « gives you hell », annoncé avec une pochette en noir et blanc. Une ambiance sombre et stylée à découvrir sur sa chaîne officielle !",
+   "url": "https://www.youtube.com/results?search_query=JACOB+THE+BOYZ+gives+you+hell+MV",
+   "src": "Recherche YouTube",
+   "img": "https://cdn.topstarnews.net/news/photo/202611/16277337_2089545_2156_crop.jpg"
+  },
+  {
+   "id": "v48",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "JEON WOONG (AB6IX)",
+   "title": "JEON WOONG (AB6IX) fait ses débuts solo avec « Rewind » ⏪",
+   "at": "2026-11-30T18:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Le chanteur principal d'AB6IX sort son tout premier single solo, « Rewind » (« 문득 » en coréen), annoncé par son agence Brandnew Music. À écouter dès ce soir à Séoul !",
+   "url": "https://www.youtube.com/results?search_query=JEON+WOONG+AB6IX+Rewind+MV",
+   "src": "Recherche YouTube",
+   "img": "https://image.koreajoongangdaily.com/12994420.jpg?imageId=12994420&x=0&y=17.78&cropw=100&croph=31.85&panox=0&panoy=17.78&panow=100&panoh=31.85&width=1200&height=683"
+  },
+  {
+   "id": "v49",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "HYOLYN",
+   "title": "HYOLYN sort le single de Noël « My Santa » 🎅",
+   "at": "2026-11-30T18:00:00+09:00",
+   "c": "#f43f5e",
+   "txt": "La « reine de l'été » se met aux couleurs de l'hiver avec « My Santa », single digital de Noël sorti aujourd'hui. Un live clip teaser avait été dévoilé ces derniers jours.",
+   "url": "https://www.youtube.com/results?search_query=HYOLYN+My+Santa+MV",
+   "src": "Recherche YouTube"
   }
  ],
  "dramas": [
