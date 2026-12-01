@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:47:36.101Z",
+ "updated": "2026-12-01T09:46:18.191Z",
  "poll": {
   "q": "Ton moment K-pop préféré de l'hiver ? ❄️",
   "o": [
@@ -240,19 +240,6 @@
    "src": "KpopOfficial"
   },
   {
-   "id": "v42",
-   "kind": "video",
-   "vtype": "Teaser",
-   "artist": "TAEYEON",
-   "title": "TAEYEON dévoile le teaser du MV de « Unspecial » 🎬",
-   "at": "2026-11-27T00:00:00+09:00",
-   "c": "#7b6cf6",
-   "txt": "Le teaser du MV de « Unspecial », titre phare du 4e album complet de TAEYEON, est en ligne depuis le 27 novembre sur la chaîne YouTube SMTOWN. L'album sort le 30 novembre ; un pop-up est prévu à Séoul du 1er au 7 décembre 💜",
-   "url": "https://www.youtube.com/results?search_query=TAEYEON+Unspecial+MV+teaser",
-   "src": "Recherche YouTube",
-   "img": "https://cdn.topstarnews.net/news/photo/202611/16287583_2101056_2225_crop.jpg"
-  },
-  {
    "id": "v44",
    "kind": "video",
    "vtype": "Single",
@@ -313,19 +300,6 @@
    "url": "https://www.soompi.com/article/1891512wpp/itzys-chaeryeong-postpones-schedule-after-falling-ill",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/11/28134758/Chaeryeong.jpeg"
-  },
-  {
-   "id": "n88",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "TWICE",
-   "title": "TWICE : une tournée mondiale en 2027 évoquée, la France au programme ? 🇫🇷",
-   "at": "2026-11-26T18:00:00+01:00",
-   "c": "#fb923c",
-   "txt": "Selon une prévision d'iM Securities sur JYP Entertainment, une tournée mondiale de TWICE pourrait avoir lieu au 3e ou 4e trimestre 2027. Ce n'est pas une annonce officielle : JYP n'a rien confirmé, et une étape en France reste pour l'instant une simple hypothèse.",
-   "url": "https://kpop-france.com/twice-tournee-2027/",
-   "src": "Kpop France",
-   "img": "https://kpop-france.com/wp-content/uploads/2026/11/twice-tournee-2027-concert.webp"
   },
   {
    "id": "v45",
@@ -506,6 +480,30 @@
    "txt": "Selon le Korea Herald, le MV de « Divine » de Stray Kids vient de franchir la barre des 100 millions de vues sur YouTube. Un nouveau palier à fêter pour les STAY !",
    "url": "https://www.koreaherald.com/article/10954960",
    "src": "Korea Herald"
+  },
+  {
+   "id": "n106",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Hanteo Music Awards",
+   "title": "Hanteo Music Awards : retour le 29 janvier, avec un nouveau festival de 3 jours, H-CON 2027 🏆",
+   "at": "2026-11-30T12:00:00+09:00",
+   "c": "#f59e0b",
+   "txt": "Selon le Korea JoongAng Daily, les Hanteo Music Awards reviennent le 29 janvier prochain. Un nouvel événement de trois jours, H-CON 2027, sera ajouté avec des forums, des performances et des rencontres avec les fans.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/hanteo-music-awards-to-return-in-january-along-with-new-threeday-music-industry-festival/12997124",
+   "src": "Korea JoongAng Daily"
+  },
+  {
+   "id": "n107",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "HYBE",
+   "title": "HYBE donne rendez-vous aux fans à Paris en décembre avec un événement réunissant dix de ses artistes 🇫🇷",
+   "at": "2026-11-29T12:00:00+01:00",
+   "c": "#8b5cf6",
+   "txt": "D'après K-Sélection (Ouest-France), HYBE annonce un événement à Paris en décembre, juste avant Noël, qui réunit dix de ses artistes. Rendez-vous sur le site du média pour tous les détails.",
+   "url": "https://altselection.ouest-france.fr/seventeen-enhypen-txt-illit-hybe-ouvre-une-boutique-a-paris-juste-avant-noel/",
+   "src": "K-Sélection (Ouest-France)"
   }
  ],
  "dramas": [
