@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:46:18.191Z",
+ "updated": "2026-12-01T16:41:59.721Z",
  "poll": {
   "q": "Ton moment K-pop préféré de l'hiver ? ❄️",
   "o": [
@@ -192,18 +192,6 @@
    "src": "Sortiraparis"
   },
   {
-   "id": "a20",
-   "kind": "soon",
-   "artist": "EXO-KASE",
-   "title": "EXO-KASE prépare son 1er mini-album « Waking Up The City » 💿",
-   "at": "2026-12-01T18:00:00+09:00",
-   "c": "#7c5cff",
-   "txt": "Le 1er décembre à 18 h (heure de Séoul), EXO-KASE arrive avec son premier mini-album « Waking Up The City ». Date relevée sur le calendrier des comebacks de décembre : à confirmer par l'agence.",
-   "url": "https://kpopofficial.com/kpop-comeback-schedule-december-2026/",
-   "src": "Kpopofficial",
-   "img": "https://kpopofficial.com/wp-content/uploads/2026/11/Kpop-Comeback-Schedule-December-2026.webp"
-  },
-  {
    "id": "c9",
    "kind": "live",
    "vtype": "Cérémonie",
@@ -250,18 +238,6 @@
    "txt": "Big Ocean propose une reprise (remake single) de « 촛불하나 (Make a wish) » ce samedi 28 novembre à 18 h, heure de Séoul.",
    "url": "https://www.youtube.com/results?search_query=Big+Ocean+Make+a+wish+MV",
    "src": "Recherche YouTube"
-  },
-  {
-   "id": "a27",
-   "kind": "soon",
-   "vtype": "Single",
-   "artist": "AKMU",
-   "title": "AKMU sort son tout premier single de Noël « The Guest » le 1er décembre 🎄",
-   "at": "2026-12-01T18:00:00+09:00",
-   "c": "#f87171",
-   "txt": "AKMU dévoile son premier single de Noël, « The Guest », le 1er décembre. Parfait pour entrer dans l'ambiance des fêtes.",
-   "url": "https://www.koreaherald.com/article/10950761",
-   "src": "Korea Herald"
   },
   {
    "id": "a28",
@@ -528,6 +504,58 @@
    "txt": "La tournée « STEAL THE WIND » s'arrête à Paris le lundi 7 juin 2027, parmi six dates européennes 🌬️ Salle, prix et billetterie à confirmer, heure à confirmer.",
    "url": "https://k-gen.fr/txt-en-concert-a-paris/",
    "src": "K-GEN"
+  },
+  {
+   "id": "v50",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "EXO-KASE",
+   "title": "EXO-KASE débute avec le MV de « Waking Up The City » 🏙️",
+   "at": "2026-12-01T18:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Kai et Sehun d'EXO lancent leur duo EXO-KASE avec un premier mini-album de sept titres, « Waking Up The City », et le MV du titre phare. Une chanson dansante portée par une ligne de basse déformée et des percussions explosives.",
+   "url": "https://www.youtube.com/results?search_query=EXO-KASE+Waking+Up+The+City+MV",
+   "src": "Recherche YouTube",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/01/39b434e7-cd38-4480-bd9d-e461a591e3de.jpg"
+  },
+  {
+   "id": "v51",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "Apink, Whee In & Hui",
+   "title": "Apink, Whee In et Hui : le MV de « Christmas Recipe » est sorti 🎄",
+   "at": "2026-12-01T18:00:00+09:00",
+   "c": "#f472b6",
+   "txt": "Les membres d'Apink, Whee In et Hui dévoilent leur premier album de projet de Noël, « 2026 Winter With US : Christmas Recipe », avec le MV du titre phare, déjà annoncé par un teaser chaleureux.",
+   "url": "https://www.youtube.com/results?search_query=Apink+Whee+In+Hui+Christmas+Recipe+MV",
+   "src": "Recherche YouTube",
+   "img": "https://images.khan.co.kr/article/2026/11/28/news-p.v1.20261128.c951437a26aa43fd9ae8593666cc013e_P1.jpg"
+  },
+  {
+   "id": "v52",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "AKMU",
+   "title": "AKMU sort son tout premier single de Noël « The Guest » 🎁",
+   "at": "2026-12-01T18:00:00+09:00",
+   "c": "#fbbf24",
+   "txt": "Le duo AKMU offre à ses fans son premier single de Noël, « The Guest » (« 손님 »), en pleine tournée nationale en Corée.",
+   "url": "https://www.youtube.com/results?search_query=AKMU+The+Guest+손님+MV",
+   "src": "Recherche YouTube",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.a5198abebc0441bcb11bdfe8bb38f24d_P1.jpg"
+  },
+  {
+   "id": "n108",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "EXO-KASE",
+   "title": "EXO-KASE : Kai et Sehun racontent comment est né leur duo 💫",
+   "at": "2026-12-01T16:01:04+09:00",
+   "c": "#38bdf8",
+   "txt": "Dans un entretien, Kai et Sehun expliquent que l'idée d'une unité, longtemps rêvée par les fans, est venue lors d'un repas. Ils l'ont eux-mêmes proposée à SM Entertainment, qui a accepté. Leur mini-album « Waking Up The City » mise sur la performance.",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/exos-kai-sehun-turn-longtime-fan-wish-into-duo-unit-exo-kase",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/01/39b434e7-cd38-4480-bd9d-e461a591e3de.jpg"
   }
  ],
  "dramas": [
@@ -609,7 +637,7 @@
    "id": "d18",
    "title": "The Substitute",
    "pf": "Viki",
-   "st": "new",
+   "st": "airing",
    "at": "2026-11-23T20:00:00+09:00",
    "sched": "Début le 23 nov. · tous les lundis",
    "cast": "Bae Hyeon Seong, Cha Kang Yoon, Park Yoon Ho, Uhm Ji Won",
