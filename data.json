@@ -504,6 +504,30 @@
    "txt": "D'après K-Sélection (Ouest-France), HYBE annonce un événement à Paris en décembre, juste avant Noël, qui réunit dix de ses artistes. Rendez-vous sur le site du média pour tous les détails.",
    "url": "https://altselection.ouest-france.fr/seventeen-enhypen-txt-illit-hybe-ouvre-une-boutique-a-paris-juste-avant-noel/",
    "src": "K-Sélection (Ouest-France)"
+  },
+  {
+   "id": "m-live-ateez-lyon",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "ATEEZ",
+   "title": "Lyon, 4 avril 2027",
+   "at": "2027-04-04T20:00:00+02:00",
+   "c": "#3a3a5e",
+   "txt": "La tournée « ZERO TO ALL » passe par Lyon : pour l'instant, c'est la seule date française annoncée 🏴‍☠️ Salle, prix et ouverture de la billetterie à confirmer, heure à confirmer.",
+   "url": "https://www.lyoncapitale.fr/?p=522101",
+   "src": "Lyon Capitale"
+  },
+  {
+   "id": "m-live-txt-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "TXT",
+   "title": "Paris, 7 juin 2027",
+   "at": "2027-06-07T20:00:00+02:00",
+   "c": "#3a3a5e",
+   "txt": "La tournée « STEAL THE WIND » s'arrête à Paris le lundi 7 juin 2027, parmi six dates européennes 🌬️ Salle, prix et billetterie à confirmer, heure à confirmer.",
+   "url": "https://k-gen.fr/txt-en-concert-a-paris/",
+   "src": "K-GEN"
   }
  ],
  "dramas": [
