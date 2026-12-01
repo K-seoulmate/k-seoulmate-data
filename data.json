@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T16:47:21.324Z",
+ "updated": "2026-12-01T04:47:36.101Z",
  "poll": {
-  "q": "Quelle sortie du 30 novembre t'attire le plus ? 🎧",
+  "q": "Ton moment K-pop préféré de l'hiver ? ❄️",
   "o": [
-   "TAEYEON · Unspecial 💿",
-   "RIIZE x PLAVE · Lowkey 🤝",
-   "AKMU · The Guest 🎄",
-   "EXO-KASE · Waking Up The City 🌆"
+   "Les MV de Noël 🎄",
+   "Les concerts à Paris 🎤",
+   "Les shows de fin d'année 🏆",
+   "Les K-dramas sous la couette 📺"
   ]
  },
  "events": [
@@ -105,19 +105,6 @@
    "src": "Soompi"
   },
   {
-   "id": "n93",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "MEOMURU",
-   "title": "Inkigayo : le projet IA MEOMURU décroche sa 1re victoire 🏆",
-   "at": "2026-11-29T16:14:22+01:00",
-   "c": "#38bdf8",
-   "txt": "Sur Inkigayo ce dimanche 29 novembre, le projet IA MEOMURU remporte sa première victoire avec « The Adult I Dreamed Of ». TXT, ENHYPEN et Nayeon figuraient aussi parmi les performances de l'émission.",
-   "url": "https://www.soompi.com/article/1891824wpp/watch-ai-project-meomuru-takes-1st-win-for-the-adult-i-dreamed-of-on-inkigayo-performances-by-txt-enhypen-nayeon-and-more",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/11/30000447/MEOMURU-Inkigayo.jpg"
-  },
-  {
    "id": "n94",
    "kind": "news",
    "vtype": "Coulisses",
@@ -131,32 +118,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/11/29143749/NMIXX.jpeg"
   },
   {
-   "id": "n95",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "IVE",
-   "title": "IVE présentera le single « Renegade » à l'ouverture des PUBG UNITED 2026 🎮",
-   "at": "2026-11-29T06:42:00+01:00",
-   "c": "#a78bfa",
-   "txt": "PUBG a annoncé le 28 novembre qu'IVE se produira lors du 1er jour des Grand Finals PUBG UNITED 2026, à Istanbul à partir du 11 décembre. Le groupe y dévoilera « Renegade », un single du projet musical THE SQUAD, prévu le 2 décembre.",
-   "url": "https://www.soompi.com/article/1891661wpp/ive-to-perform-at-pubg-united-2026-opening-ceremony",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/11/29154126/IVE-PUBG.jpeg"
-  },
-  {
-   "id": "n96",
-   "kind": "news",
-   "vtype": "K-drama",
-   "artist": "100 Days of Deception",
-   "title": "« 100 Days of Deception » : finale ce soir, premières images du final 🎬",
-   "at": "2026-11-29T08:58:53+01:00",
-   "c": "#fbbf24",
-   "txt": "tvN diffuse ce 29 novembre à 21 h 10 (heure de Séoul) le final de « 100 Days of Deception ». De nouvelles images dévoilent la scène clé à la gare de Gyeongseong, où Lee Ga Kyeong joue l'interprète anglaise lors d'un discours.",
-   "url": "https://www.soompi.com/article/1891701wpp/kim-you-jung-takes-park-jinyoungs-place-by-jin-sun-kyus-side-in-100-days-of-deception-finale",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/11/29165507/100-Days-of-Deception-9.jpg"
-  },
-  {
    "id": "rc-20261129",
    "kind": "news",
    "vtype": "Récap",
@@ -168,19 +129,6 @@
    "url": "https://www.soompi.com/article/1891101wpp/enhypen-to-headline-mad-cool-2027-in-madrid",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/11/27091454/ENHYPEN.jpeg"
-  },
-  {
-   "id": "n76",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "aespa",
-   "title": "aespa : « KISS N TELL » arrive en version anglaise 🎤",
-   "at": "2026-11-27T11:15:20+09:00",
-   "c": "#a78bfa",
-   "txt": "SM Entertainment annonce une version anglaise de « KISS N TELL », le titre phare du premier EP japonais d’aespa, qui avait pris la tête du classement album quotidien de l’Oricon en juillet. Sortie le vendredi 27 novembre, juste avant le fan meeting d’anniversaire de début à Séoul.",
-   "url": "https://www.koreaherald.com/article/10951554",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/11/27/news-p.v1.20261127.fe320a9644cf4ba0857166c68a3277c2_P1.jpg"
   },
   {
    "id": "v43",
@@ -367,32 +315,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/11/28134758/Chaeryeong.jpeg"
   },
   {
-   "id": "n86",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Hwang Minhyun",
-   "title": "Hwang Minhyun (NU'EST) quittera PLEDIS après près de 15 ans 🎤",
-   "at": "2026-11-28T13:18:51+09:00",
-   "c": "#60a5fa",
-   "txt": "PLEDIS Entertainment a annoncé le 28 novembre que le contrat exclusif de Hwang Minhyun prendra fin le 14 décembre, les deux parties ayant décidé de ne pas le renouveler. L'agence précise qu'il terminera ses activités prévues avant son départ. Il avait débuté avec NU'EST en 2012, puis rejoint Wanna One et poursuivi une carrière d'acteur.",
-   "url": "https://www.soompi.com/article/1891502wpp/hwang-minhyun-to-leave-pledis-after-nearly-15-years",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/11/28131740/Hwang-Minhyun.jpg"
-  },
-  {
-   "id": "n87",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Stray Kids (Hyunjin)",
-   "title": "Hyunjin (Stray Kids) en égérie de la campagne hiver 2026 de Guess 🧥",
-   "at": "2026-11-28T11:45:32+01:00",
-   "c": "#facc15",
-   "txt": "Hyunjin pose pour la campagne d'hiver 2026 de Guess dans un look rétro inspiré du grunge des années 90, dont les photos ont été dévoilées le 18 novembre. Ambassadeur mondial de la marque depuis mars 2026, il a aussi son pop-up au Lotte World Mall de Séoul. Les STAY sont aux anges !",
-   "url": "https://kpop-france.com/hyunjin-guess-campagne-hiver-2026/",
-   "src": "Kpop France",
-   "img": "https://kpop-france.com/wp-content/uploads/2026/11/hyunjin-guess-campagne-hiver-2026.webp"
-  },
-  {
    "id": "n88",
    "kind": "news",
    "vtype": "Coulisses",
@@ -530,24 +452,63 @@
    "title": "HYOLYN sort le single de Noël « My Santa » 🎅",
    "at": "2026-11-30T18:00:00+09:00",
    "c": "#f43f5e",
-   "txt": "La « reine de l'été » se met aux couleurs de l'hiver avec « My Santa », single digital de Noël sorti aujourd'hui. Un live clip teaser avait été dévoilé ces derniers jours.",
+   "txt": "La « reine de l'été » se met aux couleurs de l'hiver avec « My Santa », single digital de Noël sorti aujourd'hui. Un live MV teaser avait été dévoilé ces derniers jours.",
    "url": "https://www.youtube.com/results?search_query=HYOLYN+My+Santa+MV",
    "src": "Recherche YouTube"
+  },
+  {
+   "id": "n102",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "SEVENTEEN (Hoshi)",
+   "title": "Hoshi (SEVENTEEN) réformé du service militaire après une opération du genou",
+   "at": "2026-12-01T10:28:24+09:00",
+   "c": "#f472b6",
+   "txt": "PLEDIS Entertainment annonce que Hoshi est libéré du service militaire pour raison médicale, avec effet au 30 novembre. Il avait subi une opération du ligament croisé antérieur après une blessure survenue en septembre. L'agence précise qu'il va se concentrer sur sa rééducation et que la date de son retour dépendra de sa récupération. Beaucoup de soutien pour lui côté fans 💎",
+   "url": "https://www.soompi.com/article/1892444wpp/seventeens-hoshi-medically-discharged-from-military",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/01101031/seventeen-hoshi.jpg"
+  },
+  {
+   "id": "n103",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS",
+   "title": "BTS sacré meilleur groupe de l'année dans les classements annuels Billboard 🏆",
+   "at": "2026-12-01T10:38:04+09:00",
+   "c": "#a78bfa",
+   "txt": "Billboard a dévoilé ses classements de fin d'année : BTS prend la tête de la catégorie duo/groupe et se place n°18 du classement général des artistes. Leur album « Arirang » est devenu le premier album K-pop à passer trois semaines au n°1 du Billboard 200. Huntr/x (n°20), Katseye (n°25), Stray Kids (n°60) et Jennie (n°76) figurent aussi au tableau.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/bts-tops-billboards-yearend-top-duogroup-chart/12999045",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/12999434.jpg?imageId=12999434&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+  },
+  {
+   "id": "n104",
+   "kind": "news",
+   "vtype": "K-drama",
+   "artist": "On Your Ground",
+   "title": "« On Your Ground » : Han Hyo Joo et Gong Myoung, première le 25 décembre 📺",
+   "at": "2026-12-01T12:11:36+09:00",
+   "c": "#fb923c",
+   "txt": "MBC annonce la date de diffusion de « On Your Ground » : ce sera le 25 décembre à 21 h 50 (heure de Corée), avec un nouveau poster. Gong Myoung y joue un joueur de baseball dont la carrière stagne, qui retrouve le terrain après sa rencontre avec une ancienne avocate devenue agente, jouée par Han Hyo Joo.",
+   "url": "https://www.soompi.com/article/1892461wpp/gong-myoung-and-han-hyo-joos-on-your-ground-announces-premiere-date-with-new-poster",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/01110451/on-your-ground.jpg"
+  },
+  {
+   "id": "n105",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Stray Kids",
+   "title": "Stray Kids : le MV de « Divine » dépasse les 100 millions de vues sur YouTube 🎬",
+   "at": "2026-12-01T09:00:00+09:00",
+   "c": "#ef4444",
+   "txt": "Selon le Korea Herald, le MV de « Divine » de Stray Kids vient de franchir la barre des 100 millions de vues sur YouTube. Un nouveau palier à fêter pour les STAY !",
+   "url": "https://www.koreaherald.com/article/10954960",
+   "src": "Korea Herald"
   }
  ],
  "dramas": [
-  {
-   "id": "d11",
-   "title": "The Remarried Empress",
-   "pf": "Disney+",
-   "st": "airing",
-   "at": "2026-11-03T17:00:00+09:00",
-   "sched": "Nouveaux épisodes le mercredi · final le 25 nov.",
-   "cast": "Shin Min-a, Ju Ji-hoon, Lee Jong-suk, Lee Se-young",
-   "txt": "Trahie par l'empereur, une impératrice épouse le prince du royaume voisin… et garde son titre 👑 Adapté d'un webtoon.",
-   "url": "https://www.soompi.com/article/1883808wpp/watch-the-remarried-empress-moves-up-premiere-date",
-   "src": "Soompi"
-  },
   {
    "id": "d1",
    "title": "Summer Vacation",
@@ -572,19 +533,6 @@
    "txt": "Un chef se lance dans un grand concours de cuisine pour représenter son restaurant 🍳",
    "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-drama-ott-releases-this-week-oct-25-nov-1-summer-vacation-dead-end-job-the-perfect-lie-final-table-doctor-x-mafia-in-white-netflix-jiohotstar-viki",
    "src": "Esquire India"
-  },
-  {
-   "id": "d3",
-   "title": "100 Days of Deception",
-   "pf": "Netflix",
-   "st": "airing",
-   "at": "2026-10-31T21:10:00+09:00",
-   "sched": "Nouveaux épisodes sam. et dim. · final le 29 nov.",
-   "cast": "Kim Yoo-jung, Park Jin-young",
-   "idol": "Park Jin-young (GOT7)",
-   "txt": "En 1932, une pickpocket devenue espionne et un interprète vivent une romance sous couverture 🕵️",
-   "url": "https://www.whats-on-netflix.com/news/k-dramas/k-dramas-coming-to-netflix-november-2026/",
-   "src": "What's on Netflix"
   },
   {
    "id": "d5",
