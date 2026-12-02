@@ -114,6 +114,11 @@
    "cle": "https://cultucoree.fr/event/boutique-ephemere-de-noel-coreenne-a-saint-brieuc/|Boutique éphémère de Noël coréenne à Saint-Brieuc|2026-12-01",
    "statut": "propose",
    "vu": "2026-12-01"
+  },
+  {
+   "cle": "https://dlgaming.fr/d-awards-2027-a-paris-la-premiere-ceremonie-k-pop-en-europe-aura-lieu-en-janvier-idA4786.html|D Awards Paris 2027 – première cérémonie K-pop en Europe|2027-01-15",
+   "statut": "propose",
+   "vu": "2026-12-02"
   }
  ],
  "candidats": [
@@ -402,6 +407,17 @@
    "price": "non précisé",
    "desc": "Première boutique éphémère coréenne de Noël jusqu'au 31 décembre : créations artisanales, illustrations, papeterie, K-beauty, livres coréens et espace café. Une partie des activités soutient « Un billet pour rêver » (voyage en Corée pour des enfants malades).",
    "url": "https://cultucoree.fr/event/boutique-ephemere-de-noel-coreenne-a-saint-brieuc/"
+  },
+  {
+   "id": "v-20261202-1",
+   "city": "Paris",
+   "by": "Sports Donga (D Awards)",
+   "title": "D Awards Paris 2027 – première cérémonie K-pop en Europe",
+   "type": "live",
+   "date": "2027-01-15",
+   "venue": "Plenitude Arena (Paris La Défense Arena), 99 Jardins de l'Arche, Nanterre",
+   "desc": "La toute première cérémonie D Awards en Europe débarque en Île-de-France les 15 et 16 janvier 2027 ! Au programme : concerts et remises de prix avec des artistes annoncés comme TXT, JIHYO ou JONGHO. Les détails de billetterie sont à suivre sur le site officiel.",
+   "url": "https://dlgaming.fr/d-awards-2027-a-paris-la-premiere-ceremonie-k-pop-en-europe-aura-lieu-en-janvier-idA4786.html"
   }
  ]
 }
