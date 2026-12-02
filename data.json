@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-01T16:41:59.721Z",
+ "updated": "2026-12-02T04:48:36.660Z",
  "poll": {
-  "q": "Ton moment K-pop préféré de l'hiver ? ❄️",
+  "q": "Quelle sortie de début décembre t'attire le plus ? 🎧",
   "o": [
-   "Les MV de Noël 🎄",
-   "Les concerts à Paris 🎤",
-   "Les shows de fin d'année 🏆",
-   "Les K-dramas sous la couette 📺"
+   "MARK · WINDMILL 🌬️",
+   "Code Kunst · Prankstar (feat. Jungkook) 🎹",
+   "NMIXX · N=MIXX 💜",
+   "Kim Jiwoong · Noise in Blue 💙"
   ]
  },
  "events": [
@@ -93,31 +93,6 @@
  ],
  "posts": [
   {
-   "id": "n101",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ATEEZ, Stray Kids, TXT, ILLIT",
-   "title": "Billboard World Albums : ATEEZ, Stray Kids, TXT, ILLIT et d'autres dominent le classement 📊",
-   "at": "2026-11-30T10:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "Le nouveau classement Billboard World Albums est tombé et la K-pop y occupe les premières places : ATEEZ, Stray Kids, LNGSHOT, XLOV, TXT, Chaeryeong (ITZY), P1Harmony et ILLIT figurent parmi les artistes en tête. Un beau coup de projecteur pour les groupes de la 4e et de la 5e génération ! 🎧",
-   "url": "https://www.soompi.com/article/1891836wpp/ateez-stray-kids-lngshot-xlov-txt-chaeryeong-p1harmony-illit-and-more-sweep-top-spots-on-billboard-world-albums-chart",
-   "src": "Soompi"
-  },
-  {
-   "id": "n94",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "NMIXX",
-   "title": "NMIXX : le concert de clôture retardé par un souci technique, JYP s'excuse 🙏",
-   "at": "2026-11-29T05:38:00+01:00",
-   "c": "#fb7185",
-   "txt": "Lors de la 2e soirée du concert « EPISODE 1: ZERO FRONTIER » à Incheon le 28 novembre, une panne d'équipement de scène a retardé le début d'environ 30 minutes. D'après JYP, le show a été mis en pause pour une inspection de sécurité urgente avant de reprendre, et une vérification technique complète va suivre.",
-   "url": "https://www.soompi.com/article/1891662wpp/jyp-apologizes-for-nmixx-concert-delay-caused-by-stage-equipment-malfunction",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/11/29143749/NMIXX.jpeg"
-  },
-  {
    "id": "rc-20261129",
    "kind": "news",
    "vtype": "Récap",
@@ -129,19 +104,6 @@
    "url": "https://www.soompi.com/article/1891101wpp/enhypen-to-headline-mad-cool-2027-in-madrid",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/11/27091454/ENHYPEN.jpeg"
-  },
-  {
-   "id": "v43",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "aespa",
-   "title": "aespa dévoile la version anglaise de « KISS N TELL » 💜",
-   "at": "2026-11-27T14:00:00+09:00",
-   "c": "#a78bfa",
-   "txt": "Après le succès de la version japonaise, aespa sort « KISS N TELL (English Ver.) » ce vendredi 27 novembre. Le groupe retrouve aussi ses fans à Séoul pour un fan meeting les 28 et 29 novembre.",
-   "url": "https://www.youtube.com/results?search_query=aespa+KISS+N+TELL+English+Ver",
-   "src": "Recherche YouTube",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/11/27/news-p.v1.20261127.fe320a9644cf4ba0857166c68a3277c2_P1.jpg"
   },
   {
    "id": "m-rosie4b",
@@ -181,17 +143,6 @@
    "src": "Paris La Défense"
   },
   {
-   "id": "c7",
-   "kind": "live",
-   "artist": "Stray Kids",
-   "title": "Stray Kids en concert à Paris le 9 juillet 2027 🎤",
-   "at": "2026-11-19T15:00:00+01:00",
-   "c": "#7c5cff",
-   "txt": "Stray Kids posera ses valises à Paris La Défense Arena (Plenitude Arena, Nanterre) le 9 juillet 2027. Préventes le 18 novembre, mise en vente générale le 19 novembre à 15 h (inscription à la prévente artiste avant le 15 novembre à 21 h) 🎟️",
-   "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357805-stray-kids-in-concert-in-paris-in-2027-everything-you-need-to-know-about-when-tickets-go-on-sale",
-   "src": "Sortiraparis"
-  },
-  {
    "id": "c9",
    "kind": "live",
    "vtype": "Cérémonie",
@@ -216,30 +167,6 @@
    "src": "Soompi"
   },
   {
-   "id": "a25",
-   "kind": "soon",
-   "vtype": "EP",
-   "artist": "1VERSE",
-   "title": "1VERSE prépare son 1er EP « UNCHARTED » 🚀",
-   "at": "2026-12-09T12:00:00+09:00",
-   "c": "#22c55e",
-   "txt": "Une pré-sortie, « Dancing in the Rain », arrive le 24 novembre à 12 h heure de Séoul, avant l’EP complet annoncé pour le 9 décembre.",
-   "url": "https://kpopofficial.com/kpop-comeback-schedule-november-2026/",
-   "src": "KpopOfficial"
-  },
-  {
-   "id": "v44",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "Big Ocean",
-   "title": "Big Ocean sort le single « 촛불하나 (Make a wish) » 🕯️",
-   "at": "2026-11-28T18:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "Big Ocean propose une reprise (remake single) de « 촛불하나 (Make a wish) » ce samedi 28 novembre à 18 h, heure de Séoul.",
-   "url": "https://www.youtube.com/results?search_query=Big+Ocean+Make+a+wish+MV",
-   "src": "Recherche YouTube"
-  },
-  {
    "id": "a28",
    "kind": "soon",
    "vtype": "EP",
@@ -250,45 +177,6 @@
    "txt": "Kim Jiwoong de ZEROBASEONE sortira son premier EP solo, « Noise in Blue », le 14 décembre.",
    "url": "https://www.koreaherald.com/article/10948880",
    "src": "Korea Herald"
-  },
-  {
-   "id": "n84",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "ILLIT",
-   "title": "ILLIT : Moka reprend peu à peu ses activités, l'agence donne des nouvelles 💗",
-   "at": "2026-11-28T16:34:46+09:00",
-   "c": "#f472b6",
-   "txt": "BELIFT LAB a indiqué que Moka reprendra ses activités progressivement, en commençant par celles qu'elle peut assumer sans se surmener, après son message aux fans sur Weverse le 27 novembre. L'agence précise que sa participation aux activités individuelles pourra ne pas être confirmée à l'avance. Plein de bonnes ondes pour elle !",
-   "url": "https://www.soompi.com/article/1891535wpp/belift-lab-shares-update-on-illits-mokas-return-to-activities",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/11/28163243/Moka.jpg"
-  },
-  {
-   "id": "n85",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "ITZY",
-   "title": "ITZY : Chaeryeong souffre de la grippe, trois fan signs sont reportées 🤧",
-   "at": "2026-11-28T13:49:10+09:00",
-   "c": "#fb7185",
-   "txt": "JYP Entertainment a annoncé le 27 novembre que Chaeryeong avait reçu un diagnostic de grippe A le matin même. Trois fan signs prévues les 27, 28 et 29 novembre sont décalées aux 18, 26 et 27 décembre. On lui souhaite un prompt rétablissement !",
-   "url": "https://www.soompi.com/article/1891512wpp/itzys-chaeryeong-postpones-schedule-after-falling-ill",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/11/28134758/Chaeryeong.jpeg"
-  },
-  {
-   "id": "v45",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "RIIZE x PLAVE",
-   "title": "RIIZE x PLAVE : le MV de « Lowkey » est sorti 🤝",
-   "at": "2026-11-30T12:00:00+09:00",
-   "c": "#22d3ee",
-   "txt": "Première collab pour RIIZE et le groupe virtuel PLAVE : « Lowkey » est dispo avec son MV depuis midi à Séoul. Un titre dance aux synthés inspirés du UK garage, avec une grosse basse. Dans le MV, les deux groupes atterrissent dans un monde inconnu avant de danser ensemble !",
-   "url": "https://www.youtube.com/results?search_query=RIIZE+PLAVE+Lowkey+MV",
-   "src": "Recherche YouTube",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/11/30/news-p.v1.20261130.b2dc639485f04d04bbeff335ed074134_P1.jpg"
   },
   {
    "id": "v46",
@@ -317,32 +205,6 @@
    "img": "https://wimg.heraldcorp.com/news/cms/2026/11/30/news-p.v1.20261130.324b6dc560824a8887ab1ccd1bb71ac3_P1.jpg"
   },
   {
-   "id": "n98",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "TAEYEON",
-   "title": "TAEYEON se confie sur « Unspecial » : un pop-up à Séoul et un concert centré sur l'album en 2027 🎤",
-   "at": "2026-11-30T10:29:00+09:00",
-   "c": "#c084fc",
-   "txt": "Dans une interview, TAEYEON cite « In My Head » et « Cheers » parmi ses titres préférés de l'album et annonce que son prochain concert, l'an prochain, sera surtout consacré aux chansons d'« Unspecial ». Côté fans à Séoul : un pop-up de sept jours ouvre à Seongsu du 1er au 7 décembre.",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261130/taeyeon-finds-meaning-in-ordinary-with-deeply-personal-new-album-unspecial",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/11/30/4b9be770-901d-40e2-8d36-aa8099821cf1.jpg"
-  },
-  {
-   "id": "n99",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ENHYPEN",
-   "title": "ENHYPEN : le single « The Sin: Parallel World » numéro 1 du classement quotidien Oricon 🔥",
-   "at": "2026-11-30T10:46:17+09:00",
-   "c": "#fb7185",
-   "txt": "ENHYPEN prend la tête du classement quotidien des singles Oricon avec « The Sin: Parallel World », écoulé à plus de 700 000 exemplaires dès son jour de sortie en Corée. « I Want You » a aussi dominé l'iTunes dans quatre régions. Le groupe fête ses 6 ans et file à Tokyo pour deux concerts au Tokyo Dome les 1er et 2 décembre.",
-   "url": "https://www.koreaherald.com/article/10953641",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/11/30/news-p.v1.20261130.a684834bcb214ceb8619c3ebcc443519_P1.jpg"
-  },
-  {
    "id": "n100",
    "kind": "news",
    "vtype": "Actu",
@@ -367,32 +229,6 @@
    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261130/txts-perfect-storm-debuts-at-no-3-on-billboard-200",
    "src": "The Korea Times",
    "img": "https://newsimg.koreatimes.co.kr/2026/11/30/3e8e035b-09cd-40ef-8acf-ab902074944b.jpeg"
-  },
-  {
-   "id": "v47",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "JACOB (THE BOYZ)",
-   "title": "JACOB (THE BOYZ) dévoile son single solo « gives you hell » 🖤",
-   "at": "2026-11-30T18:00:00+09:00",
-   "c": "#a78bfa",
-   "txt": "Le membre de THE BOYZ sort aujourd'hui son single digital solo « gives you hell », annoncé avec une pochette en noir et blanc. Une ambiance sombre et stylée à découvrir sur sa chaîne officielle !",
-   "url": "https://www.youtube.com/results?search_query=JACOB+THE+BOYZ+gives+you+hell+MV",
-   "src": "Recherche YouTube",
-   "img": "https://cdn.topstarnews.net/news/photo/202611/16277337_2089545_2156_crop.jpg"
-  },
-  {
-   "id": "v48",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "JEON WOONG (AB6IX)",
-   "title": "JEON WOONG (AB6IX) fait ses débuts solo avec « Rewind » ⏪",
-   "at": "2026-11-30T18:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "Le chanteur principal d'AB6IX sort son tout premier single solo, « Rewind » (« 문득 » en coréen), annoncé par son agence Brandnew Music. À écouter dès ce soir à Séoul !",
-   "url": "https://www.youtube.com/results?search_query=JEON+WOONG+AB6IX+Rewind+MV",
-   "src": "Recherche YouTube",
-   "img": "https://image.koreajoongangdaily.com/12994420.jpg?imageId=12994420&x=0&y=17.78&cropw=100&croph=31.85&panox=0&panoy=17.78&panow=100&panoh=31.85&width=1200&height=683"
   },
   {
    "id": "v49",
@@ -420,19 +256,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/01101031/seventeen-hoshi.jpg"
   },
   {
-   "id": "n103",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS",
-   "title": "BTS sacré meilleur groupe de l'année dans les classements annuels Billboard 🏆",
-   "at": "2026-12-01T10:38:04+09:00",
-   "c": "#a78bfa",
-   "txt": "Billboard a dévoilé ses classements de fin d'année : BTS prend la tête de la catégorie duo/groupe et se place n°18 du classement général des artistes. Leur album « Arirang » est devenu le premier album K-pop à passer trois semaines au n°1 du Billboard 200. Huntr/x (n°20), Katseye (n°25), Stray Kids (n°60) et Jennie (n°76) figurent aussi au tableau.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/bts-tops-billboards-yearend-top-duogroup-chart/12999045",
-   "src": "Korea JoongAng Daily",
-   "img": "https://image.koreajoongangdaily.com/12999434.jpg?imageId=12999434&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
-  },
-  {
    "id": "n104",
    "kind": "news",
    "vtype": "K-drama",
@@ -444,30 +267,6 @@
    "url": "https://www.soompi.com/article/1892461wpp/gong-myoung-and-han-hyo-joos-on-your-ground-announces-premiere-date-with-new-poster",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/01110451/on-your-ground.jpg"
-  },
-  {
-   "id": "n105",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Stray Kids",
-   "title": "Stray Kids : le MV de « Divine » dépasse les 100 millions de vues sur YouTube 🎬",
-   "at": "2026-12-01T09:00:00+09:00",
-   "c": "#ef4444",
-   "txt": "Selon le Korea Herald, le MV de « Divine » de Stray Kids vient de franchir la barre des 100 millions de vues sur YouTube. Un nouveau palier à fêter pour les STAY !",
-   "url": "https://www.koreaherald.com/article/10954960",
-   "src": "Korea Herald"
-  },
-  {
-   "id": "n106",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Hanteo Music Awards",
-   "title": "Hanteo Music Awards : retour le 29 janvier, avec un nouveau festival de 3 jours, H-CON 2027 🏆",
-   "at": "2026-11-30T12:00:00+09:00",
-   "c": "#f59e0b",
-   "txt": "Selon le Korea JoongAng Daily, les Hanteo Music Awards reviennent le 29 janvier prochain. Un nouvel événement de trois jours, H-CON 2027, sera ajouté avec des forums, des performances et des rencontres avec les fans.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/hanteo-music-awards-to-return-in-january-along-with-new-threeday-music-industry-festival/12997124",
-   "src": "Korea JoongAng Daily"
   },
   {
    "id": "n107",
@@ -545,17 +344,198 @@
    "img": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.a5198abebc0441bcb11bdfe8bb38f24d_P1.jpg"
   },
   {
-   "id": "n108",
+   "id": "n109",
    "kind": "news",
    "vtype": "Actu",
-   "artist": "EXO-KASE",
-   "title": "EXO-KASE : Kai et Sehun racontent comment est né leur duo 💫",
-   "at": "2026-12-01T16:01:04+09:00",
+   "artist": "TXT, MEOMURU, BESTie",
+   "title": "Circle Chart : TXT et MEOMURU décrochent un double sacre hebdomadaire 📊",
+   "at": "2026-12-01T21:08:00+01:00",
    "c": "#38bdf8",
-   "txt": "Dans un entretien, Kai et Sehun expliquent que l'idée d'une unité, longtemps rêvée par les fans, est venue lors d'un repas. Ils l'ont eux-mêmes proposée à SM Entertainment, qui a accepté. Leur mini-album « Waking Up The City » mise sur la performance.",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/exos-kai-sehun-turn-longtime-fan-wish-into-duo-unit-exo-kase",
+   "txt": "Pour la semaine du 15 au 21 novembre, TXT domine les ventes physiques avec « PERFECT STORM » et les téléchargements avec « Angel Bite ». De son côté, MEOMURU prend la tête du classement numérique global et du streaming, tandis que BESTie arrive n°1 au classement Global K-Pop avec « Love Options ». Chez les groupes de la nouvelle génération, ILLIT reste n°1 au Social Chart. 🎧",
+   "url": "https://www.soompi.com/article/1892777wpp/txt-and-meomuru-earn-double-crowns-on-circle-weekly-charts-bestie-hits-no-1-on-global-chart",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/02050138/TXT-BESTie.jpg"
+  },
+  {
+   "id": "n110",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "CORTIS",
+   "title": "CORTIS : « GREENGREEN » revient au Billboard 200 pour une 20e semaine 💚",
+   "at": "2026-12-01T19:19:00+01:00",
+   "c": "#22c55e",
+   "txt": "Billboard annonce que le 2e EP de CORTIS, « GREENGREEN », est de retour au Billboard 200, à la 187e place. C'est sa 20e semaine dans le classement, et CORTIS devient seulement le 2e groupe de K-pop masculin à y parvenir, après BTS. L'album remonte aussi à la 5e place du classement World Albums. 🎉",
+   "url": "https://www.soompi.com/article/1892767wpp/cortis-becomes-2nd-k-pop-boy-group-in-billboard-200-history-to-chart-album-for-20-weeks",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/02031507/CORTIS.jpeg"
+  },
+  {
+   "id": "n111",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "MEOMURU",
+   "title": "Un titre créé avec l'IA gagne un classement musical télé en Corée, le débat est relancé 🤖",
+   "at": "2026-12-01T07:00:00+09:00",
+   "c": "#a78bfa",
+   "txt": "Selon The Korea Times, « The Adult I Dreamed Of » de MEOMURU, un projet musical conçu avec l'IA, a pris la 1re place d'« Inkigayo » (SBS) avec 4 997 points, devant ILLIT (4 834) et TXT (4 720). C'est une première pour un titre créé avec l'IA sur une émission musicale télé coréenne, et le débat sur la place de la création humaine et le partage des droits repart.",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate",
    "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/12/01/39b434e7-cd38-4480-bd9d-e461a591e3de.jpg"
+   "img": "https://newsimg.koreatimes.co.kr/2026/11/30/8b35d969-1fe9-4066-8688-198c7979286d.jpg"
+  },
+  {
+   "id": "n112",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "KPop Demon Hunters, BTS",
+   "title": "Apple Music 2026 : « Golden » n°4 et « Swim » n°23 au classement mondial 🍎",
+   "at": "2026-12-01T11:50:00+09:00",
+   "c": "#f472b6",
+   "txt": "Dans le classement annuel d'Apple Music, « Golden » (KPop Demon Hunters) se place n°4 au niveau mondial et « Swim » de BTS n°23. En Corée, CORTIS et « RedRed » prennent la tête, devant Hearts2Hearts (« Rude! ») et KiiiKiii (« 404 (New Era) »).",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/golden-swim-land-on-apple-musics-top-songs-of-2026-chart",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/01/f53599ea-5d73-4535-a4ee-849627ca6b18.jpg"
+  },
+  {
+   "id": "n113",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "STAYC",
+   "title": "SM Entertainment va acquérir 74,6 % de High Up Entertainment, l'agence de STAYC 🏢",
+   "at": "2026-12-01T21:27:00+09:00",
+   "c": "#fb923c",
+   "txt": "SM Entertainment annonce l'acquisition de 74,6 % de High Up Entertainment (STAYC, Unchild) pour 10 milliards de wons, via une émission de nouvelles actions. La finalisation est prévue le 18 décembre. D'après The Korea Times, l'opération s'inscrit dans la stratégie multi-labels « SM 3.0 ».",
+   "url": "https://www.koreatimes.co.kr/amp/entertainment/k-pop/20261201/sm-to-acquire-746-stake-in-high-up-entertainment",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/01/1429bf7b-9288-4c5c-8bf7-584fb7f44448.jpg"
+  },
+  {
+   "id": "n114",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS",
+   "title": "BTS : quatre distinctions aux Korea Advertising Awards pour « THE CITY ARIRANG » 🏅",
+   "at": "2026-12-02T10:36:00+09:00",
+   "c": "#8b5cf6",
+   "txt": "Le projet « THE CITY ARIRANG » de BTS remporte quatre prix aux Korea Advertising Awards 2026, dont le Grand Prix Design. Côté Billboard (classements datés du 5 décembre), « ARIRANG » est n°65 au Billboard 200 et « SWIM » n°28 au Global 200 et n°14 au Global Excl. U.S.",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261202/bts-wins-four-honors-for-the-city-arirang-at-korea-advertising-awards",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/02/3ce5fa14-48fd-4e5d-8fd3-4468c17c1420.jpg"
+  },
+  {
+   "id": "n115",
+   "kind": "news",
+   "vtype": "K-drama",
+   "artist": "The Blue Road",
+   "title": "« The Blue Road » prend la tête du classement Netflix des séries non anglophones 🌊",
+   "at": "2026-12-02T09:42:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Avec Son Suk-ku et Eita Nagayama, « The Blue Road » (Netflix, sorti le 20 novembre) est n°1 des séries non anglophones du 23 au 29 novembre avec 3,6 millions de vues. Le K-drama « 100 Days of Deception » est 8e pour sa 3e semaine dans le top 10. 📺",
+   "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261202/the-blue-road-tops-netflixs-non-english-tv-chart",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/02/3fe45cd3-0d7e-4399-85c6-8f45ce259e5a.jpg"
+  },
+  {
+   "id": "n116",
+   "kind": "news",
+   "vtype": "K-drama",
+   "artist": "Crash 2",
+   "title": "« Crash 2 » entame sa 2e moitié avec un record d'audience à 4,4 % 🚓",
+   "at": "2026-12-02T01:05:40+00:00",
+   "c": "#f97316",
+   "txt": "Selon Nielsen Korea, le dernier épisode de « Crash 2 » (ENA, avec Lee Min Ki, Kwak Sun Young et Jisung de NCT) atteint 4,4 % d'audience moyenne nationale, égalant son record de la semaine précédente. Le drame est aussi disponible sur Disney+.",
+   "url": "https://soompi.com/article/1892806wpp/crash-2-heads-into-2nd-half-on-personal-best-in-ratings",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/02100232/Crash-2.jpg"
+  },
+  {
+   "id": "n117",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "XLOV",
+   "title": "XLOV dévoile les premières dates de sa tournée 2027 « L:(O)v or (X) » 🎤",
+   "at": "2026-12-01T11:48:52+00:00",
+   "c": "#ec4899",
+   "txt": "XLOV annonce sa tournée 2027 « L:(O)v or (X) » : départ à Séoul les 9 et 10 janvier, puis étapes à Melbourne, Sydney et Taipei. D'autres villes seront dévoilées prochainement, mais aucune date en Europe n'est annoncée pour l'instant.",
+   "url": "https://soompi.com/article/1892744wpp/xlov-announces-dates-and-cities-for-2027-tour-lov-or-x",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/01204844/xlov-2027-tour.jpg"
+  },
+  {
+   "id": "v53",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "NiziU",
+   "title": "NiziU dévoile « Jolly Jolly », son premier titre de Noël, avec le MV 🎄",
+   "at": "2026-12-02T00:00:00+09:00",
+   "c": "#f43f5e",
+   "txt": "Pour les 6 ans de leurs débuts au Japon, les NiziU sortent « Jolly Jolly », leur tout premier single de fêtes, accompagné de son MV.",
+   "url": "https://www.youtube.com/watch?v=AE8HrVUTqaU",
+   "src": "YouTube",
+   "img": "https://en.koreadaily.com/wp-content/uploads/2026/11/202611230857777236_6b0383626ce26.jpg"
+  },
+  {
+   "id": "v54",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "LEE CHANGSUB (BTOB) x SOLAR (MAMAMOO)",
+   "title": "Lee Changsub (BTOB) et Solar (MAMAMOO) sortent le duo « 아침에 혼자 눈을 뜨더라도 » 🎶",
+   "at": "2026-12-01T18:00:00+09:00",
+   "c": "#60a5fa",
+   "txt": "Le chanteur de BTOB et la voix de MAMAMOO dévoilent un duo de ballade sur ce qu'on aurait voulu se dire après une rupture.",
+   "url": "https://www.youtube.com/results?search_query=이창섭+솔라+아침에+혼자+눈을+뜨더라도+MV",
+   "src": "Recherche YouTube",
+   "img": "https://isplus.com/data/isp/image/2026/12/01/isp20261201000015.800x.0.jpg"
+  },
+  {
+   "id": "v55",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "ONF",
+   "title": "ONF reprend « White » de Fin.K.L, sortie le 2 décembre à 18 h (Séoul) ❄️",
+   "at": "2026-12-02T18:00:00+09:00",
+   "c": "#e2e8f0",
+   "txt": "ONF signe une reprise hivernale du classique « White » de Fin.K.L, avec une intro de cuivres, un son big band et une nouvelle partie rap de WYATT. Le groupe sera en concert à Séoul les 9 et 10 janvier 2027.",
+   "url": "https://www.youtube.com/results?search_query=ONF+White+MV",
+   "src": "Recherche YouTube",
+   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/02/30001103108_16v9.jpg"
+  },
+  {
+   "id": "a29",
+   "kind": "soon",
+   "vtype": "Album",
+   "artist": "Code Kunst (feat. Jungkook)",
+   "title": "Code Kunst sort « Prankstar » le 3 décembre, avec Jungkook sur « Love Is Blind » 🎹",
+   "at": "2026-12-03T18:00:00+09:00",
+   "c": "#a78bfa",
+   "txt": "Le 6e album du producteur Code Kunst sort le 3 décembre à 18 h (Séoul) avec 14 titres. Jungkook (BTS) est confirmé en featuring sur « Love Is Blind ».",
+   "url": "https://varietyindia.com/love-is-blind-bts-jungkook-feature-code-kunsts-album-prankstar-releasing-december-3/",
+   "src": "Variety India",
+   "img": "https://variety.blr1.cdn.digitaloceanspaces.com/2026/11/Code-Kunst-Jungkook.png"
+  },
+  {
+   "id": "a30",
+   "kind": "soon",
+   "vtype": "Album",
+   "artist": "MARK",
+   "title": "MARK publie son album « WINDMILL » le 4 décembre 🌬️",
+   "at": "2026-12-04T14:00:00+09:00",
+   "c": "#34d399",
+   "txt": "L'ancien membre de NCT sort son album studio « WINDMILL » (12 titres) le 4 décembre. Le titre phare s'appelle « What's Your Dream?, Don't Have One. » et « My Friend » ainsi que « Happiest » sont déjà sortis.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/singer-mark-to-release-new-album-windmill-in-december/12985367",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/12584417.jpg?imageId=12584417&x=0&y=7.32&cropw=100&croph=65.15&panox=0&panoy=7.32&panow=100&panoh=65.15&width=1200&height=683"
+  },
+  {
+   "id": "a25",
+   "kind": "soon",
+   "vtype": "EP",
+   "artist": "1VERSE",
+   "title": "1VERSE prépare son 1er EP « UNCHARTED » 🚀",
+   "at": "2026-12-09T12:00:00+09:00",
+   "c": "#22c55e",
+   "txt": "Une pré-sortie, « Dancing in the Rain », arrive le 24 novembre à 12 h heure de Séoul, avant l’EP complet annoncé pour le 9 décembre.",
+   "url": "https://kpopofficial.com/kpop-comeback-schedule-november-2026/",
+   "src": "KpopOfficial"
   }
  ],
  "dramas": [
@@ -610,18 +590,6 @@
    "src": "Koreaboo"
   },
   {
-   "id": "d14",
-   "title": "The Blue Road",
-   "pf": "Netflix",
-   "st": "airing",
-   "at": "2026-11-20T17:00:00+09:00",
-   "sched": "8 épisodes le 20 nov.",
-   "cast": "Son Suk-ku, Eita Nagayama",
-   "txt": "Un policier de Séoul et un policier de Tokyo traquent ensemble un tueur qui laisse des messages entre la Corée et le Japon 🔎",
-   "url": "https://www.whats-on-netflix.com/news/k-dramas/k-dramas-coming-to-netflix-november-2026/",
-   "src": "What's on Netflix"
-  },
-  {
    "id": "d16",
    "title": "Good Partner 2",
    "pf": "Viki",
@@ -661,7 +629,7 @@
    "id": "d21",
    "title": "Nine to Six",
    "pf": "Prime Video",
-   "st": "new",
+   "st": "airing",
    "at": "2026-11-25T21:00:00+09:00",
    "sched": "Début le 25 nov. · mercredis et jeudis · 12 épisodes",
    "cast": "Distribution à confirmer",
