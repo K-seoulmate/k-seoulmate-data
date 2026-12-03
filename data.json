@@ -574,6 +574,66 @@
    "url": "https://www.soompi.com/article/1893467wpp/watch-jang-nara-kim-hye-yoon-p-o-park-hae-jin-and-more-showcase-playful-chemistry-on-set-of-good-partner-2",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/03174311/good-partner-3-.png"
+  },
+  {
+   "id": "m-live-straykids-nanterre-0907",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "Stray Kids",
+   "title": "Nanterre, 9 juillet 2027",
+   "at": "2027-07-09T20:00:00+02:00",
+   "c": "#3a3a5e",
+   "txt": "Stray Kids lancent leur tournée RUN IT à la Plenitude Arena de Nanterre (ex-Paris La Défense Arena) ! 🔥 Heure à confirmer.",
+   "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357805-stray-kids-in-concert-in-paris-in-2027-ticket-prices-and-when-tickets-go-on-sale",
+   "src": "Sortiraparis"
+  },
+  {
+   "id": "m-live-straykids-nanterre-1007",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "Stray Kids",
+   "title": "Nanterre, 10 juillet 2027",
+   "at": "2027-07-10T20:00:00+02:00",
+   "c": "#3a3a5e",
+   "txt": "Deuxième soir pour Stray Kids et leur tournée RUN IT à la Plenitude Arena de Nanterre ! 🐺 Heure à confirmer.",
+   "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357805-stray-kids-in-concert-in-paris-in-2027-ticket-prices-and-when-tickets-go-on-sale",
+   "src": "Sortiraparis"
+  },
+  {
+   "id": "m-live-newbeat-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "NEWBEAT",
+   "title": "Paris, 15 décembre 2026",
+   "at": "2026-12-15T19:30:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "NEWBEAT débarque au Café de la Danse avec BREAK THE SOUND ! 🎶 Concert à 19h30.",
+   "url": "https://shotgun.live/events/newbeat-break-the-sound-paris",
+   "src": "Shotgun"
+  },
+  {
+   "id": "m-live-mcnd-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "MCND",
+   "title": "Paris, 8 décembre 2026",
+   "at": "2026-12-08T20:00:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "MCND en concert au Café de la Danse à Paris ! 🎤 Rendez-vous à 20h.",
+   "url": "https://75.agendaculturel.fr/concert/mcnd.html",
+   "src": "Agenda Culturel Paris"
+  },
+  {
+   "id": "m-live-evnne-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "EVNNE",
+   "title": "Paris, 14 février 2027",
+   "at": "2027-02-14T19:30:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "EVNNE fête la Saint-Valentin au Bataclan avec leur tournée ONE TAKE ! 💕 Billetterie à confirmer.",
+   "url": "https://75.agendaculturel.fr/concert/evnne.html",
+   "src": "Agenda Culturel Paris"
   }
  ],
  "dramas": [
