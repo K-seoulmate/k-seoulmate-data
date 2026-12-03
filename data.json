@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:47:39.961Z",
+ "updated": "2026-12-03T16:47:10.634Z",
  "poll": {
   "q": "Ton week-end K-pop idéal ? 🎄",
   "o": [
@@ -634,6 +634,32 @@
    "txt": "EVNNE fête la Saint-Valentin au Bataclan avec leur tournée ONE TAKE ! 💕 Billetterie à confirmer.",
    "url": "https://75.agendaculturel.fr/concert/evnne.html",
    "src": "Agenda Culturel Paris"
+  },
+  {
+   "id": "v58",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "Na Yoon Kwon & Kyungmin (TWS)",
+   "title": "Na Yoon Kwon et Kyungmin (TWS) reprennent « Expectation » en duo 🎶",
+   "at": "2026-12-03T18:00:00+09:00",
+   "c": "#f472b6",
+   "txt": "Vingt ans après sa sortie en 2005, le tube « Expectation » de Na Yoon Kwon revient en version duo avec Kyungmin de TWS. Le single numérique est disponible depuis le 3 décembre à 18 h (heure de Séoul), selon l'agence S27M Entertainment.",
+   "url": "https://www.youtube.com/results?search_query=Na+Yoon+Kwon+Kyungmin+TWS+Expectation+MV",
+   "src": "Recherche YouTube",
+   "img": "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high,sharpen=2/21/2026/12/2026120309215193679_1.jpg"
+  },
+  {
+   "id": "v59",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "LISA",
+   "title": "LISA sort son single de fêtes « Christmas Came Early » 🎄",
+   "at": "2026-12-03T00:00:00+09:00",
+   "c": "#fb7185",
+   "txt": "Après avoir dévoilé un extrait lors de la dernière soirée de sa résidence « Viva La Lisa » à Las Vegas, LISA publie le 3 décembre son single de Noël « Christmas Came Early ».",
+   "url": "https://www.youtube.com/results?search_query=LISA+Christmas+Came+Early",
+   "src": "Recherche YouTube",
+   "img": "https://www.designscene.net/wp-content/uploads/2026/11/LISA-Christmas-Came-Early-f.webp"
   }
  ],
  "dramas": [
