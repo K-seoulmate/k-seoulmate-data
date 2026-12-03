@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:51:52.421Z",
+ "updated": "2026-12-03T09:47:39.961Z",
  "poll": {
   "q": "Ton week-end K-pop idéal ? 🎄",
   "o": [
@@ -179,19 +179,6 @@
    "src": "Korea Herald"
   },
   {
-   "id": "v46",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "TAEYEON",
-   "title": "TAEYEON : « Unspecial », 4e album et MV du titre phare 💿",
-   "at": "2026-11-30T18:00:00+09:00",
-   "c": "#a78bfa",
-   "txt": "TAEYEON sort son 4e album « Unspecial » (12 titres, de la R&B à la ballade) accompagné d'un MV pour le titre principal. Elle le décrit comme son album le plus « Taeyeon » de 2026 !",
-   "url": "https://www.youtube.com/results?search_query=TAEYEON+Unspecial+MV",
-   "src": "Recherche YouTube",
-   "img": "https://newsimg.koreatimes.co.kr/2026/11/30/4b9be770-901d-40e2-8d36-aa8099821cf1.jpg"
-  },
-  {
    "id": "n97",
    "kind": "news",
    "vtype": "Coulisses",
@@ -307,19 +294,6 @@
    "img": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.a5198abebc0441bcb11bdfe8bb38f24d_P1.jpg"
   },
   {
-   "id": "n109",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "TXT, MEOMURU, BESTie",
-   "title": "Circle Chart : TXT et MEOMURU décrochent un double sacre hebdomadaire 📊",
-   "at": "2026-12-01T21:08:00+01:00",
-   "c": "#38bdf8",
-   "txt": "Pour la semaine du 15 au 21 novembre, TXT domine les ventes physiques avec « PERFECT STORM » et les téléchargements avec « Angel Bite ». De son côté, MEOMURU prend la tête du classement numérique global et du streaming, tandis que BESTie arrive n°1 au classement Global K-Pop avec « Love Options ». Chez les groupes de la nouvelle génération, ILLIT reste n°1 au Social Chart. 🎧",
-   "url": "https://www.soompi.com/article/1892777wpp/txt-and-meomuru-earn-double-crowns-on-circle-weekly-charts-bestie-hits-no-1-on-global-chart",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/02050138/TXT-BESTie.jpg"
-  },
-  {
    "id": "n110",
    "kind": "news",
    "vtype": "Actu",
@@ -344,19 +318,6 @@
    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate",
    "src": "The Korea Times",
    "img": "https://newsimg.koreatimes.co.kr/2026/11/30/8b35d969-1fe9-4066-8688-198c7979286d.jpg"
-  },
-  {
-   "id": "n112",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "KPop Demon Hunters, BTS",
-   "title": "Apple Music 2026 : « Golden » n°4 et « Swim » n°23 au classement mondial 🍎",
-   "at": "2026-12-01T11:50:00+09:00",
-   "c": "#f472b6",
-   "txt": "Dans le classement annuel d'Apple Music, « Golden » (KPop Demon Hunters) se place n°4 au niveau mondial et « Swim » de BTS n°23. En Corée, CORTIS et « RedRed » prennent la tête, devant Hearts2Hearts (« Rude! ») et KiiiKiii (« 404 (New Era) »).",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/golden-swim-land-on-apple-musics-top-songs-of-2026-chart",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/12/01/f53599ea-5d73-4535-a4ee-849627ca6b18.jpg"
   },
   {
    "id": "n113",
@@ -411,19 +372,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/02100232/Crash-2.jpg"
   },
   {
-   "id": "n117",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "XLOV",
-   "title": "XLOV dévoile les premières dates de sa tournée 2027 « L:(O)v or (X) » 🎤",
-   "at": "2026-12-01T11:48:52+00:00",
-   "c": "#ec4899",
-   "txt": "XLOV annonce sa tournée 2027 « L:(O)v or (X) » : départ à Séoul les 9 et 10 janvier, puis étapes à Melbourne, Sydney et Taipei. D'autres villes seront dévoilées prochainement, mais aucune date en Europe n'est annoncée pour l'instant.",
-   "url": "https://soompi.com/article/1892744wpp/xlov-announces-dates-and-cities-for-2027-tour-lov-or-x",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/01204844/xlov-2027-tour.jpg"
-  },
-  {
    "id": "v53",
    "kind": "video",
    "vtype": "MV",
@@ -461,19 +409,6 @@
    "url": "https://www.youtube.com/results?search_query=ONF+White+MV",
    "src": "Recherche YouTube",
    "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/02/30001103108_16v9.jpg"
-  },
-  {
-   "id": "a29",
-   "kind": "soon",
-   "vtype": "Album",
-   "artist": "Code Kunst (feat. Jungkook)",
-   "title": "Code Kunst sort « Prankstar » le 3 décembre, avec Jungkook sur « Love Is Blind » 🎹",
-   "at": "2026-12-03T18:00:00+09:00",
-   "c": "#a78bfa",
-   "txt": "Le 6e album du producteur Code Kunst sort le 3 décembre à 18 h (Séoul) avec 14 titres. Jungkook (BTS) est confirmé en featuring sur « Love Is Blind ».",
-   "url": "https://varietyindia.com/love-is-blind-bts-jungkook-feature-code-kunsts-album-prankstar-releasing-december-3/",
-   "src": "Variety India",
-   "img": "https://variety.blr1.cdn.digitaloceanspaces.com/2026/11/Code-Kunst-Jungkook.png"
   },
   {
    "id": "a30",
@@ -576,16 +511,69 @@
    "src": "Korea JoongAng Daily"
   },
   {
-   "id": "n123",
+   "id": "v57",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "Code Kunst (feat. Jungkook)",
+   "title": "« Love Is Blind » : Jungkook (BTS) et Code Kunst dévoilent leur collab, album « Prankstar » sorti 🎹",
+   "at": "2026-12-03T18:00:00+09:00",
+   "c": "#a78bfa",
+   "txt": "« Prankstar », 6e album de Code Kunst (14 titres), est sorti le 3 décembre à 18 h à Séoul. « Love Is Blind », avec Jungkook de BTS, est l'un des deux titres phares, aux côtés de « Prankstar » avec DPR IAN.",
+   "url": "https://www.youtube.com/results?search_query=Code+Kunst+Love+Is+Blind+Jung+Kook+MV",
+   "src": "Recherche YouTube",
+   "img": "https://businessupturn.com/uploads/media/1796289539881-82dwnn-image-1795694476448.webp"
+  },
+  {
+   "id": "n124",
    "kind": "news",
    "vtype": "Actu",
-   "artist": "LISA",
-   "title": "LISA dévoile le single de fête « Christmas Came Early », sortie le 3 décembre 🎄",
-   "at": "2026-11-30T12:00:00-08:00",
+   "artist": "ZEROBASEONE",
+   "title": "ZEROBASEONE dévoile les étapes de sa tournée mondiale 2027 « INTO THE V » 🌍",
+   "at": "2026-12-03T05:43:00+00:00",
+   "c": "#38bdf8",
+   "txt": "La tournée démarre à Séoul du 5 au 7 février 2027, puis passe par Kaohsiung, Singapour, Tokyo, Seattle, San Francisco, Los Angeles, Dallas, Chicago et New York. Le visuel laisse entendre que d'autres dates seront annoncées ; aucune étape en Europe pour l'instant.",
+   "url": "https://www.soompi.com/article/1893335wpp/zerobaseone-announces-stops-for-2027-world-tour-into-the-v",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/03144218/xb1-.jpeg"
+  },
+  {
+   "id": "n125",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "TWS (Hanjin)",
+   "title": "Hanjin (TWS) fait une pause cette semaine, dont les AAA 2026, pour raison de santé 💙",
+   "at": "2026-12-03T07:56:00+00:00",
+   "c": "#f59e0b",
+   "txt": "PLEDIS Entertainment annonce que Hanjin ne participera pas aux activités prévues cette semaine, y compris les AAA 2026, pour des raisons de santé. L'agence indique qu'il a besoin de repos et de temps pour récupérer, et demande la compréhension des fans.",
+   "url": "https://www.soompi.com/article/1893419wpp/twss-hanjin-to-sit-out-2026-aaa-and-this-weeks-activities-due-to-health-reasons",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/03165626/tws-hanjin2.jpg"
+  },
+  {
+   "id": "n126",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Inkigayo, Music Bank",
+   "title": "« Inkigayo » en pause pendant 4 semaines, retour prévu le 10 janvier 📺",
+   "at": "2026-12-03T08:24:00+00:00",
    "c": "#ec4899",
-   "txt": "LISA annonce un single de Noël surprise, « Christmas Came Early », attendu le 3 décembre, après ses concerts à Las Vegas.",
-   "url": "https://www.designscene.net/2026/11/lisa-christmas-came-early.html",
-   "src": "Design Scene"
+   "txt": "Le programme musical de SBS annonce sur son site officiel qu'il ne sera pas diffusé les 13, 20 et 27 décembre ni le 3 janvier, pour revenir le 10 janvier 2027. Soompi indique aussi une pause de 4 semaines pour « Music Bank ».",
+   "url": "https://www.soompi.com/article/1893461wpp/inkigayo-to-not-air-for-4-weeks",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/10/18120151/Inkigayo.jpg"
+  },
+  {
+   "id": "n127",
+   "kind": "news",
+   "vtype": "K-drama",
+   "artist": "Good Partner 2",
+   "title": "« Good Partner 2 » : Jang Nara, Kim Hye Yoon et le casting complices en coulisses 🎬",
+   "at": "2026-12-03T08:39:00+00:00",
+   "c": "#22c55e",
+   "txt": "Une vidéo de tournage montre la bonne ambiance entre Jang Nara, Kim Hye Yoon, P.O, Park Hae Jin et le reste du casting sur le plateau du K-drama, disponible sur Viki.",
+   "url": "https://www.soompi.com/article/1893467wpp/watch-jang-nara-kim-hye-yoon-p-o-park-hae-jin-and-more-showcase-playful-chemistry-on-set-of-good-partner-2",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/03174311/good-partner-3-.png"
   }
  ],
  "dramas": [
