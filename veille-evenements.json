@@ -119,6 +119,21 @@
    "cle": "https://dlgaming.fr/d-awards-2027-a-paris-la-premiere-ceremonie-k-pop-en-europe-aura-lieu-en-janvier-idA4786.html|D Awards Paris 2027 – première cérémonie K-pop en Europe|2027-01-15",
    "statut": "propose",
    "vu": "2026-12-02"
+  },
+  {
+   "cle": "https://shotgun.live/fr/festivals/marche-de-noel-coreen|Marché de Noël coréen – Village Coréen|2026-12-06",
+   "statut": "propose",
+   "vu": "2026-12-03"
+  },
+  {
+   "cle": "https://www.accorarena.com/fr/programmation/2026-27-aespa-live-toursynkcomplaexity--ccab2|aespa LIVE TOUR – SYNK : COMPLAEXITY à l'Accor Arena|2027-02-02",
+   "statut": "propose",
+   "vu": "2026-12-03"
+  },
+  {
+   "cle": "https://www.fnacspectacles.com/event/k-pop-forever-tournee-la-seine-musicale-boulogne-billancourt-21076318/|K-Pop Forever ! à La Seine Musicale|2026-12-18",
+   "statut": "propose",
+   "vu": "2026-12-03"
   }
  ],
  "candidats": [
@@ -418,6 +433,43 @@
    "venue": "Plenitude Arena (Paris La Défense Arena), 99 Jardins de l'Arche, Nanterre",
    "desc": "La toute première cérémonie D Awards en Europe débarque en Île-de-France les 15 et 16 janvier 2027 ! Au programme : concerts et remises de prix avec des artistes annoncés comme TXT, JIHYO ou JONGHO. Les détails de billetterie sont à suivre sur le site officiel.",
    "url": "https://dlgaming.fr/d-awards-2027-a-paris-la-premiere-ceremonie-k-pop-en-europe-aura-lieu-en-janvier-idA4786.html"
+  },
+  {
+   "id": "v-20261203-1",
+   "city": "Paris",
+   "by": "Village Coréen",
+   "title": "Marché de Noël coréen : K-pop, K-food et K-beauty",
+   "type": "conv",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "venue": "Nama – Nazareth Market, 43 rue Notre-Dame-de-Nazareth, Paris 3e",
+   "price": "5 €",
+   "desc": "Un marché de Noël 100 % coréen de 400 m² dans le Marais : K-pop, street food, K-beauty, artisanat et animations. Parfait pour une sortie entre fans et dénicher des cadeaux de Noël !",
+   "url": "https://shotgun.live/fr/festivals/marche-de-noel-coreen"
+  },
+  {
+   "id": "v-20261203-2",
+   "city": "Paris",
+   "by": "Live Nation / Accor Arena",
+   "title": "aespa – LIVE TOUR « SYNK : COMPLAEXITY » à l'Accor Arena",
+   "type": "live",
+   "date": "2027-02-02",
+   "venue": "Accor Arena, 8 boulevard de Bercy, Paris 12e",
+   "price": "à partir de 62 €",
+   "desc": "Le girl group aespa débarque à Paris-Bercy pour sa tournée SYNK : COMPLAEXITY. Une grosse soirée à ne pas rater pour les MY !",
+   "url": "https://www.livenation.fr/aespa-tickets-adp1422768"
+  },
+  {
+   "id": "v-20261203-3",
+   "city": "Paris",
+   "by": "Fnac Spectacles (billetterie)",
+   "title": "K-Pop Forever ! à La Seine Musicale",
+   "type": "live",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "venue": "La Seine Musicale, Île Seguin, Boulogne-Billancourt",
+   "desc": "Le show hommage à la K-pop avec les hits de BLACKPINK, BTS et TWICE, mis en scène avec chorégraphies. Billetterie indiquée indisponible, des places peuvent se libérer.",
+   "url": "https://www.fnacspectacles.com/event/k-pop-forever-tournee-la-seine-musicale-boulogne-billancourt-21076318/"
   }
  ]
 }
