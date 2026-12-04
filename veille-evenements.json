@@ -134,6 +134,16 @@
    "cle": "https://www.fnacspectacles.com/event/k-pop-forever-tournee-la-seine-musicale-boulogne-billancourt-21076318/|K-Pop Forever ! à La Seine Musicale|2026-12-18",
    "statut": "propose",
    "vu": "2026-12-03"
+  },
+  {
+   "cle": "https://billetterie-indigo-productions.tickandlive.com/tournee/k-pop-forever|K-Pop Forever ! au Liberté de Rennes|2026-12-12",
+   "statut": "propose",
+   "vu": "2026-12-04"
+  },
+  {
+   "cle": "https://label-ln.trium.fr/fr/t/-/event/64762|K-Pop Forever au Zénith de Dijon|2026-12-20",
+   "statut": "propose",
+   "vu": "2026-12-04"
   }
  ],
  "candidats": [
@@ -470,6 +480,32 @@
    "venue": "La Seine Musicale, Île Seguin, Boulogne-Billancourt",
    "desc": "Le show hommage à la K-pop avec les hits de BLACKPINK, BTS et TWICE, mis en scène avec chorégraphies. Billetterie indiquée indisponible, des places peuvent se libérer.",
    "url": "https://www.fnacspectacles.com/event/k-pop-forever-tournee-la-seine-musicale-boulogne-billancourt-21076318/"
+  },
+  {
+   "id": "v-20261204-1",
+   "city": "Rennes",
+   "by": "Indigo Productions",
+   "title": "K-Pop Forever ! au Liberté de Rennes",
+   "type": "live",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "venue": "Le Liberté, Rennes",
+   "price": "44 à 74 €",
+   "desc": "Un show live qui revisite les tubes de BLACKPINK, BTS ou TWICE sur grande scène. Une soirée à chanter et danser entre fans, juste avant Noël !",
+   "url": "https://billetterie-indigo-productions.tickandlive.com/tournee/k-pop-forever"
+  },
+  {
+   "id": "v-20261204-2",
+   "city": "Dijon",
+   "by": "Label LN",
+   "title": "K-Pop Forever au Zénith de Dijon",
+   "type": "live",
+   "date": "2026-12-20",
+   "time": "16:00",
+   "venue": "Zénith de Dijon, Dijon",
+   "price": "44 à 74 €",
+   "desc": "Un dimanche après-midi K-pop avec un show qui reprend les gros hits de BLACKPINK, BTS ou TWICE. Idéal pour y aller en bande de fans !",
+   "url": "https://label-ln.trium.fr/fr/t/-/event/64762"
   }
  ]
 }
