@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03T16:47:10.634Z",
+ "updated": "2026-12-04T04:52:52.802Z",
  "poll": {
-  "q": "Ton week-end K-pop idéal ? 🎄",
+  "q": "Quel titre de Noël K-pop tu écoutes en boucle ? 🎄",
   "o": [
-   "Marathon de MV 🎬",
-   "Danse devant le miroir 💃",
-   "Playlist de Noël K-pop 🎅",
-   "K-drama sous la couette 🍿"
+   "AKMU · « The Guest » 🎁",
+   "Apink · « Christmas Recipe » 🍪",
+   "NiziU · « Jolly Jolly » 🔔",
+   "LISA · « Christmas Came Early » 🎅"
   ]
  },
  "events": [
@@ -218,19 +218,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/01101031/seventeen-hoshi.jpg"
   },
   {
-   "id": "n104",
-   "kind": "news",
-   "vtype": "K-drama",
-   "artist": "On Your Ground",
-   "title": "« On Your Ground » : Han Hyo Joo et Gong Myoung, première le 25 décembre 📺",
-   "at": "2026-12-01T12:11:36+09:00",
-   "c": "#fb923c",
-   "txt": "MBC annonce la date de diffusion de « On Your Ground » : ce sera le 25 décembre à 21 h 50 (heure de Corée), avec un nouveau poster. Gong Myoung y joue un joueur de baseball dont la carrière stagne, qui retrouve le terrain après sa rencontre avec une ancienne avocate devenue agente, jouée par Han Hyo Joo.",
-   "url": "https://www.soompi.com/article/1892461wpp/gong-myoung-and-han-hyo-joos-on-your-ground-announces-premiere-date-with-new-poster",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/01110451/on-your-ground.jpg"
-  },
-  {
    "id": "m-live-ateez-lyon",
    "kind": "live",
    "vtype": "Concert",
@@ -292,32 +279,6 @@
    "url": "https://www.youtube.com/results?search_query=AKMU+The+Guest+손님+MV",
    "src": "Recherche YouTube",
    "img": "https://wimg.heraldcorp.com/news/cms/2026/11/26/news-p.v1.20261126.a5198abebc0441bcb11bdfe8bb38f24d_P1.jpg"
-  },
-  {
-   "id": "n110",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "CORTIS",
-   "title": "CORTIS : « GREENGREEN » revient au Billboard 200 pour une 20e semaine 💚",
-   "at": "2026-12-01T19:19:00+01:00",
-   "c": "#22c55e",
-   "txt": "Billboard annonce que le 2e EP de CORTIS, « GREENGREEN », est de retour au Billboard 200, à la 187e place. C'est sa 20e semaine dans le classement, et CORTIS devient seulement le 2e groupe de K-pop masculin à y parvenir, après BTS. L'album remonte aussi à la 5e place du classement World Albums. 🎉",
-   "url": "https://www.soompi.com/article/1892767wpp/cortis-becomes-2nd-k-pop-boy-group-in-billboard-200-history-to-chart-album-for-20-weeks",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/02031507/CORTIS.jpeg"
-  },
-  {
-   "id": "n111",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "MEOMURU",
-   "title": "Un titre créé avec l'IA gagne un classement musical télé en Corée, le débat est relancé 🤖",
-   "at": "2026-12-01T07:00:00+09:00",
-   "c": "#a78bfa",
-   "txt": "Selon The Korea Times, « The Adult I Dreamed Of » de MEOMURU, un projet musical conçu avec l'IA, a pris la 1re place d'« Inkigayo » (SBS) avec 4 997 points, devant ILLIT (4 834) et TXT (4 720). C'est une première pour un titre créé avec l'IA sur une émission musicale télé coréenne, et le débat sur la place de la création humaine et le partage des droits repart.",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/ai-voiced-song-beats-txt-illit-to-top-local-music-show-reigniting-debate",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/11/30/8b35d969-1fe9-4066-8688-198c7979286d.jpg"
   },
   {
    "id": "n113",
@@ -434,19 +395,6 @@
    "txt": "Une pré-sortie, « Dancing in the Rain », arrive le 24 novembre à 12 h heure de Séoul, avant l’EP complet annoncé pour le 9 décembre.",
    "url": "https://kpopofficial.com/kpop-comeback-schedule-november-2026/",
    "src": "KpopOfficial"
-  },
-  {
-   "id": "n118",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS, Stray Kids, KATSEYE",
-   "title": "Billboard 2026 : BTS et Stray Kids en tête des classements de fin d’année 🏆",
-   "at": "2026-12-01T14:52:39+09:00",
-   "c": "#f472b6",
-   "txt": "Billboard a dévoilé ses classements de fin d’année 2026. BTS devient le premier groupe à remporter trois fois le titre « Top Artists Duo/Groupe » (après 2020 et 2021) et se classe 18e artiste tous genres confondus, le meilleur rang pour un artiste coréen cette année. « Swim » est 40e du Hot 100 de fin d’année. Stray Kids est le premier groupe K-pop à gagner « Top Album Sales Artists » de l’année, et KATSEYE finit 3e des duos et groupes. 💫",
-   "url": "https://www.koreaherald.com/article/10955454",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/01/news-p.v1.20261201.b3413186ae8544bebfc4b088a1b0d668_P1.jpg"
   },
   {
    "id": "n119",
@@ -660,6 +608,58 @@
    "url": "https://www.youtube.com/results?search_query=LISA+Christmas+Came+Early",
    "src": "Recherche YouTube",
    "img": "https://www.designscene.net/wp-content/uploads/2026/11/LISA-Christmas-Came-Early-f.webp"
+  },
+  {
+   "id": "n128",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Rescene",
+   "title": "Rescene en tête des tendances YouTube Corée 2026 🎉",
+   "at": "2026-12-04T11:47:05+09:00",
+   "c": "#f472b6",
+   "txt": "Le bilan annuel de YouTube Corée place Rescene au sommet du classement des sujets tendance de 2026. Woni, la leader du groupe, anime une chaîne de divertissement arrivée n°1 des créateurs par croissance d'abonnés. Côté musique, les artistes féminines occupent 9 places sur 10 dans le top des titres les plus populaires.",
+   "url": "https://www.koreaherald.com/article/10959288",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.033df4797e074a0fa2db908fbb7b0965_P1.jpg"
+  },
+  {
+   "id": "n129",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "HYBE",
+   "title": "HYBE ouvre une expo de lightsticks officiels à Séoul 💡",
+   "at": "2026-12-04T11:29:55+09:00",
+   "c": "#a78bfa",
+   "txt": "Du 15 au 27 décembre, le siège de HYBE à Yongsan accueille une expo-vente avec les lightsticks officiels de 14 groupes et artistes, soit environ 1 200 pièces devant un mur vidéo. L'idée : faire revivre aux fans l'ambiance des concerts dans un autre cadre.",
+   "url": "https://www.koreaherald.com/article/10959243",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.dbc7d6b6c3064c44b956cc352abdb245_P1.png"
+  },
+  {
+   "id": "n130",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS",
+   "title": "Rolling Stone : « Hooligan » de BTS n°19 des meilleurs titres de 2026 🎸",
+   "at": "2026-12-04T11:31:42+09:00",
+   "c": "#22c55e",
+   "txt": "Le magazine place « Hooligan », face B de l'album « Arirang », au 19e rang de ses 100 meilleurs titres de l'année. L'album est 26e de la liste des albums, seule entrée K-pop. Il a aussi dominé le classement annuel d'albums de Billboard Japan, et « Swim » est n°54 du Hot 100 annuel de Billboard.",
+   "url": "https://www.koreaherald.com/article/10959257",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.9a1bb4f07a55405eb8dd8b415c7bf1d3_P1.jpg"
+  },
+  {
+   "id": "a31",
+   "kind": "soon",
+   "vtype": "Single",
+   "artist": "Kim Jonghyeon",
+   "title": "Kim Jonghyeon sort « Happiness Score » le 4 décembre 😊",
+   "at": "2026-12-04T18:00:00+09:00",
+   "c": "#fbbf24",
+   "txt": "Premier titre depuis son retour du service militaire en mars, avec des teasers sur le thème du bonheur. Un fan concert suit le 13 décembre au Mapo Arts Center, à Séoul.",
+   "url": "https://sports.khan.co.kr/en/article/202611302201017/",
+   "src": "Sports Kyunghyang",
+   "img": "https://images.khan.co.kr/article/2026/11/30/news-p.v1.20261130.9f817f33de804661a358b1dea9a04ae2_P1.jpg"
   }
  ],
  "dramas": [
