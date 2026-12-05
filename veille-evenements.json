@@ -144,6 +144,16 @@
    "cle": "https://label-ln.trium.fr/fr/t/-/event/64762|K-Pop Forever au Zénith de Dijon|2026-12-20",
    "statut": "propose",
    "vu": "2026-12-04"
+  },
+  {
+   "cle": "https://www.parisladefense.com/en/news/events/enhyphen-concert-paris-defense-arena-saturday-february-27-2027|ENHYPEN en concert à la Plenitude Arena|2027-02-27",
+   "statut": "propose",
+   "vu": "2026-12-05"
+  },
+  {
+   "cle": "https://www.jds.fr/lyon/spectacles/spectacle-musical/k-pop-shadow-hunters-tournee-1387898_A|K-Pop Shadow Hunters (Lyon)|2027-01-03",
+   "statut": "refuse",
+   "vu": "2026-12-05"
   }
  ],
  "candidats": [
@@ -506,6 +516,18 @@
    "price": "44 à 74 €",
    "desc": "Un dimanche après-midi K-pop avec un show qui reprend les gros hits de BLACKPINK, BTS ou TWICE. Idéal pour y aller en bande de fans !",
    "url": "https://label-ln.trium.fr/fr/t/-/event/64762"
+  },
+  {
+   "id": "v-20261205-1",
+   "city": "Paris",
+   "by": "Plenitude Arena (promoteur non précisé)",
+   "title": "ENHYPEN en concert à la Plenitude Arena (Nanterre)",
+   "type": "live",
+   "date": "2027-02-27",
+   "venue": "Plenitude Arena, 99 Jardins de l'Arche, Nanterre",
+   "price": "de 78,50 € à 209,40 €",
+   "desc": "ENHYPEN débarque en Île-de-France pour un concert à la Plenitude Arena ! Une grosse soirée en perspective pour les Engenes. L'horaire n'est pas encore précisé : à confirmer auprès de la salle.",
+   "url": "https://www.parisladefense.com/en/news/events/enhyphen-concert-paris-defense-arena-saturday-february-27-2027"
   }
  ]
 }
