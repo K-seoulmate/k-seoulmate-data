@@ -154,6 +154,41 @@
    "cle": "https://www.jds.fr/lyon/spectacles/spectacle-musical/k-pop-shadow-hunters-tournee-1387898_A|K-Pop Shadow Hunters (Lyon)|2027-01-03",
    "statut": "refuse",
    "vu": "2026-12-05"
+  },
+  {
+   "cle": "https://shotgun.live/events/newbeat-break-the-sound-paris|NEWBEAT – Break The Sound à Paris|2026-12-15",
+   "statut": "propose",
+   "vu": "2026-12-06"
+  },
+  {
+   "cle": "https://shotgun.live/events/ntx-2027-europe-tour-x-connect-paris|NTX – 2027 Europe Tour « X:Connect » à Paris|2027-01-20",
+   "statut": "propose",
+   "vu": "2026-12-06"
+  },
+  {
+   "cle": "https://www.jds.fr/paris/concerts/pop-folk/2026-verivery-concert-give-me-five-keep-that-vibe-europe-1717238_A|VERIVERY – Give Me Five, Keep That Vibe (Europe) au Bataclan|2026-12-11",
+   "statut": "propose",
+   "vu": "2026-12-06"
+  },
+  {
+   "cle": "https://www.jds.fr/paris/concerts/pop-folk/evnne-fan-concert-one-take-europe-1787456_A|EVNNE – fan-concert « One Take » Europe au Bataclan|2027-02-14",
+   "statut": "propose",
+   "vu": "2026-12-06"
+  },
+  {
+   "cle": "https://www.ticketmaster.fr/fr/manifestation/k-pop-forever-billet/idmanif/653406/idtier/27206069|K-Pop Forever ! au Zénith de Toulon|2027-03-17",
+   "statut": "propose",
+   "vu": "2026-12-06"
+  },
+  {
+   "cle": "https://www.fnacspectacles.com/en/event/k-pop-forever-tournee-zenith-de-saint-etienne-21475047/|K-Pop Forever ! au Zénith de Saint-Étienne|2027-03-18",
+   "statut": "propose",
+   "vu": "2026-12-06"
+  },
+  {
+   "cle": "https://agenda-des-sorties.com/detail.php?id=337520|K-Pop Forever ! à Tours|2027-03-09",
+   "statut": "propose",
+   "vu": "2026-12-06"
   }
  ],
  "candidats": [
@@ -528,6 +563,96 @@
    "price": "de 78,50 € à 209,40 €",
    "desc": "ENHYPEN débarque en Île-de-France pour un concert à la Plenitude Arena ! Une grosse soirée en perspective pour les Engenes. L'horaire n'est pas encore précisé : à confirmer auprès de la salle.",
    "url": "https://www.parisladefense.com/en/news/events/enhyphen-concert-paris-defense-arena-saturday-february-27-2027"
+  },
+  {
+   "id": "v-20261206-1",
+   "city": "Paris",
+   "by": "Envol Production",
+   "title": "NEWBEAT – Break The Sound à Paris",
+   "type": "live",
+   "date": "2026-12-15",
+   "time": "19:30",
+   "venue": "Café de la Danse, 5 passage Louis-Philippe, Paris 11e",
+   "price": "dès 39 €",
+   "desc": "Les NEWBEAT font vibrer le Café de la Danse pour leur date parisienne « Break The Sound » ! Une salle à taille humaine pour les voir de près, de 19h30 à 21h30. Billets via Shotgun.",
+   "url": "https://shotgun.live/events/newbeat-break-the-sound-paris"
+  },
+  {
+   "id": "v-20261206-2",
+   "city": "Paris",
+   "by": "Envol Production",
+   "title": "NTX – 2027 Europe Tour « X:Connect » à Paris",
+   "type": "live",
+   "date": "2027-01-20",
+   "time": "19:30",
+   "venue": "Alhambra, 21 rue Yves Toudic, Paris 10e",
+   "price": "dès 47 €",
+   "desc": "NTX débarque à Paris avec son Europe Tour « X:Connect » pour une soirée live à l'Alhambra, de 19h30 à 21h30. Options VIP vendues à part. Pense à vérifier les conditions d'âge de la salle.",
+   "url": "https://shotgun.live/events/ntx-2027-europe-tour-x-connect-paris"
+  },
+  {
+   "id": "v-20261206-3",
+   "city": "Paris",
+   "by": "non précisé",
+   "title": "VERIVERY – Give Me Five, Keep That Vibe (Europe) au Bataclan",
+   "type": "live",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "venue": "Le Bataclan, Paris 11e",
+   "price": "dès 45 €",
+   "desc": "VERIVERY fait escale à Paris pour son concert « Give Me Five, Keep That Vibe » au Bataclan, une seule date en France. Les places partent vite, à ne pas laisser filer, les VeriVery fans !",
+   "url": "https://www.jds.fr/paris/concerts/pop-folk/2026-verivery-concert-give-me-five-keep-that-vibe-europe-1717238_A"
+  },
+  {
+   "id": "v-20261206-4",
+   "city": "Paris",
+   "by": "non précisé",
+   "title": "EVNNE – fan-concert « One Take » Europe au Bataclan",
+   "type": "live",
+   "date": "2027-02-14",
+   "time": "19:30",
+   "venue": "Le Bataclan, Paris 11e",
+   "price": "dès 45 €",
+   "desc": "EVNNE célèbre la Saint-Valentin avec ses fans lors de son fan-concert « One Take – Europe » au Bataclan. Seule date en France, et les places partent généralement vite !",
+   "url": "https://www.jds.fr/paris/concerts/pop-folk/evnne-fan-concert-one-take-europe-1787456_A"
+  },
+  {
+   "id": "v-20261206-5",
+   "city": "Marseille",
+   "by": "non précisé (billetterie Ticketmaster)",
+   "title": "K-Pop Forever ! au Zénith de Toulon",
+   "type": "live",
+   "date": "2027-03-17",
+   "time": "19:30",
+   "venue": "Zénith de Toulon, bd du Commandant Nicolas, Toulon",
+   "price": "54 à 74 €",
+   "desc": "Le show hommage à la K-pop passe par Toulon : chorégraphies, effets visuels et hits de BLACKPINK, BTS, TWICE… Une soirée à chanter et danser entre fans.",
+   "url": "https://www.ticketmaster.fr/fr/manifestation/k-pop-forever-billet/idmanif/653406/idtier/27206069"
+  },
+  {
+   "id": "v-20261206-6",
+   "city": "Lyon",
+   "by": "non précisé (Fnac Spectacles, distributeur)",
+   "title": "K-Pop Forever ! au Zénith de Saint-Étienne",
+   "type": "live",
+   "date": "2027-03-18",
+   "time": "19:30",
+   "venue": "Zénith de Saint-Étienne, rue Scheurer Kestner, Saint-Étienne",
+   "price": "49 à 74 €",
+   "desc": "Le spectacle tribute K-pop fait étape à Saint-Étienne avec chanteurs et danseurs sur les hits de BTS, BLACKPINK, TWICE… Idéal pour une sortie entre fans dans la région lyonnaise.",
+   "url": "https://www.fnacspectacles.com/en/event/k-pop-forever-tournee-zenith-de-saint-etienne-21475047/"
+  },
+  {
+   "id": "v-20261206-7",
+   "city": "Tours",
+   "by": "AZ Prod",
+   "title": "K-Pop Forever ! à Tours",
+   "type": "live",
+   "date": "2027-03-09",
+   "time": "19:30",
+   "venue": "Parc des Expositions, avenue Camille Chautemps, Tours",
+   "desc": "Le show hommage à la K-pop arrive à Tours : chorégraphies et tubes des plus grands groupes, de 19h30 à 21h. Un bon plan pour une soirée entre fans.",
+   "url": "https://agenda-des-sorties.com/detail.php?id=337520"
   }
  ]
 }
