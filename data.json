@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:52:58.270Z",
+ "updated": "2026-12-06T09:51:56.240Z",
  "poll": {
   "q": "Team danse ou team voix ? 💃🎤",
   "o": [
@@ -611,6 +611,45 @@
    "url": "https://en.edaily.co.kr/news/eda202612055081/",
    "src": "Edaily Global",
    "img": "https://eda.edailystatic.com/data/eda/image/2026/12/05/eda20261205100058.jpg"
+  },
+  {
+   "id": "n140",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ATEEZ · RIIZE · ITZY",
+   "title": "AAA 2026 : ATEEZ et RIIZE grands vainqueurs pour la 2e année d'affilée 🏆",
+   "at": "2026-12-06T00:13:00+09:00",
+   "c": "#f59e0b",
+   "txt": "Les Asia Artist Awards 2026 se sont tenus les 5 et 6 décembre au stade national de Kaohsiung (Taïwan). ATEEZ repart avec l'« Album de l'année » et RIIZE avec la « Scène de l'année », tous deux pour la 2e année consécutive, tandis qu'ITZY reçoit l'« Icône musicale de l'année ». Côté acteurs, Kim Seon-ho et Go Youn-jung sont aussi à l'honneur.",
+   "url": "https://www.starnewskorea.com/en/star/2026/12/06/2026120523474963891",
+   "src": "Star News Korea",
+   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120523474963891_1.jpg"
+  },
+  {
+   "id": "n141",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "&TEAM",
+   "title": "&TEAM sacré « Best Artist » aux AAA 2026 : « Nous aimons LUNÉ » 💙",
+   "at": "2026-12-06T11:17:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Le groupe global de HYBE a reçu le prix « Best Artist » aux Asia Artist Awards, remis le 5 décembre à Kaohsiung. Sur scène, le leader E.Ju a remercié le fandom LUNÉ et le groupe a interprété des titres du mini-album « Mark on Me ». Selon l'article, cet album s'est écoulé à plus de 1,35 million d'exemplaires la 1re semaine et a atteint la 20e place du Billboard 200.",
+   "url": "https://www.starnewskorea.com/en/music/2026/12/06/2026120611095374230",
+   "src": "Star News Korea",
+   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120611095374230_1.jpg"
+  },
+  {
+   "id": "n142",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "A2O LITE · RESCENE · CORTIS",
+   "title": "Révélations K-pop 2026 : A2O LITE en tête d'un sondage de pros ✨",
+   "at": "2026-12-04T09:00:00+01:00",
+   "c": "#a78bfa",
+   "txt": "Dans un sondage annuel de JoyNews24 auprès de 142 professionnels du divertissement, le groupe de 9 filles A2O LITE, nouveau projet de Lee Soo-man, est élu « révélation de l'année » avec 44 voix, malgré des débuts très récents. RESCENE est 2e (33 voix) et CORTIS 3e (18 voix), devant CLOSE YOUR EYES, ALPHA DRIVE ONE, Hearts2Hearts, KiiiKiii et Girls' Generation-HRS.",
+   "url": "https://altselection.ouest-france.fr/les-8-revelations-de-la-k-pop-en-2026-le-nouveau-groupe-de-lee-soo-man-devance-les-proteges-de-hybe/",
+   "src": "K-Sélection (Ouest-France)",
+   "img": "https://altselection.ouest-france.fr/wp-content/uploads/2026/12/Les-8-revelations-de-la-K-pop-en-2026-le-nouveau-groupe-de-Lee-Soo-man-devance-les-proteges-de-HYBE.webp"
   }
  ],
  "dramas": [
