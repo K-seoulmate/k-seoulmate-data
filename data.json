@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:47:49.207Z",
+ "updated": "2026-12-07T16:46:53.391Z",
  "poll": {
   "q": "Ton moment préféré d'une remise de prix K-pop ? 🏆",
   "o": [
@@ -122,6 +122,58 @@
   }
  ],
  "posts": [
+  {
+   "id": "n150",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "CORTIS",
+   "title": "CORTIS, artiste n°1 mondial de TikTok en 2026 🎵",
+   "at": "2026-12-07T13:29:11+09:00",
+   "c": "#f472b6",
+   "txt": "TikTok dévoile son bilan « The Year on TikTok 2026 » : CORTIS est nommé artiste mondial de l'année, et « RedRed » domine le classement des titres en Corée (9e dans le monde). La K-pop place 7 titres dans le top 10 coréen. Le groupe avait aussi battu un record de la plateforme le 25 novembre avec plus de 8 millions de spectateurs pour le live d'un seul artiste.",
+   "url": "https://www.koreaherald.com/article/10961339",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.7237711589f743118506562d23ed3347_P1.jpg"
+  },
+  {
+   "id": "n151",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS",
+   "title": "BTS lance sa tournée en Asie du Sud-Est à Bangkok 🇹🇭",
+   "at": "2026-12-07T14:11:00+09:00",
+   "c": "#a78bfa",
+   "txt": "Pour la première fois en sept ans au complet en Thaïlande, BTS ouvre la partie sud-est asiatique de la tournée « Arirang » avec trois concerts à guichets fermés au stade Rajamangala. Les fans ont fêté l'anniversaire de Jin avec des affichages dans le stade et en ville, et Lisa (BLACKPINK) était venue soutenir le groupe. Prochaines étapes : Kuala Lumpur, Singapour du 17 au 22 décembre, puis Jakarta.",
+   "url": "https://www.koreaherald.com/article/10961394",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.b40099502bbb47da88b3043a21ff8784_P1.jpg"
+  },
+  {
+   "id": "n152",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "CORTIS",
+   "title": "« RedRed » de CORTIS dépasse les 300 millions d'écoutes sur Spotify 🚀",
+   "at": "2026-12-07T10:34:56+09:00",
+   "c": "#fb923c",
+   "txt": "Selon son label Big Hit Music, « RedRed » a franchi les 300 millions de streams vendredi : c'est le premier titre d'un boys band débuté ces cinq dernières années à atteindre ce cap. L'EP « Greengreen », dont il est issu, approche les 600 millions d'écoutes. Il s'était vendu à plus de 2,3 millions d'exemplaires dès sa première semaine et avait atteint le n°3 du Billboard 200.",
+   "url": "https://www.koreaherald.com/article/10961027",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.6f3667ee517f478c9318d956954f039f_P1.jpg"
+  },
+  {
+   "id": "v64",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "JINYOUNG (B1A4)",
+   "title": "Jinyoung (B1A4) dévoile « Deep White », son 1er titre de Noël écrit par lui ❄️",
+   "at": "2026-12-07T20:32:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Jinyoung de B1A4 sort « Deep White », un single de Noël hivernal dont il a écrit lui-même les paroles et la musique, annoncé sur Instagram le 7 décembre avec une pochette d'arbre de Noël dans un champ enneigé. Parfait pour lancer la saison des fêtes.",
+   "url": "https://www.youtube.com/results?search_query=JINYOUNG+Deep+White+MV",
+   "src": "Recherche YouTube",
+   "img": "https://cdn.topstarnews.net/news/photo/202612/16295621_2110758_323_crop.jpg"
+  },
   {
    "id": "n144",
    "kind": "news",
