@@ -611,6 +611,54 @@
    "url": "https://www.starnewskorea.com/en/star/2026/12/06/2026120523474963891",
    "src": "Star News Korea",
    "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120523474963891_1.jpg"
+  },
+  {
+   "id": "m-live-verivery-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "Verivery",
+   "title": "Paris, 11 décembre 2026",
+   "at": "2026-12-11T19:30:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "Verivery arrive au Bataclan avec la tournée « Give Me Five, Keep That Vibe » ! 🎤 Billets annoncés dès 45 €.",
+   "url": "https://www.jds.fr/artistes/verivery-32077_N",
+   "src": "JDS"
+  },
+  {
+   "id": "m-live-ntx-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "NTX",
+   "title": "Paris, 20 janvier 2027",
+   "at": "2027-01-20T19:30:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "NTX passe par l'Alhambra avec l'« NTX 2027 Europe Tour – X:Connect » ! 🔥 Une des huit dates européennes de janvier.",
+   "url": "https://shotgun.live/fr/events/ntx-2027-europe-tour-x-connect-paris",
+   "src": "Shotgun"
+  },
+  {
+   "id": "m-live-justb-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "JUSTB",
+   "title": "Paris, 26 février 2027",
+   "at": "2027-02-26T19:30:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "JUSTB débarque au Bataclan avec la « K-Pop Rave 2027 Europe Tour » ! 💥 Billets dès 45 €.",
+   "url": "https://www.fnacspectacles.com/artist/justb/",
+   "src": "Fnac Spectacles"
+  },
+  {
+   "id": "m-live-jooyoung-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "JOOYOUNG",
+   "title": "Paris, 8 décembre 2026",
+   "at": "2026-12-08T20:00:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "JOOYOUNG est à La Dame de Canton avec sa « 90s Kids Europe Tour » ! 🎶 Heure à confirmer.",
+   "url": "https://75.agendaculturel.fr/concert/jooyoung.html",
+   "src": "Agenda Culturel"
   }
  ],
  "dramas": [
