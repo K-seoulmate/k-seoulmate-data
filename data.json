@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T16:42:33.483Z",
+ "updated": "2026-12-07T04:47:49.207Z",
  "poll": {
-  "q": "Team danse ou team voix ? 💃🎤",
+  "q": "Ton moment préféré d'une remise de prix K-pop ? 🏆",
   "o": [
-   "Team danse : la choré avant tout 💃",
-   "Team voix : les vocals me font frissonner 🎤",
-   "Les deux, impossible de choisir ✨",
-   "Team rap : les punchlines 🔥"
+   "Les performances spéciales 🔥",
+   "Les discours de remerciement 🥹",
+   "Les rencontres entre idols 👀",
+   "L'annonce du Daesang 🏆"
   ]
  },
  "events": [
@@ -122,6 +122,84 @@
   }
  ],
  "posts": [
+  {
+   "id": "n144",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "TXT · CORTIS · NMIXX",
+   "title": "AAA 2026 : TXT « Artiste de l'année », CORTIS sacré pour « REDRED » 🏆",
+   "at": "2026-12-06T17:16:57+00:00",
+   "c": "#f59e0b",
+   "txt": "Lors de la 2e soirée des Asia Artist Awards 2026, le 6 décembre, TXT a reçu le Daesang « Artiste de l'année ». CORTIS repart avec « Chanson de l'année » pour « REDRED » et « Music Frontier of the Year », et NMIXX est récompensé pour sa « Performance of the Year ». Bravo à tous les gagnants ! 🎉",
+   "url": "https://www.soompi.com/article/1894303wpp/winners-of-2026-asia-artist-awards-day-2",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/07021547/2026-Asia-Artist-Awards-Day-2.jpg"
+  },
+  {
+   "id": "n145",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "TXT · ATEEZ · Stray Kids · ILLIT",
+   "title": "Billboard World Albums : TXT n°1 avec « PERFECT STORM » 📊",
+   "at": "2026-12-06T18:39:59+00:00",
+   "c": "#2dd4bf",
+   "txt": "Dans le classement Billboard World Albums de la semaine du 5 décembre, TXT est n°1 avec « PERFECT STORM ». ATEEZ suit au n°2 (« GOLDEN HOUR : Part.6 », n°12 au Billboard 200), Stray Kids place « THIS & THAT » au n°3 et ILLIT « BREAK EVEN » au n°4. CORTIS (n°5) a aussi un album de retour au Billboard 200 pour la 20e semaine.",
+   "url": "https://www.soompi.com/article/1894322wpp/txt-ateez-stray-kids-illit-cortis-enhypen-p1harmony-bts-lngshot-and-newjeans-sweep-top-spots-on-billboard-world-albums-chart",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/07031859/TXT-ATEEZ-Stray-Kids-ILLIT.jpg"
+  },
+  {
+   "id": "n146",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ILLIT",
+   "title": "ILLIT décroche sa 6e victoire avec « You're Under Arrest » à « Inkigayo » 🏆",
+   "at": "2026-12-06T15:17:06+00:00",
+   "c": "#f472b6",
+   "txt": "Le 6 décembre, ILLIT remporte un 6e trophée pour « You're Under Arrest » dans « Inkigayo » (SBS), avec 6 552 points, devant BESTie (« Love Options ») et MEOMURU. EXO-KASE, ENHYPEN, ONF ou encore Kim Jonghyeon (NU'EST) étaient aussi sur scène. Félicitations aux GLLIT ! 🎉",
+   "url": "https://www.soompi.com/article/1894297wpp/watch-illit-snags-6th-win-for-youre-under-arrest-on-inkigayo-performances-by-exo-kase-enhypen-and-more",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/07000001/ILLIT_e3273c.jpeg"
+  },
+  {
+   "id": "n147",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "aespa · SHINee · TWS",
+   "title": "MBC Music Festival 2026 : Karina, Minho et Dohoon aux commandes 🎄",
+   "at": "2026-12-07T01:07:55+00:00",
+   "c": "#a78bfa",
+   "txt": "MBC a annoncé le 7 décembre les présentateurs du MBC Music Festival 2026 : Karina (aespa, première fois comme MC), Minho (SHINee) et Dohoon (TWS). Minho devient le premier idol masculin MC principal 4 années de suite. Rendez-vous le 31 décembre à 20 h 50 (heure de Corée), thème « SHOUT OUT ».",
+   "url": "https://www.soompi.com/article/1894421wpp/aespas-karina-shinees-minho-and-twss-dohoon-to-host-2026-mbc-music-festival",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/07100524/Minho-Karina-Dohoon.jpg"
+  },
+  {
+   "id": "n148",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "Hwang Minhyun",
+   "title": "Hwang Minhyun rejoint ACE FACTORY après près de 15 ans chez PLEDIS 🤝",
+   "at": "2026-12-07T00:29:06+00:00",
+   "c": "#fb923c",
+   "txt": "ACE FACTORY a confirmé le 7 décembre que Hwang Minhyun a signé un contrat exclusif avec l'agence. Il quitte PLEDIS Entertainment, où il est resté près de 15 ans, à l'expiration de son contrat le 14 décembre. De nouvelles photos de profil ont été dévoilées pour l'occasion.",
+   "url": "https://www.soompi.com/article/1894407wpp/hwang-minhyun-unveils-profile-photos-after-signing-with-new-agency",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/07092726/Hwang-Minhyun.jpg"
+  },
+  {
+   "id": "n149",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "K-dramas",
+   "title": "« GIFT », « Sacred Jewel » et « Love on the Menu » battent leurs records d'audience 📺",
+   "at": "2026-12-07T00:04:30+00:00",
+   "c": "#38bdf8",
+   "txt": "Selon Soompi, « GIFT » (tvN) atteint 6,4 % pour son épisode 2, presque le double de sa première, « Sacred Jewel » (JTBC) 4,5 %, « Sword & Silence » (KBS 2TV) 5,3 % et « Love on the Menu » (KBS 2TV) 17,8 %, un record. De quoi remplir ta watchlist ! 🍿",
+   "url": "https://www.soompi.com/article/1894400wpp/gift-sacred-jewel-love-on-the-menu-and-sword-silence-all-earn-their-highest-ratings-yet",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/07090046/Gift-Sacred-Jewel-Love-on-the-Menu-Sword-Silence.jpg"
+  },
   {
    "id": "c5",
    "kind": "live",
@@ -357,58 +435,6 @@
    "img": "https://www.designscene.net/wp-content/uploads/2026/11/LISA-Christmas-Came-Early-f.webp"
   },
   {
-   "id": "n128",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Rescene",
-   "title": "Rescene en tête des tendances YouTube Corée 2026 🎉",
-   "at": "2026-12-04T11:47:05+09:00",
-   "c": "#f472b6",
-   "txt": "Le bilan annuel de YouTube Corée place Rescene au sommet du classement des sujets tendance de 2026. Woni, la leader du groupe, anime une chaîne de divertissement arrivée n°1 des créateurs par croissance d'abonnés. Côté musique, les artistes féminines occupent 9 places sur 10 dans le top des titres les plus populaires.",
-   "url": "https://www.koreaherald.com/article/10959288",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.033df4797e074a0fa2db908fbb7b0965_P1.jpg"
-  },
-  {
-   "id": "n129",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "HYBE",
-   "title": "HYBE ouvre une expo de lightsticks officiels à Séoul 💡",
-   "at": "2026-12-04T11:29:55+09:00",
-   "c": "#a78bfa",
-   "txt": "Du 15 au 27 décembre, le siège de HYBE à Yongsan accueille une expo-vente avec les lightsticks officiels de 14 groupes et artistes, soit environ 1 200 pièces devant un mur vidéo. L'idée : faire revivre aux fans l'ambiance des concerts dans un autre cadre.",
-   "url": "https://www.koreaherald.com/article/10959243",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.dbc7d6b6c3064c44b956cc352abdb245_P1.png"
-  },
-  {
-   "id": "n130",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS",
-   "title": "Rolling Stone : « Hooligan » de BTS n°19 des meilleurs titres de 2026 🎸",
-   "at": "2026-12-04T11:31:42+09:00",
-   "c": "#22c55e",
-   "txt": "Le magazine place « Hooligan », face B de l'album « Arirang », au 19e rang de ses 100 meilleurs titres de l'année. L'album est 26e de la liste des albums, seule entrée K-pop. Il a aussi dominé le classement annuel d'albums de Billboard Japan, et « Swim » est n°54 du Hot 100 annuel de Billboard.",
-   "url": "https://www.koreaherald.com/article/10959257",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.9a1bb4f07a55405eb8dd8b415c7bf1d3_P1.jpg"
-  },
-  {
-   "id": "n131",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS",
-   "title": "La tournée « Arirang » de BTS entre dans le top 10 des plus gros revenus de l'histoire 🏟️",
-   "at": "2026-12-04T11:31:08+09:00",
-   "c": "#a78bfa",
-   "txt": "Sept mois après son lancement, la tournée « Arirang » de BTS figure parmi les 10 tournées les plus lucratives de tous les temps. Selon le Boxscore de Billboard, le groupe a vendu 3,8 millions de billets jusqu'en octobre, pour 755,8 millions de dollars. En octobre, BTS a aussi dépassé 850 000 spectateurs en un mois, un nouveau record personnel. Prochaines étapes : Kuala Lumpur, Singapour et Jakarta en décembre, puis Melbourne et Sydney en février.",
-   "url": "https://www.koreaherald.com/article/10959254",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.5a9882f025ac443892a09bf5b38162ce_P1.png"
-  },
-  {
    "id": "n132",
    "kind": "news",
    "vtype": "Coulisses",
@@ -446,32 +472,6 @@
    "url": "https://www.youtube.com/results?search_query=MARK+WINDMILL+lyric+video",
    "src": "Recherche YouTube",
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.a4a7456b649e41ad9e658f80aa557549_P1.jpg"
-  },
-  {
-   "id": "n134",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ENHYPEN",
-   "title": "ENHYPEN décroche sa 1re victoire avec « I Want You » à Music Bank 🏆",
-   "at": "2026-12-04T11:44:34+00:00",
-   "c": "#f472b6",
-   "txt": "Sur le plateau de Music Bank du 4 décembre, ENHYPEN s'impose avec « I Want You » devant ILLIT et « You're Under Arrest » (11 414 points). EXO-KASE, ILLIT, Kim Jonghyeon et ONF ont aussi chanté ce soir-là. Bravo à eux et aux ENGENE ! 🎉",
-   "url": "https://www.soompi.com/article/1893868wpp/watch-txt-takes-2nd-win-for-angel-bite-on-music-bank-performances-by-nayeon-enhypen-and-more-2",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/04203901/enhypen-music-bank.jpg"
-  },
-  {
-   "id": "n135",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS, Stray Kids, Jennie",
-   "title": "Spotify Wrapped 2026 : BTS en tête des artistes K-pop les plus écoutés 🎧",
-   "at": "2026-12-04T04:22:54+00:00",
-   "c": "#1db954",
-   "txt": "Dans le bilan Spotify 2026, BTS est n°1 des artistes K-pop dans le monde, devant Stray Kids, Jennie (BLACKPINK), ENHYPEN et ILLIT. Côté chansons, « SWIM » de BTS ouvre le classement mondial, suivi de « Golden » de HUNTR/X. En Corée, « REDRED » de CORTIS est le titre le plus écouté. 🎶",
-   "url": "https://www.soompi.com/article/1893742wpp/spotify-wrapped-2026-reveals-most-streamed-k-pop-artists-songs-and-albums-of-the-year",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/04132428/Spotify-Wrapped-2026-K-Pop.jpg"
   },
   {
    "id": "n136",
@@ -536,32 +536,6 @@
    "img": "https://cdn.topstarnews.net/news/photo/202612/16292847_2108026_29_crop.jpg"
   },
   {
-   "id": "n137",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ILLIT",
-   "title": "ILLIT décroche sa 5e victoire avec « You're Under Arrest » à « Music Core » 🏆",
-   "at": "2026-12-06T00:24:20+00:00",
-   "c": "#f472b6",
-   "txt": "Le 5 décembre, ILLIT remporte une 5e victoire pour « You're Under Arrest » dans « Music Core » (MBC), avec 7 733 points, devant RESCENE (« With ») et A2O LITE (« NEON »). Au programme aussi : EXO-KASE, Mark Lee, ENHYPEN, ONF ou encore Kim Jonghyeon (NU'EST). Félicitations aux GLLIT ! 🎉",
-   "url": "https://www.soompi.com/article/1894108wpp/watch-illit-takes-5th-win-for-youre-under-arrest-on-music-core-performances-by-exo-kase-mark-lee-enhypen-and-more",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/06091905/ILLIT.jpeg"
-  },
-  {
-   "id": "n138",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ATEEZ, ITZY, RIIZE",
-   "title": "Asia Artist Awards 2026, jour 1 : ATEEZ, ITZY et RIIZE couronnés 🏆",
-   "at": "2026-12-05T16:58:57+00:00",
-   "c": "#fbbf24",
-   "txt": "La 1re soirée des Asia Artist Awards s'est tenue le 5 décembre au Kaohsiung National Stadium (Taïwan), animée par Tzuyu (TWICE) et Sung Hanbin (ZEROBASEONE). Grands prix : ATEEZ (Album de l'année), ITZY (Music Icon de l'année) et RIIZE (Stage de l'année). Côté acteurs, Go Youn Jung et Kim Seon Ho repartent avec un daesang pour « Can This Love Be Translated? ».",
-   "url": "https://www.soompi.com/article/1894079wpp/winners-of-2026-asia-artist-awards-day-1",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/06014726/aaa.jpg"
-  },
-  {
    "id": "n139",
    "kind": "news",
    "vtype": "Coulisses",
@@ -600,19 +574,6 @@
    "img": "https://eda.edailystatic.com/data/eda/image/2026/12/05/eda20261205100058.jpg"
   },
   {
-   "id": "n140",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ATEEZ · RIIZE · ITZY",
-   "title": "AAA 2026 : ATEEZ et RIIZE grands vainqueurs pour la 2e année d'affilée 🏆",
-   "at": "2026-12-06T00:13:00+09:00",
-   "c": "#f59e0b",
-   "txt": "Les Asia Artist Awards 2026 se sont tenus les 5 et 6 décembre au stade national de Kaohsiung (Taïwan). ATEEZ repart avec l'« Album de l'année » et RIIZE avec la « Scène de l'année », tous deux pour la 2e année consécutive, tandis qu'ITZY reçoit l'« Icône musicale de l'année ». Côté acteurs, Kim Seon-ho et Go Youn-jung sont aussi à l'honneur.",
-   "url": "https://www.starnewskorea.com/en/star/2026/12/06/2026120523474963891",
-   "src": "Star News Korea",
-   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120523474963891_1.jpg"
-  },
-  {
    "id": "n141",
    "kind": "news",
    "vtype": "Actu",
@@ -624,19 +585,6 @@
    "url": "https://www.starnewskorea.com/en/music/2026/12/06/2026120611095374230",
    "src": "Star News Korea",
    "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120611095374230_1.jpg"
-  },
-  {
-   "id": "n142",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "A2O LITE · RESCENE · CORTIS",
-   "title": "Révélations K-pop 2026 : A2O LITE en tête d'un sondage de pros ✨",
-   "at": "2026-12-04T09:00:00+01:00",
-   "c": "#a78bfa",
-   "txt": "Dans un sondage annuel de JoyNews24 auprès de 142 professionnels du divertissement, le groupe de 9 filles A2O LITE, nouveau projet de Lee Soo-man, est élu « révélation de l'année » avec 44 voix, malgré des débuts très récents. RESCENE est 2e (33 voix) et CORTIS 3e (18 voix), devant CLOSE YOUR EYES, ALPHA DRIVE ONE, Hearts2Hearts, KiiiKiii et Girls' Generation-HRS.",
-   "url": "https://altselection.ouest-france.fr/les-8-revelations-de-la-k-pop-en-2026-le-nouveau-groupe-de-lee-soo-man-devance-les-proteges-de-hybe/",
-   "src": "K-Sélection (Ouest-France)",
-   "img": "https://altselection.ouest-france.fr/wp-content/uploads/2026/12/Les-8-revelations-de-la-K-pop-en-2026-le-nouveau-groupe-de-Lee-Soo-man-devance-les-proteges-de-HYBE.webp"
   },
   {
    "id": "n143",
