@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T16:46:53.391Z",
+ "updated": "2026-12-08T04:52:01.091Z",
  "poll": {
-  "q": "Ton moment préféré d'une remise de prix K-pop ? 🏆",
+  "q": "Quelle sortie de la semaine t'attire le plus ? 🎧",
   "o": [
-   "Les performances spéciales 🔥",
-   "Les discours de remerciement 🥹",
-   "Les rencontres entre idols 👀",
-   "L'annonce du Daesang 🏆"
+   "CHUU · Christmas Tree 🎄",
+   "1VERSE · UNCHARTED 🚀",
+   "NMIXX · N=MIXX 💜",
+   "JIHYO · On My Way 🎶"
   ]
  },
  "events": [
@@ -122,6 +122,109 @@
   }
  ],
  "posts": [
+  {
+   "id": "n153",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "NMIXX",
+   "title": "NMIXX décroche le Grand Prix « Performance of the Year » aux AAA 2026 🏆",
+   "at": "2026-12-08T13:23:00+09:00",
+   "c": "#f472b6",
+   "txt": "Au stade national de Kaohsiung le 6 décembre, NMIXX a reçu le Grand Prix AAA Performance of the Year, auquel s'ajoutent le Popularity Award et le Best Vocal Performance : un triplé ! Le groupe a remercié son fan club NSWER et promis de continuer à grandir. 💜",
+   "url": "https://starnewskorea.com/en/music/2026/12/08/2026120813225613309",
+   "src": "Star News Korea",
+   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120813225613309_1.jpg"
+  },
+  {
+   "id": "n154",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Stray Kids",
+   "title": "Stray Kids joue son 1er concert solo au Kai Tak Stadium de Hong Kong 🔥",
+   "at": "2026-12-08T11:20:13+09:00",
+   "c": "#f43f5e",
+   "txt": "Samedi 5 décembre, Stray Kids a investi pour la première fois le Kai Tak Stadium de Hong Kong dans le cadre de la tournée « Run It ». Au programme : des titres de leurs débuts jusqu'aux dernières sorties, avec « Hall of Fame » en ouverture, puis « Maniac », « S-Class » et « Back Door ».",
+   "url": "https://www.koreaherald.com/article/10962372",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.ddf4b8e8e4f244489e107a40da31fc9c_P1.jpg"
+  },
+  {
+   "id": "n155",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "BABYMONSTER",
+   "title": "L'album « DRIP » de BABYMONSTER atteint 1 milliard d'écoutes sur Spotify 🚀",
+   "at": "2026-12-08T11:18:00+09:00",
+   "c": "#fb923c",
+   "txt": "Selon YG Entertainment, le 1er album studio de BABYMONSTER, « DRIP », cumule désormais 1 milliard d'écoutes sur Spotify. Le titre « DRIP » dépasse à lui seul les 300 millions, et le groupe compte 9,66 millions d'abonnés sur la plateforme.",
+   "url": "https://www.starnewskorea.com/en/music/2026/12/08/2026120811180340763",
+   "src": "Star News Korea",
+   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120811180340763_1.jpg"
+  },
+  {
+   "id": "n156",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS (V)",
+   "title": "V (BTS) n°2 des artistes K-pop solo les plus partagés au Japon en 2026 🇯🇵",
+   "at": "2026-12-08T07:07:34+09:00",
+   "c": "#a78bfa",
+   "txt": "Dans le classement japonais des 10 artistes les plus partagés sur les réseaux en 2026, V arrive 2e, derrière le groupe de rock Mrs. GREEN APPLE, et BTS se classe 5e. V est le seul artiste K-pop solo du Top 10.",
+   "url": "https://www.starnewskorea.com/en/music/2026/12/08/2026120807054035237",
+   "src": "Star News Korea",
+   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120807054035237_1.jpg"
+  },
+  {
+   "id": "n157",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "TWICE (Jihyo)",
+   "title": "Jihyo sort son 1er titre depuis son départ de JYP et ira à Viña del Mar 🇨🇱",
+   "at": "2026-12-08T11:20:35+09:00",
+   "c": "#f472b6",
+   "txt": "Jihyo a ouvert une chaîne YouTube la semaine dernière, puis sorti « On My Way », première sortie depuis son départ de JYP Entertainment. Elle se produira aussi en février au festival de Viña del Mar 2027, première soliste K-pop à y participer.",
+   "url": "https://www.koreaherald.com/article/10962373",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.dca688e9134e4a53bcf645bf38745500_P1.jpg"
+  },
+  {
+   "id": "v65",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "MJ (ASTRO)",
+   "title": "MJ (ASTRO) sort son single spécial « Whale on the Asphalt » 🐳",
+   "at": "2026-12-07T18:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "MJ d'ASTRO dévoile un single de fin d'année au son band rafraîchissant. Le message : ce qui semble impossible dans la réalité peut devenir possible dans l'imagination, un encouragement à oser rêver. À écouter dès maintenant !",
+   "url": "https://www.youtube.com/results?search_query=MJ+ASTRO+Whale+on+the+Asphalt",
+   "src": "Recherche YouTube",
+   "img": "https://images.khan.co.kr/article/2026/12/07/news-p.v1.20261207.1db2827a4c634bc8b7fc87b08cba135d_P1.jpg"
+  },
+  {
+   "id": "v66",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "TWICE (Jihyo)",
+   "title": "Jihyo (TWICE) dévoile « On My Way », une ballade acoustique 🎶",
+   "at": "2026-12-07T18:00:00+09:00",
+   "c": "#fb7185",
+   "txt": "Jihyo a participé à l'écriture de « On My Way », une ballade acoustique pensée pour réconforter dans les moments difficiles. Un titre surprise sorti ce lundi.",
+   "url": "https://www.youtube.com/results?search_query=Jihyo+On+My+Way",
+   "src": "Recherche YouTube",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.dca688e9134e4a53bcf645bf38745500_P1.jpg"
+  },
+  {
+   "id": "a35",
+   "kind": "soon",
+   "vtype": "Album japonais",
+   "artist": "ITZY",
+   "title": "ITZY prépare son best-of japonais « ALL IN » pour le 22 décembre 🎁",
+   "at": "2026-12-22T12:00:00+09:00",
+   "c": "#f59e0b",
+   "txt": "ITZY sortira « ALL IN », un best-of japonais, le 22 décembre selon le calendrier des comebacks. Date et horaire susceptibles d'évoluer.",
+   "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
+   "src": "KpopComebacks"
+  },
   {
    "id": "n150",
    "kind": "news",
@@ -313,19 +416,6 @@
    "src": "Korea Herald"
   },
   {
-   "id": "cl-20261130",
-   "kind": "news",
-   "vtype": "Classement",
-   "artist": "K-Seoulmate",
-   "title": "Classements de la semaine : TXT n°3 au Billboard 200 📊",
-   "at": "2026-11-30T10:22:00+09:00",
-   "c": "#2dd4bf",
-   "txt": "• TOMORROW X TOGETHER · « Perfect Storm » : n°3 au Billboard 200 (63 000 unités, d'après le classement provisoire publié dimanche aux États-Unis)\n• TOMORROW X TOGETHER · « Angel Bite » : n°19 au classement hebdomadaire coréen des titres (20-26 nov.), selon Starnews\n• ENHYPEN · « The Sin: Parallel World » : n°1 au classement quotidien des singles Oricon (Japon)",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261130/txts-perfect-storm-debuts-at-no-3-on-billboard-200",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/11/30/3e8e035b-09cd-40ef-8acf-ab902074944b.jpeg"
-  },
-  {
    "id": "m-live-ateez-lyon",
    "kind": "live",
    "vtype": "Concert",
@@ -360,32 +450,6 @@
    "txt": "Une pré-sortie, « Dancing in the Rain », arrive le 24 novembre à 12 h heure de Séoul, avant l’EP complet annoncé pour le 9 décembre.",
    "url": "https://kpopofficial.com/kpop-comeback-schedule-november-2026/",
    "src": "KpopOfficial"
-  },
-  {
-   "id": "v56",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "TNAGR",
-   "title": "TNAGR fait ses débuts avec le MV de « Ballin’ » 🏀",
-   "at": "2026-12-02T18:00:00+09:00",
-   "c": "#fb923c",
-   "txt": "Le nouveau groupe de 7 membres de Yes Entertainment, premier groupe de garçons de l’agence depuis WEi, dévoile son single de pré-début « Ballin’ », mêlant hip-hop alternatif et phonk. Le MV est sorti en même temps que le titre, avec des chorégraphies dynamiques et un jeu jour/nuit. 🔥",
-   "url": "https://www.youtube.com/results?search_query=TNAGR+Ballin+MV",
-   "src": "Recherche YouTube",
-   "img": "https://cdn.topstarnews.net/news/photo/202612/16291079_2105807_955_crop.jpg"
-  },
-  {
-   "id": "v57",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "Code Kunst (feat. Jungkook)",
-   "title": "« Love Is Blind » : Jungkook (BTS) et Code Kunst dévoilent leur collab, album « Prankstar » sorti 🎹",
-   "at": "2026-12-03T18:00:00+09:00",
-   "c": "#a78bfa",
-   "txt": "« Prankstar », 6e album de Code Kunst (14 titres), est sorti le 3 décembre à 18 h à Séoul. « Love Is Blind », avec Jungkook de BTS, est l'un des deux titres phares, aux côtés de « Prankstar » avec DPR IAN.",
-   "url": "https://www.youtube.com/results?search_query=Code+Kunst+Love+Is+Blind+Jung+Kook+MV",
-   "src": "Recherche YouTube",
-   "img": "https://businessupturn.com/uploads/media/1796289539881-82dwnn-image-1795694476448.webp"
   },
   {
    "id": "n125",
@@ -474,19 +538,6 @@
    "img": "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high,sharpen=2/21/2026/12/2026120309215193679_1.jpg"
   },
   {
-   "id": "v59",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "LISA",
-   "title": "LISA sort son single de fêtes « Christmas Came Early » 🎄",
-   "at": "2026-12-03T00:00:00+09:00",
-   "c": "#fb7185",
-   "txt": "Après avoir dévoilé un extrait lors de la dernière soirée de sa résidence « Viva La Lisa » à Las Vegas, LISA publie le 3 décembre son single de Noël « Christmas Came Early ».",
-   "url": "https://www.youtube.com/results?search_query=LISA+Christmas+Came+Early",
-   "src": "Recherche YouTube",
-   "img": "https://www.designscene.net/wp-content/uploads/2026/11/LISA-Christmas-Came-Early-f.webp"
-  },
-  {
    "id": "n132",
    "kind": "news",
    "vtype": "Coulisses",
@@ -556,7 +607,7 @@
    "vtype": "Single",
    "artist": "CHUU",
    "title": "CHUU prépare « Christmas Tree » pour le 8 décembre 🎄",
-   "at": "2026-12-08T12:00:00+09:00",
+   "at": "2026-12-08T18:00:00+09:00",
    "c": "#34d399",
    "txt": "CHUU sort le single de fêtes « Christmas Tree » le 8 décembre, selon le calendrier des comebacks de décembre.",
    "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
