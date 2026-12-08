@@ -189,6 +189,16 @@
    "cle": "https://agenda-des-sorties.com/detail.php?id=337520|K-Pop Forever ! à Tours|2027-03-09",
    "statut": "propose",
    "vu": "2026-12-06"
+  },
+  {
+   "cle": "https://billetterie-lesdernierscouches.tickandlive.com/reserver/k-pop-forever/153681|K-Pop Sensations au Zénith d'Auvergne|2027-03-11",
+   "statut": "propose",
+   "vu": "2026-12-08"
+  },
+  {
+   "cle": "https://www.fnacspectacles.com/event/justb-k-pop-rave-2027-europe-tour-le-bataclan-22391402/|JUSTB – K-POP Rave 2027 Europe Tour|2027-02-26",
+   "statut": "propose",
+   "vu": "2026-12-08"
   }
  ],
  "candidats": [
@@ -653,6 +663,32 @@
    "venue": "Parc des Expositions, avenue Camille Chautemps, Tours",
    "desc": "Le show hommage à la K-pop arrive à Tours : chorégraphies et tubes des plus grands groupes, de 19h30 à 21h. Un bon plan pour une soirée entre fans.",
    "url": "https://agenda-des-sorties.com/detail.php?id=337520"
+  },
+  {
+   "id": "v-20261208-1",
+   "city": "Clermont-Ferrand",
+   "by": "Indigo Productions (tournée K-Pop Forever / Sensations)",
+   "title": "K-Pop Sensations au Zénith d'Auvergne",
+   "type": "live",
+   "date": "2027-03-11",
+   "time": "19:30",
+   "venue": "Zénith d'Auvergne, Cournon-d'Auvergne",
+   "price": "54 à 74 €",
+   "desc": "Un show live qui reprend les gros hits de la K-pop avec chant, danse et lumières sur grande scène. Une soirée idéale pour chanter tes tubes préférés entre fans près de Clermont !",
+   "url": "https://billetterie-lesdernierscouches.tickandlive.com/reserver/k-pop-forever/153681"
+  },
+  {
+   "id": "v-20261208-2",
+   "city": "Paris",
+   "by": "Mod.1 & Envol Production",
+   "title": "JUSTB – K-POP Rave 2027 Europe Tour",
+   "type": "live",
+   "date": "2027-02-26",
+   "time": "19:30",
+   "venue": "Le Bataclan, Paris",
+   "price": "dès 45 €",
+   "desc": "Le groupe JUSTB débarque au Bataclan pour sa tournée européenne « K-POP Rave » : une soirée d'énergie et de show à ne pas manquer pour les fans !",
+   "url": "https://www.fnacspectacles.com/event/justb-k-pop-rave-2027-europe-tour-le-bataclan-22391402/"
   }
  ]
 }
