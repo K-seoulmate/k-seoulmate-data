@@ -1,1135 +1,1187 @@
 {
-  "updated": "2026-12-08T09:41:46.506Z",
-  "poll": {
-    "q": "Quelle sortie de la semaine t'attire le plus ? 🎧",
-    "o": [
-      "CHUU · Christmas Tree 🎄",
-      "1VERSE · UNCHARTED 🚀",
-      "NMIXX · N=MIXX 💜",
-      "JIHYO · On My Way 🎶"
-    ]
-  },
-  "events": [
-    {
-      "id": "e22",
-      "g": "nmixx",
-      "type": "album",
-      "title": "Best-of japonais « N=MIXX »",
-      "at": "2026-12-09T12:00:00+01:00",
-      "tbc": true,
-      "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-      "src": "kpopcomebacks.com"
-    },
-    {
-      "id": "e18",
-      "g": "verivery",
-      "type": "concert",
-      "title": "Concert à Paris, Bataclan",
-      "at": "2026-12-11T19:30:00+01:00",
-      "tbc": false,
-      "url": "https://75.agendaculturel.fr/concert/verivery-give-me-five-keep-that-vibe-2026.html",
-      "src": "Agenda Culturel"
-    },
-    {
-      "id": "e19",
-      "g": "aespa",
-      "type": "concert",
-      "title": "Concert à Paris, Accor Arena",
-      "at": "2027-02-02T20:00:00+01:00",
-      "tbc": true,
-      "url": "https://blog.ticketmaster.fr/musique/concerts-kpop-france-2026-paris-billets/",
-      "src": "Ticketmaster"
-    },
-    {
-      "id": "e29",
-      "g": "straykids",
-      "type": "concert",
-      "title": "Concert à Paris, Plenitude Arena (Nanterre)",
-      "at": "2027-07-09T20:00:00+02:00",
-      "tbc": true,
-      "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357805-stray-kids-in-concert-in-paris-in-2027-everything-you-need-to-know-about-when-tickets-go-on-sale",
-      "src": "Sortiraparis"
-    },
-    {
-      "id": "e30",
-      "g": "straykids",
-      "type": "album",
-      "title": "Album numérique « SKZ-REPLAY 2026 Pt. 2 »",
-      "at": "2026-12-17T14:00:00+09:00",
-      "tbc": false,
-      "url": "https://en.edaily.co.kr/news/eda202612055081/",
-      "src": "Edaily Global"
-    },
-    {
-      "id": "e31",
-      "g": "straykids",
-      "type": "concert",
-      "title": "Concert à Paris, Plenitude Arena (Nanterre), 2e soir",
-      "at": "2027-07-10T20:00:00+02:00",
-      "tbc": true,
-      "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357805-stray-kids-in-concert-in-paris-in-2027-ticket-prices-and-when-tickets-go-on-sale",
-      "src": "Sortiraparis"
-    },
-    {
-      "id": "e32",
-      "g": "txt",
-      "type": "concert",
-      "title": "Concert à Paris, tournée « STEAL THE WIND »",
-      "at": "2027-06-07T20:00:00+02:00",
-      "tbc": true,
-      "url": "https://k-gen.fr/txt-en-concert-a-paris/",
-      "src": "K-GEN"
-    }
-  ],
-  "posts": [
-    {
-      "id": "n158",
-      "kind": "news",
-      "vtype": "Coulisses",
-      "artist": "D Awards",
-      "title": "D Awards 2027 : l’édition parisienne est annulée, la cérémonie aura lieu en Corée 🇰🇷",
-      "at": "2026-12-08T02:37:02+00:00",
-      "c": "#f472b6",
-      "txt": "Les organisateurs annulent l’édition parisienne des D Awards prévue les 15 et 16 janvier 2027 au Plenitude Arena, en raison de contraintes de calendrier liées au line-up. La cérémonie se tiendra le 16 janvier 2027 à l’Incheon Namdong Gymnasium (Corée). Au programme : Jihyo (animatrice), TXT, P1Harmony, WayV, ALPHA DRIVE ONE et d’autres. Les billets des 15 et 16 janvier sont annulés et remboursés automatiquement.",
-      "url": "https://www.soompi.com/article/1894887wpp/d-awards-2027-cancels-paris-edition-announces-new-venue-and-lineup",
-      "src": "Soompi",
-      "img": "https://0.soompi.io/wp-content/uploads/2026/12/08112150/D-awards-2027-.jpg"
-    },
-    {
-      "id": "n159",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "NewJeans",
-      "title": "NewJeans : un album à deux membres prévu et des projets solo annoncés 💙",
-      "at": "2026-12-08T05:02:08+00:00",
-      "c": "#38bdf8",
-      "txt": "ADOR a dévoilé les prochaines activités de NewJeans : Haerin et Hyein préparent un nouvel album de NewJeans, attendu au premier semestre 2027. Minji explore des opportunités dans la comédie, et Hanni poursuivra une carrière solo avec de nouveaux titres. Les quatre membres restent ouvertes à des activités communes sous le nom NewJeans.",
-      "url": "https://www.soompi.com/article/1895059wpp/newjeans-announces-plans-for-2-member-album-and-upcoming-solo-activities",
-      "src": "Soompi",
-      "img": "https://0.soompi.io/wp-content/uploads/2026/07/21083950/NewJeans-5.jpeg"
-    },
-    {
-      "id": "v67",
-      "kind": "video",
-      "vtype": "Single",
-      "artist": "CHUU",
-      "title": "CHUU dévoile « Christmas Tree », son 1er titre de Noël 🎄",
-      "at": "2026-12-08T18:00:00+09:00",
-      "c": "#2dd4bf",
-      "txt": "Chuu sort le single numérique « Christmas Tree », un titre pour les fans avec des cordes chaleureuses et un refrain facile à chanter. Elle a participé à l’écriture, à la composition et au concept du MV. C’est sa 1re sortie solo depuis 11 mois.",
-      "url": "https://www.youtube.com/results?search_query=CHUU+Christmas+Tree+MV",
-      "src": "Recherche YouTube",
-      "img": "https://images.khan.co.kr/article/2026/12/08/news-p.v1.20261208.b18a041c4d7c4b009a533b4c903f61f2_P1.jpg"
-    },
-    {
-      "id": "v68",
-      "kind": "video",
-      "vtype": "MV",
-      "artist": "Loco",
-      "title": "Loco revient avec l’EP « 쉬운생각 » et le MV de « 제발 가자 » 🎧",
-      "at": "2026-12-08T18:00:00+09:00",
-      "c": "#fb923c",
-      "txt": "Loco sort son 5e mini-album « 쉬운생각 », avec deux titres principaux : « 제발 가자 » (MV) et « 시속-10 » (feat. OSUN). Le MV était annoncé pour le 8 décembre à 18 h, heure de Séoul.",
-      "url": "https://www.youtube.com/results?search_query=Loco+제발+가자+MV",
-      "src": "Recherche YouTube",
-      "img": "https://cdn.topstarnews.net/news/photo/202612/16295372_2110363_2037_crop.jpg"
-    },
-    {
-      "id": "n153",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "NMIXX",
-      "title": "NMIXX décroche le Grand Prix « Performance of the Year » aux AAA 2026 🏆",
-      "at": "2026-12-08T13:23:00+09:00",
-      "c": "#f472b6",
-      "txt": "Au stade national de Kaohsiung le 6 décembre, NMIXX a reçu le Grand Prix AAA Performance of the Year, auquel s'ajoutent le Popularity Award et le Best Vocal Performance : un triplé ! Le groupe a remercié son fan club NSWER et promis de continuer à grandir. 💜",
-      "url": "https://starnewskorea.com/en/music/2026/12/08/2026120813225613309",
-      "src": "Star News Korea",
-      "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120813225613309_1.jpg"
-    },
-    {
-      "id": "n154",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "Stray Kids",
-      "title": "Stray Kids joue son 1er concert solo au Kai Tak Stadium de Hong Kong 🔥",
-      "at": "2026-12-08T11:20:13+09:00",
-      "c": "#f43f5e",
-      "txt": "Samedi 5 décembre, Stray Kids a investi pour la première fois le Kai Tak Stadium de Hong Kong dans le cadre de la tournée « Run It ». Au programme : des titres de leurs débuts jusqu'aux dernières sorties, avec « Hall of Fame » en ouverture, puis « Maniac », « S-Class » et « Back Door ».",
-      "url": "https://www.koreaherald.com/article/10962372",
-      "src": "The Korea Herald",
-      "img": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.ddf4b8e8e4f244489e107a40da31fc9c_P1.jpg"
-    },
-    {
-      "id": "n155",
-      "kind": "news",
-      "vtype": "Coulisses",
-      "artist": "BABYMONSTER",
-      "title": "L'album « DRIP » de BABYMONSTER atteint 1 milliard d'écoutes sur Spotify 🚀",
-      "at": "2026-12-08T11:18:00+09:00",
-      "c": "#fb923c",
-      "txt": "Selon YG Entertainment, le 1er album studio de BABYMONSTER, « DRIP », cumule désormais 1 milliard d'écoutes sur Spotify. Le titre « DRIP » dépasse à lui seul les 300 millions, et le groupe compte 9,66 millions d'abonnés sur la plateforme.",
-      "url": "https://www.starnewskorea.com/en/music/2026/12/08/2026120811180340763",
-      "src": "Star News Korea",
-      "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120811180340763_1.jpg"
-    },
-    {
-      "id": "n156",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "BTS (V)",
-      "title": "V (BTS) n°2 des artistes K-pop solo les plus partagés au Japon en 2026 🇯🇵",
-      "at": "2026-12-08T07:07:34+09:00",
-      "c": "#a78bfa",
-      "txt": "Dans le classement japonais des 10 artistes les plus partagés sur les réseaux en 2026, V arrive 2e, derrière le groupe de rock Mrs. GREEN APPLE, et BTS se classe 5e. V est le seul artiste K-pop solo du Top 10.",
-      "url": "https://www.starnewskorea.com/en/music/2026/12/08/2026120807054035237",
-      "src": "Star News Korea",
-      "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120807054035237_1.jpg"
-    },
-    {
-      "id": "n157",
-      "kind": "news",
-      "vtype": "Coulisses",
-      "artist": "TWICE (Jihyo)",
-      "title": "Jihyo sort son 1er titre depuis son départ de JYP et ira à Viña del Mar 🇨🇱",
-      "at": "2026-12-08T11:20:35+09:00",
-      "c": "#f472b6",
-      "txt": "Jihyo a ouvert une chaîne YouTube la semaine dernière, puis sorti « On My Way », première sortie depuis son départ de JYP Entertainment. Elle se produira aussi en février au festival de Viña del Mar 2027, première soliste K-pop à y participer.",
-      "url": "https://www.koreaherald.com/article/10962373",
-      "src": "The Korea Herald",
-      "img": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.dca688e9134e4a53bcf645bf38745500_P1.jpg"
-    },
-    {
-      "id": "v65",
-      "kind": "video",
-      "vtype": "Single",
-      "artist": "MJ (ASTRO)",
-      "title": "MJ (ASTRO) sort son single spécial « Whale on the Asphalt » 🐳",
-      "at": "2026-12-07T18:00:00+09:00",
-      "c": "#38bdf8",
-      "txt": "MJ d'ASTRO dévoile un single de fin d'année au son band rafraîchissant. Le message : ce qui semble impossible dans la réalité peut devenir possible dans l'imagination, un encouragement à oser rêver. À écouter dès maintenant !",
-      "url": "https://www.youtube.com/results?search_query=MJ+ASTRO+Whale+on+the+Asphalt",
-      "src": "Recherche YouTube",
-      "img": "https://images.khan.co.kr/article/2026/12/07/news-p.v1.20261207.1db2827a4c634bc8b7fc87b08cba135d_P1.jpg"
-    },
-    {
-      "id": "v66",
-      "kind": "video",
-      "vtype": "Single",
-      "artist": "TWICE (Jihyo)",
-      "title": "Jihyo (TWICE) dévoile « On My Way », une ballade acoustique 🎶",
-      "at": "2026-12-07T18:00:00+09:00",
-      "c": "#fb7185",
-      "txt": "Jihyo a participé à l'écriture de « On My Way », une ballade acoustique pensée pour réconforter dans les moments difficiles. Un titre surprise sorti ce lundi.",
-      "url": "https://www.youtube.com/results?search_query=Jihyo+On+My+Way",
-      "src": "Recherche YouTube",
-      "img": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.dca688e9134e4a53bcf645bf38745500_P1.jpg"
-    },
-    {
-      "id": "a35",
-      "kind": "soon",
-      "vtype": "Album japonais",
-      "artist": "ITZY",
-      "title": "ITZY prépare son best-of japonais « ALL IN » pour le 22 décembre 🎁",
-      "at": "2026-12-22T12:00:00+09:00",
-      "c": "#f59e0b",
-      "txt": "ITZY sortira « ALL IN », un best-of japonais, le 22 décembre selon le calendrier des comebacks. Date et horaire susceptibles d'évoluer.",
-      "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-      "src": "KpopComebacks"
-    },
-    {
-      "id": "n150",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "CORTIS",
-      "title": "CORTIS, artiste n°1 mondial de TikTok en 2026 🎵",
-      "at": "2026-12-07T13:29:11+09:00",
-      "c": "#f472b6",
-      "txt": "TikTok dévoile son bilan « The Year on TikTok 2026 » : CORTIS est nommé artiste mondial de l'année, et « RedRed » domine le classement des titres en Corée (9e dans le monde). La K-pop place 7 titres dans le top 10 coréen. Le groupe avait aussi battu un record de la plateforme le 25 novembre avec plus de 8 millions de spectateurs pour le live d'un seul artiste.",
-      "url": "https://www.koreaherald.com/article/10961339",
-      "src": "The Korea Herald",
-      "img": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.7237711589f743118506562d23ed3347_P1.jpg"
-    },
-    {
-      "id": "n151",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "BTS",
-      "title": "BTS lance sa tournée en Asie du Sud-Est à Bangkok 🇹🇭",
-      "at": "2026-12-07T14:11:00+09:00",
-      "c": "#a78bfa",
-      "txt": "Pour la première fois en sept ans au complet en Thaïlande, BTS ouvre la partie sud-est asiatique de la tournée « Arirang » avec trois concerts à guichets fermés au stade Rajamangala. Les fans ont fêté l'anniversaire de Jin avec des affichages dans le stade et en ville, et Lisa (BLACKPINK) était venue soutenir le groupe. Prochaines étapes : Kuala Lumpur, Singapour du 17 au 22 décembre, puis Jakarta.",
-      "url": "https://www.koreaherald.com/article/10961394",
-      "src": "The Korea Herald",
-      "img": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.b40099502bbb47da88b3043a21ff8784_P1.jpg"
-    },
-    {
-      "id": "n152",
-      "kind": "news",
-      "vtype": "Coulisses",
-      "artist": "CORTIS",
-      "title": "« RedRed » de CORTIS dépasse les 300 millions d'écoutes sur Spotify 🚀",
-      "at": "2026-12-07T10:34:56+09:00",
-      "c": "#fb923c",
-      "txt": "Selon son label Big Hit Music, « RedRed » a franchi les 300 millions de streams vendredi : c'est le premier titre d'un boys band débuté ces cinq dernières années à atteindre ce cap. L'EP « Greengreen », dont il est issu, approche les 600 millions d'écoutes. Il s'était vendu à plus de 2,3 millions d'exemplaires dès sa première semaine et avait atteint le n°3 du Billboard 200.",
-      "url": "https://www.koreaherald.com/article/10961027",
-      "src": "The Korea Herald",
-      "img": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.6f3667ee517f478c9318d956954f039f_P1.jpg"
-    },
-    {
-      "id": "v64",
-      "kind": "video",
-      "vtype": "Single",
-      "artist": "JINYOUNG (B1A4)",
-      "title": "Jinyoung (B1A4) dévoile « Deep White », son 1er titre de Noël écrit par lui ❄️",
-      "at": "2026-12-07T20:32:00+09:00",
-      "c": "#38bdf8",
-      "txt": "Jinyoung de B1A4 sort « Deep White », un single de Noël hivernal dont il a écrit lui-même les paroles et la musique, annoncé sur Instagram le 7 décembre avec une pochette d'arbre de Noël dans un champ enneigé. Parfait pour lancer la saison des fêtes.",
-      "url": "https://www.youtube.com/results?search_query=JINYOUNG+Deep+White+MV",
-      "src": "Recherche YouTube",
-      "img": "https://cdn.topstarnews.net/news/photo/202612/16295621_2110758_323_crop.jpg"
-    },
-    {
-      "id": "n144",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "TXT · CORTIS · NMIXX",
-      "title": "AAA 2026 : TXT « Artiste de l'année », CORTIS sacré pour « REDRED » 🏆",
-      "at": "2026-12-06T17:16:57+00:00",
-      "c": "#f59e0b",
-      "txt": "Lors de la 2e soirée des Asia Artist Awards 2026, le 6 décembre, TXT a reçu le Daesang « Artiste de l'année ». CORTIS repart avec « Chanson de l'année » pour « REDRED » et « Music Frontier of the Year », et NMIXX est récompensé pour sa « Performance of the Year ». Bravo à tous les gagnants ! 🎉",
-      "url": "https://www.soompi.com/article/1894303wpp/winners-of-2026-asia-artist-awards-day-2",
-      "src": "Soompi",
-      "img": "https://0.soompi.io/wp-content/uploads/2026/12/07021547/2026-Asia-Artist-Awards-Day-2.jpg"
-    },
-    {
-      "id": "n145",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "TXT · ATEEZ · Stray Kids · ILLIT",
-      "title": "Billboard World Albums : TXT n°1 avec « PERFECT STORM » 📊",
-      "at": "2026-12-06T18:39:59+00:00",
-      "c": "#2dd4bf",
-      "txt": "Dans le classement Billboard World Albums de la semaine du 5 décembre, TXT est n°1 avec « PERFECT STORM ». ATEEZ suit au n°2 (« GOLDEN HOUR : Part.6 », n°12 au Billboard 200), Stray Kids place « THIS & THAT » au n°3 et ILLIT « BREAK EVEN » au n°4. CORTIS (n°5) a aussi un album de retour au Billboard 200 pour la 20e semaine.",
-      "url": "https://www.soompi.com/article/1894322wpp/txt-ateez-stray-kids-illit-cortis-enhypen-p1harmony-bts-lngshot-and-newjeans-sweep-top-spots-on-billboard-world-albums-chart",
-      "src": "Soompi",
-      "img": "https://0.soompi.io/wp-content/uploads/2026/12/07031859/TXT-ATEEZ-Stray-Kids-ILLIT.jpg"
-    },
-    {
-      "id": "n146",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "ILLIT",
-      "title": "ILLIT décroche sa 6e victoire avec « You're Under Arrest » à « Inkigayo » 🏆",
-      "at": "2026-12-06T15:17:06+00:00",
-      "c": "#f472b6",
-      "txt": "Le 6 décembre, ILLIT remporte un 6e trophée pour « You're Under Arrest » dans « Inkigayo » (SBS), avec 6 552 points, devant BESTie (« Love Options ») et MEOMURU. EXO-KASE, ENHYPEN, ONF ou encore Kim Jonghyeon (NU'EST) étaient aussi sur scène. Félicitations aux GLLIT ! 🎉",
-      "url": "https://www.soompi.com/article/1894297wpp/watch-illit-snags-6th-win-for-youre-under-arrest-on-inkigayo-performances-by-exo-kase-enhypen-and-more",
-      "src": "Soompi",
-      "img": "https://0.soompi.io/wp-content/uploads/2026/12/07000001/ILLIT_e3273c.jpeg"
-    },
-    {
-      "id": "n147",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "aespa · SHINee · TWS",
-      "title": "MBC Music Festival 2026 : Karina, Minho et Dohoon aux commandes 🎄",
-      "at": "2026-12-07T01:07:55+00:00",
-      "c": "#a78bfa",
-      "txt": "MBC a annoncé le 7 décembre les présentateurs du MBC Music Festival 2026 : Karina (aespa, première fois comme MC), Minho (SHINee) et Dohoon (TWS). Minho devient le premier idol masculin MC principal 4 années de suite. Rendez-vous le 31 décembre à 20 h 50 (heure de Corée), thème « SHOUT OUT ».",
-      "url": "https://www.soompi.com/article/1894421wpp/aespas-karina-shinees-minho-and-twss-dohoon-to-host-2026-mbc-music-festival",
-      "src": "Soompi",
-      "img": "https://0.soompi.io/wp-content/uploads/2026/12/07100524/Minho-Karina-Dohoon.jpg"
-    },
-    {
-      "id": "n148",
-      "kind": "news",
-      "vtype": "Coulisses",
-      "artist": "Hwang Minhyun",
-      "title": "Hwang Minhyun rejoint ACE FACTORY après près de 15 ans chez PLEDIS 🤝",
-      "at": "2026-12-07T00:29:06+00:00",
-      "c": "#fb923c",
-      "txt": "ACE FACTORY a confirmé le 7 décembre que Hwang Minhyun a signé un contrat exclusif avec l'agence. Il quitte PLEDIS Entertainment, où il est resté près de 15 ans, à l'expiration de son contrat le 14 décembre. De nouvelles photos de profil ont été dévoilées pour l'occasion.",
-      "url": "https://www.soompi.com/article/1894407wpp/hwang-minhyun-unveils-profile-photos-after-signing-with-new-agency",
-      "src": "Soompi",
-      "img": "https://0.soompi.io/wp-content/uploads/2026/12/07092726/Hwang-Minhyun.jpg"
-    },
-    {
-      "id": "n149",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "K-dramas",
-      "title": "« GIFT », « Sacred Jewel » et « Love on the Menu » battent leurs records d'audience 📺",
-      "at": "2026-12-07T00:04:30+00:00",
-      "c": "#38bdf8",
-      "txt": "Selon Soompi, « GIFT » (tvN) atteint 6,4 % pour son épisode 2, presque le double de sa première, « Sacred Jewel » (JTBC) 4,5 %, « Sword & Silence » (KBS 2TV) 5,3 % et « Love on the Menu » (KBS 2TV) 17,8 %, un record. De quoi remplir ta watchlist ! 🍿",
-      "url": "https://www.soompi.com/article/1894400wpp/gift-sacred-jewel-love-on-the-menu-and-sword-silence-all-earn-their-highest-ratings-yet",
-      "src": "Soompi",
-      "img": "https://0.soompi.io/wp-content/uploads/2026/12/07090046/Gift-Sacred-Jewel-Love-on-the-Menu-Sword-Silence.jpg"
-    },
-    {
-      "id": "c5",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "aespa",
-      "title": "Accor Arena",
-      "at": "2027-02-02T20:00:00+01:00",
-      "c": "#c13cf0",
-      "txt": "Concert à Paris, à l'Accor Arena.",
-      "url": "https://blog.ticketmaster.fr/musique/concerts-kpop-france-2026-paris-billets/",
-      "src": "Ticketmaster"
-    },
-    {
-      "id": "c6",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "ENHYPEN",
-      "title": "Paris La Défense Arena",
-      "at": "2027-02-27T20:00:00+01:00",
-      "c": "#3a3a5e",
-      "txt": "La tournée « BLOOD SAGA » passe par Paris La Défense Arena, à Nanterre 🦇 Heure à confirmer.",
-      "url": "https://www.parisladefense.com/en/news/events/enhyphen-concert-paris-defense-arena-saturday-february-27-2027",
-      "src": "Paris La Défense"
-    },
-    {
-      "id": "c10",
-      "kind": "live",
-      "vtype": "En direct",
-      "artist": "SBS Gayo Daejeon",
-      "title": "SBS Gayo Daejeon 2026 : le grand show de fin d'année 🎄",
-      "at": "2026-12-24T18:00:00+09:00",
-      "c": "#e0457b",
-      "txt": "Le grand show K-pop de Noël de SBS est prévu les 24 et 25 décembre 2026 en Corée. Diffusion et lineup à confirmer, dates et lieu à vérifier auprès de SBS 📺",
-      "url": "https://www.soompi.com/article/1882479wpp/guide-to-2026-year-end-shows-and-upcoming-awards-shows-schedules-lineups-nominees-and-more",
-      "src": "Soompi"
-    },
-    {
-      "id": "a28",
-      "kind": "soon",
-      "vtype": "EP",
-      "artist": "ZEROBASEONE (Kim Jiwoong)",
-      "title": "Kim Jiwoong (ZEROBASEONE) prépare son 1er EP solo « Noise in Blue » 💙",
-      "at": "2026-12-14T18:00:00+09:00",
-      "c": "#60a5fa",
-      "txt": "Kim Jiwoong de ZEROBASEONE sortira son premier EP solo, « Noise in Blue », le 14 décembre.",
-      "url": "https://www.koreaherald.com/article/10948880",
-      "src": "Korea Herald"
-    },
-    {
-      "id": "m-live-ateez-lyon",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "ATEEZ",
-      "title": "Lyon, 4 avril 2027",
-      "at": "2027-04-04T20:00:00+02:00",
-      "c": "#3a3a5e",
-      "txt": "La tournée « ZERO TO ALL » passe par Lyon : pour l'instant, c'est la seule date française annoncée 🏴‍☠️ Salle, prix et ouverture de la billetterie à confirmer, heure à confirmer.",
-      "url": "https://www.lyoncapitale.fr/?p=522101",
-      "src": "Lyon Capitale"
-    },
-    {
-      "id": "m-live-txt-paris",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "TXT",
-      "title": "Paris, 7 juin 2027",
-      "at": "2027-06-07T20:00:00+02:00",
-      "c": "#3a3a5e",
-      "txt": "La tournée « STEAL THE WIND » s'arrête à Paris le lundi 7 juin 2027, parmi six dates européennes 🌬️ Salle, prix et billetterie à confirmer, heure à confirmer.",
-      "url": "https://k-gen.fr/txt-en-concert-a-paris/",
-      "src": "K-GEN"
-    },
-    {
-      "id": "a25",
-      "kind": "soon",
-      "vtype": "EP",
-      "artist": "1VERSE",
-      "title": "1VERSE prépare son 1er EP « UNCHARTED » 🚀",
-      "at": "2026-12-09T12:00:00+09:00",
-      "c": "#22c55e",
-      "txt": "Une pré-sortie, « Dancing in the Rain », arrive le 24 novembre à 12 h heure de Séoul, avant l’EP complet annoncé pour le 9 décembre.",
-      "url": "https://kpopofficial.com/kpop-comeback-schedule-november-2026/",
-      "src": "KpopOfficial"
-    },
-    {
-      "id": "n125",
-      "kind": "news",
-      "vtype": "Coulisses",
-      "artist": "TWS (Hanjin)",
-      "title": "Hanjin (TWS) fait une pause cette semaine, dont les AAA 2026, pour raison de santé 💙",
-      "at": "2026-12-03T07:56:00+00:00",
-      "c": "#f59e0b",
-      "txt": "PLEDIS Entertainment annonce que Hanjin ne participera pas aux activités prévues cette semaine, y compris les AAA 2026, pour des raisons de santé. L'agence indique qu'il a besoin de repos et de temps pour récupérer, et demande la compréhension des fans.",
-      "url": "https://www.soompi.com/article/1893419wpp/twss-hanjin-to-sit-out-2026-aaa-and-this-weeks-activities-due-to-health-reasons",
-      "src": "Soompi",
-      "img": "https://0.soompi.io/wp-content/uploads/2026/12/03165626/tws-hanjin2.jpg"
-    },
-    {
-      "id": "m-live-straykids-nanterre-0907",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "Stray Kids",
-      "title": "Nanterre, 9 juillet 2027",
-      "at": "2027-07-09T20:00:00+02:00",
-      "c": "#3a3a5e",
-      "txt": "Stray Kids lancent leur tournée RUN IT à la Plenitude Arena de Nanterre (ex-Paris La Défense Arena) ! 🔥 Heure à confirmer.",
-      "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357805-stray-kids-in-concert-in-paris-in-2027-ticket-prices-and-when-tickets-go-on-sale",
-      "src": "Sortiraparis"
-    },
-    {
-      "id": "m-live-straykids-nanterre-1007",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "Stray Kids",
-      "title": "Nanterre, 10 juillet 2027",
-      "at": "2027-07-10T20:00:00+02:00",
-      "c": "#3a3a5e",
-      "txt": "Deuxième soir pour Stray Kids et leur tournée RUN IT à la Plenitude Arena de Nanterre ! 🐺 Heure à confirmer.",
-      "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357805-stray-kids-in-concert-in-paris-in-2027-ticket-prices-and-when-tickets-go-on-sale",
-      "src": "Sortiraparis"
-    },
-    {
-      "id": "m-live-newbeat-paris",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "NEWBEAT",
-      "title": "Paris, 15 décembre 2026",
-      "at": "2026-12-15T19:30:00+01:00",
-      "c": "#3a3a5e",
-      "txt": "NEWBEAT débarque au Café de la Danse avec BREAK THE SOUND ! 🎶 Concert à 19h30.",
-      "url": "https://shotgun.live/events/newbeat-break-the-sound-paris",
-      "src": "Shotgun"
-    },
-    {
-      "id": "m-live-mcnd-paris",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "MCND",
-      "title": "Paris, 8 décembre 2026",
-      "at": "2026-12-08T20:00:00+01:00",
-      "c": "#3a3a5e",
-      "txt": "MCND en concert au Café de la Danse à Paris ! 🎤 Rendez-vous à 20h.",
-      "url": "https://75.agendaculturel.fr/concert/mcnd.html",
-      "src": "Agenda Culturel Paris"
-    },
-    {
-      "id": "m-live-evnne-paris",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "EVNNE",
-      "title": "Paris, 14 février 2027",
-      "at": "2027-02-14T19:30:00+01:00",
-      "c": "#3a3a5e",
-      "txt": "EVNNE fête la Saint-Valentin au Bataclan avec leur tournée ONE TAKE ! 💕 Billetterie à confirmer.",
-      "url": "https://75.agendaculturel.fr/concert/evnne.html",
-      "src": "Agenda Culturel Paris"
-    },
-    {
-      "id": "n132",
-      "kind": "news",
-      "vtype": "Coulisses",
-      "artist": "Stray Kids",
-      "title": "Stray Kids : leur 4e EP japonais dépasse le million d'exemplaires dès le 1er jour 💥",
-      "at": "2026-12-04T11:05:48+09:00",
-      "c": "#f472b6",
-      "txt": "Sony Music Labels annonce que « Suiatsu », sorti le 25 novembre, a dépassé 1 million d'exemplaires expédiés le jour même de sa sortie. C'est le meilleur démarrage de 2026 pour un album d'artiste international au Japon, et le EP est n°1 des classements hebdomadaires de l'Oricon. Les huit membres sont à Hong Kong pour un concert de leur tournée « Run It » ce samedi, avant Taipei.",
-      "url": "https://www.koreaherald.com/article/10959145",
-      "src": "The Korea Herald",
-      "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.bb92e0da35df46e09301c095d48c8bfc_P1.jpg"
-    },
-    {
-      "id": "n133",
-      "kind": "news",
-      "vtype": "Coulisses",
-      "artist": "BTS (Jin)",
-      "title": "Jin (BTS) offre 300 millions de wons à trois hôpitaux pour son anniversaire 💜",
-      "at": "2026-12-04T11:23:09+09:00",
-      "c": "#f472b6",
-      "txt": "À l’occasion de son anniversaire, Jin a fait un don de 100 millions de wons à chacun de trois hôpitaux de Séoul, soit 300 millions au total, pour aider des patients en difficulté financière. Le don destiné à l’hôpital Anam a été fait au nom de l’ARMY, pour remercier les fans de leur soutien. « J’ai voulu contribuer à une cause utile à l’occasion de mon anniversaire », explique-t-il. Les établissements ont dévoilé ces dons ce vendredi 4 décembre.",
-      "url": "https://www.koreaherald.com/article/10959214",
-      "src": "The Korea Herald",
-      "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.7da8898e37ce4ebf9c71e68af03cc5b0_P1.png"
-    },
-    {
-      "id": "v60",
-      "kind": "video",
-      "vtype": "Single",
-      "artist": "MARK",
-      "title": "MARK sort l'album « WINDMILL » (12 titres) avec un lyric video pour le titre 🌬️",
-      "at": "2026-12-04T14:00:00+09:00",
-      "c": "#38bdf8",
-      "txt": "Ex-membre de NCT, Mark publie ce 4 décembre son 2e album solo, « WINDMILL », 12 titres dont « What's your dream? / Don't have one », avec un lyric video pour le titre. « C'est en voyant le moulin tourner qu'on reconnaît la présence du vent », explique-t-il, qui veut inspirer les gens à rêver.",
-      "url": "https://www.youtube.com/results?search_query=MARK+WINDMILL+lyric+video",
-      "src": "Recherche YouTube",
-      "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.a4a7456b649e41ad9e658f80aa557549_P1.jpg"
-    },
-    {
-      "id": "n136",
-      "kind": "news",
-      "vtype": "Coulisses",
-      "artist": "ALPHA DRIVE ONE",
-      "title": "ALPHA DRIVE ONE : trois membres absents des Asia Artist Awards 2026",
-      "at": "2026-12-04T03:14:21+00:00",
-      "c": "#a78bfa",
-      "txt": "Le 3 décembre, l'agence WAKEONE a annoncé qu'Arno, Xinlong et Anxin ne participeront pas aux Asia Artist Awards, qui se tiennent les 5 et 6 décembre à Kaohsiung (Taïwan). L'agence évoque des « circonstances inévitables » sans donner plus de détails et demande aux fans de la comprendre. 💜",
-      "url": "https://www.soompi.com/article/1893712wpp/alpha-drive-ones-chinese-members-to-sit-out-2026-asia-artist-awards-aaa",
-      "src": "Soompi",
-      "img": "https://0.soompi.io/wp-content/uploads/2026/12/04121226/Xinlong-Anxin-Arno.jpg"
-    },
-    {
-      "id": "a33",
-      "kind": "soon",
-      "vtype": "Single",
-      "artist": "Ryosuke Yamada & JEONGHAN (SEVENTEEN)",
-      "title": "JEONGHAN (SEVENTEEN) et Ryosuke Yamada : le single « Afterglow » le 14 décembre ✨",
-      "at": "2026-12-14T12:00:00+09:00",
-      "c": "#60a5fa",
-      "txt": "Collaboration annoncée entre JEONGHAN de SEVENTEEN et Ryosuke Yamada : le single « Afterglow » est attendu le 14 décembre, d'après le calendrier des comebacks de décembre.",
-      "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-      "src": "KpopComebacks"
-    },
-    {
-      "id": "v62",
-      "kind": "video",
-      "vtype": "Single",
-      "artist": "KIM JONGHYEON",
-      "title": "Kim Jonghyeon revient avec « Happiness Score », son 1er single depuis son service militaire 🎸",
-      "at": "2026-12-04T18:00:00+09:00",
-      "c": "#f97316",
-      "txt": "Kim Jonghyeon est de retour ! Il a dévoilé le 4 décembre « Happiness Score », un titre rock rythmé qui invite chacun à définir le bonheur à sa façon. C’est sa première sortie depuis sa libération en mars. Il prévoit des promos sur les émissions musicales et un fan concert à Séoul le 13 décembre.",
-      "url": "https://www.youtube.com/results?search_query=KIM+JONGHYEON+Happiness+Score+MV",
-      "src": "Recherche YouTube",
-      "img": "https://cdn.topstarnews.net/news/photo/202612/16292847_2108026_29_crop.jpg"
-    },
-    {
-      "id": "n139",
-      "kind": "news",
-      "vtype": "Coulisses",
-      "artist": "ATEEZ (Seonghwa)",
-      "title": "Un témoignage sur Seonghwa (ATEEZ) et les enfants d'un orphelinat émeut les fans 💙",
-      "at": "2026-12-05T00:00:00+01:00",
-      "c": "#60a5fa",
-      "txt": "Selon un témoignage posté sur le forum coréen Theqoo et relayé par K-Sélection, Seonghwa rendrait régulièrement visite à un orphelinat malgré sa tournée : il aurait participé à une journée sportive en mai, partagé des repas et des anniversaires avec les enfants. Une employée le décrit comme « toujours sincère et attentionné avec les enfants ». Témoignage non commenté par l'agence ; les internautes saluent le temps qu'il leur consacre.",
-      "url": "https://altselection.ouest-france.fr/un-temoignage-sur-seonghwa-ateez-emeut-les-internautes/",
-      "src": "K-Sélection (Ouest-France)",
-      "img": "https://altselection.ouest-france.fr/wp-content/uploads/2026/12/Un-temoignage-sur-Seonghwa-ATEEZ-emeut-les-internautes.jpeg"
-    },
-    {
-      "id": "v63",
-      "kind": "video",
-      "vtype": "MV",
-      "artist": "hanhee",
-      "title": "hanhee dévoile le MV de « WeCantStop:) », titre de son 1er EP « We » 🎬",
-      "at": "2026-12-05T12:00:00+09:00",
-      "c": "#22d3ee",
-      "txt": "hanhee sort son 1er EP « We » le 5 décembre à 12 h (Séoul) avec le MV officiel de « WeCantStop:) », à retrouver sur sa chaîne YouTube.",
-      "url": "https://www.youtube.com/watch?v=Wmxw1sLL0XE",
-      "src": "YouTube"
-    },
-    {
-      "id": "a34",
-      "kind": "soon",
-      "vtype": "Album numérique",
-      "artist": "Stray Kids",
-      "title": "Stray Kids : « SKZ-REPLAY 2026 Pt. 2 » arrive le 17 décembre 🎁",
-      "at": "2026-12-17T14:00:00+09:00",
-      "c": "#f87171",
-      "txt": "Stray Kids sortira l'album numérique « SKZ-REPLAY 2026 Pt. 2 » le 17 décembre à 14 h (Séoul). Le groupe donnera aussi deux concerts spéciaux « RUN IT SEOUL SPECIAL » les 1er et 2 janvier 2027 au Gocheok Sky Dome de Séoul : prévente fan club les 7 et 8 décembre, billetterie générale dès le 9 décembre.",
-      "url": "https://en.edaily.co.kr/news/eda202612055081/",
-      "src": "Edaily Global",
-      "img": "https://eda.edailystatic.com/data/eda/image/2026/12/05/eda20261205100058.jpg"
-    },
-    {
-      "id": "n141",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "&TEAM",
-      "title": "&TEAM sacré « Best Artist » aux AAA 2026 : « Nous aimons LUNÉ » 💙",
-      "at": "2026-12-06T11:17:00+09:00",
-      "c": "#38bdf8",
-      "txt": "Le groupe global de HYBE a reçu le prix « Best Artist » aux Asia Artist Awards, remis le 5 décembre à Kaohsiung. Sur scène, le leader E.Ju a remercié le fandom LUNÉ et le groupe a interprété des titres du mini-album « Mark on Me ». Selon l'article, cet album s'est écoulé à plus de 1,35 million d'exemplaires la 1re semaine et a atteint la 20e place du Billboard 200.",
-      "url": "https://www.starnewskorea.com/en/music/2026/12/06/2026120611095374230",
-      "src": "Star News Korea",
-      "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120611095374230_1.jpg"
-    },
-    {
-      "id": "n143",
-      "kind": "news",
-      "vtype": "Actu",
-      "artist": "MEOVV · QWER · Yuna",
-      "title": "AAA 2026, jour 2 : MEOVV, QWER et Yuna reçoivent un prix « Best Musician » 🎤",
-      "at": "2026-12-06T21:48:00+09:00",
-      "c": "#ec4899",
-      "txt": "Le 6 décembre, deuxième et dernière soirée des Asia Artist Awards 2026 au stade national de Kaohsiung (Taïwan) : MEOVV, QWER et Yuna ont chacune reçu un prix « Best Musician ». Les deux soirées affichaient complet (100 000 places au total) et l'événement était diffusé en direct dans le monde sur Disney+.",
-      "url": "https://www.starnewskorea.com/en/music/2026/12/06/2026120621475823610",
-      "src": "Star News Korea",
-      "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120621475823610_1.jpg"
-    },
-    {
-      "id": "rc-20261206",
-      "kind": "news",
-      "vtype": "Récap",
-      "artist": "K-Seoulmate",
-      "title": "La semaine K-pop en 5 infos 🗓️",
-      "at": "2026-12-06T18:00:00+01:00",
-      "c": "#a78bfa",
-      "txt": "• Mardi 1er déc : Billboard dévoile ses classements de fin d'année 2026, avec BTS n°18 des artistes et Stray Kids n°1 des ventes d'albums.\n• Jeudi 3 déc : LISA sort son single de fêtes « Christmas Came Early ».\n• Vendredi 4 déc : ENHYPEN décroche sa 1re victoire avec « I Want You » à Music Bank.\n• Vendredi 4 déc : le bilan Spotify 2026 place BTS n°1 des artistes K-pop dans le monde.\n• Samedi 5 et dimanche 6 déc : aux Asia Artist Awards, ATEEZ gagne l'« Album de l'année » et RIIZE la « Scène de l'année ».",
-      "url": "https://www.starnewskorea.com/en/star/2026/12/06/2026120523474963891",
-      "src": "Star News Korea",
-      "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120523474963891_1.jpg"
-    },
-    {
-      "id": "m-live-verivery-paris",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "Verivery",
-      "title": "Paris, 11 décembre 2026",
-      "at": "2026-12-11T19:30:00+01:00",
-      "c": "#3a3a5e",
-      "txt": "Verivery arrive au Bataclan avec la tournée « Give Me Five, Keep That Vibe » ! 🎤 Billets annoncés dès 45 €.",
-      "url": "https://www.jds.fr/artistes/verivery-32077_N",
-      "src": "JDS"
-    },
-    {
-      "id": "m-live-ntx-paris",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "NTX",
-      "title": "Paris, 20 janvier 2027",
-      "at": "2027-01-20T19:30:00+01:00",
-      "c": "#3a3a5e",
-      "txt": "NTX passe par l'Alhambra avec l'« NTX 2027 Europe Tour – X:Connect » ! 🔥 Une des huit dates européennes de janvier.",
-      "url": "https://shotgun.live/fr/events/ntx-2027-europe-tour-x-connect-paris",
-      "src": "Shotgun"
-    },
-    {
-      "id": "m-live-justb-paris",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "JUSTB",
-      "title": "Paris, 26 février 2027",
-      "at": "2027-02-26T19:30:00+01:00",
-      "c": "#3a3a5e",
-      "txt": "JUSTB débarque au Bataclan avec la « K-Pop Rave 2027 Europe Tour » ! 💥 Billets dès 45 €.",
-      "url": "https://www.fnacspectacles.com/artist/justb/",
-      "src": "Fnac Spectacles"
-    },
-    {
-      "id": "m-live-jooyoung-paris",
-      "kind": "live",
-      "vtype": "Concert",
-      "artist": "JOOYOUNG",
-      "title": "Paris, 8 décembre 2026",
-      "at": "2026-12-08T20:00:00+01:00",
-      "c": "#3a3a5e",
-      "txt": "JOOYOUNG est à La Dame de Canton avec sa « 90s Kids Europe Tour » ! 🎶 Heure à confirmer.",
-      "url": "https://75.agendaculturel.fr/concert/jooyoung.html",
-      "src": "Agenda Culturel"
-    }
-  ],
-  "dramas": [
-    {
-      "id": "d1",
-      "title": "Summer Vacation",
-      "pf": "Viki",
-      "st": "airing",
-      "at": "2026-10-26T22:50:00+09:00",
-      "sched": "Nouveaux épisodes lun. et mar.",
-      "cast": "Cho Yi-hyun, Jin Young, Hong Ye-ji",
-      "idol": "Jin Young (B1A4)",
-      "txt": "L'été d'une ado de 18 ans bascule quand elle rencontre le fils d'un riche propriétaire ☀️ Romance et mystère.",
-      "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-drama-ott-releases-this-week-oct-25-nov-1-summer-vacation-dead-end-job-the-perfect-lie-final-table-doctor-x-mafia-in-white-netflix-jiohotstar-viki",
-      "src": "Esquire India"
-    },
-    {
-      "id": "d4",
-      "title": "Final Table",
-      "pf": "Prime Video",
-      "st": "airing",
-      "at": "2026-10-24T22:40:00+09:00",
-      "sched": "Nouveaux épisodes sam. et dim.",
-      "cast": "Ahn Hyo-seop, Hong Hwa-yeon, Chang Ryul",
-      "txt": "Un chef se lance dans un grand concours de cuisine pour représenter son restaurant 🍳",
-      "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-drama-ott-releases-this-week-oct-25-nov-1-summer-vacation-dead-end-job-the-perfect-lie-final-table-doctor-x-mafia-in-white-netflix-jiohotstar-viki",
-      "src": "Esquire India"
-    },
-    {
-      "id": "d5",
-      "title": "Love in Disguise",
-      "pf": "Prime Video",
-      "st": "airing",
-      "at": "2026-10-19T20:50:00+09:00",
-      "sched": "Nouveaux épisodes lun. et mar.",
-      "cast": "Yim Si-wan, Seol In-ah",
-      "idol": "Yim Si-wan (ZE:A)",
-      "txt": "Un détective infiltré devient le secrétaire d'un héritier soupçonné de meurtre 🔍",
-      "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-drama-ott-releases-this-week-oct-25-nov-1-summer-vacation-dead-end-job-the-perfect-lie-final-table-doctor-x-mafia-in-white-netflix-jiohotstar-viki",
-      "src": "Esquire India"
-    },
-    {
-      "id": "d13",
-      "title": "Crash 2",
-      "pf": "Disney+",
-      "st": "airing",
-      "at": "2026-11-16T22:00:00+09:00",
-      "sched": "Début le 16 nov. · lun. et mar.",
-      "cast": "Lee Min-ki, Kwak Sun-young",
-      "txt": "La brigade des crimes routiers reprend la chasse aux chauffards, à l'échelle de tout le pays 🚗",
-      "url": "https://www.koreaboo.com/lists/new-k-drama-release-dates-november-2026-netflix-disney-watch/",
-      "src": "Koreaboo"
-    },
-    {
-      "id": "d16",
-      "title": "Good Partner 2",
-      "pf": "Viki",
-      "st": "airing",
-      "at": "2026-11-20T21:50:00+09:00",
-      "sched": "Début le 20 nov. · ven. et sam. · 16 épisodes",
-      "cast": "Jang Na-ra, Kim Hye-yoon, Park Hae-jin",
-      "txt": "L'avocate spécialiste des divorces Cha Eun-kyung a ouvert son propre cabinet et accueille une nouvelle recrue très ambitieuse ⚖️",
-      "url": "https://www.whats-on-netflix.com/news/k-dramas/good-partner-season-2-cast-kim-hye-yoon-release-date/",
-      "src": "What's on Netflix"
-    },
-    {
-      "id": "d18",
-      "title": "The Substitute",
-      "pf": "Viki",
-      "st": "airing",
-      "at": "2026-11-23T20:00:00+09:00",
-      "sched": "Début le 23 nov. · tous les lundis",
-      "cast": "Bae Hyeon Seong, Cha Kang Yoon, Park Yoon Ho, Uhm Ji Won",
-      "txt": "Trois jeunes hommes se retrouvent embarqués dans un mauvais coup le jour du concours d'entrée à l'université 📚",
-      "url": "https://www.soompi.com/article/1883792wpp/14-new-k-dramas-to-watch-in-november-2026",
-      "src": "Soompi"
-    },
-    {
-      "id": "d20",
-      "title": "The Perfect Lie",
-      "pf": "Disney+",
-      "st": "airing",
-      "at": "2026-10-30T21:00:00+09:00",
-      "sched": "Nouveaux épisodes ven. et sam.",
-      "cast": "Yoo Yeon-seok, Seo Hyun-jin",
-      "txt": "Un chirurgien et une bibliothécaire gardent des souvenirs opposés d'un même événement… qui dit la vérité ? 🔍",
-      "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/13-new-k-drama-ott-releases-this-week-nov-9-15-happy-anding-sword-silence-love-in-disguise-summer-vacation-between-steps-kidnap-game",
-      "src": "Esquire India"
-    },
-    {
-      "id": "d21",
-      "title": "Nine to Six",
-      "pf": "Prime Video",
-      "st": "airing",
-      "at": "2026-11-25T21:00:00+09:00",
-      "sched": "Début le 25 nov. · mercredis et jeudis · 12 épisodes",
-      "cast": "Distribution à confirmer",
-      "txt": "Une comédie romantique de bureau : une adjointe de direction très investie dans son travail se rapproche d'un jeune stagiaire du service juridique 💼",
-      "url": "https://www.koreaboo.com/lists/new-k-drama-release-dates-november-2026-netflix-disney-watch/",
-      "src": "Koreaboo"
-    },
-    {
-      "id": "d23",
-      "title": "Tantara",
-      "pf": "Netflix",
-      "st": "soon",
-      "at": "2026-12-11T17:00:00+09:00",
-      "sched": "Part 1 le 11 déc. · parties suivantes les 18 et 25 déc.",
-      "cast": "Song Hye-kyo, Gong Yoo, Kim Seol-hyun, Cha Seung-won",
-      "txt": "Entre les années 1960 et 1980, une jeune fille pauvre et son ami d’enfance se lancent dans le monde de la musique 🎶",
-      "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/5-upcoming-k-drama-ott-releases-november-december-2026-remarried-empress-one-of-a-kind-romance-gift-sacred-jewel-tantara",
-      "src": "Esquire India"
-    },
-    {
-      "id": "d24",
-      "title": "kiDnap GAME",
-      "pf": "Disney+",
-      "st": "airing",
-      "at": "2026-11-17T12:00:00+09:00",
-      "sched": "En cours · ép. 7 le 17 nov.",
-      "cast": "Lee Joon-gi, Sakaguchi Kentaro",
-      "txt": "Un thriller en cours de diffusion, où un jeu de kidnapping tourne au duel 🎲",
-      "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-k-drama-ott-releases-this-week-nov-16-22-the-blue-road-good-partner-crash-season-2-on-netflix-disney-and-more",
-      "src": "Esquire India"
-    },
-    {
-      "id": "d25",
-      "title": "Merry Berry Love",
-      "pf": "Disney+",
-      "st": "airing",
-      "at": "2026-11-18T12:00:00+09:00",
-      "sched": "En cours · ép. 7 le 18 nov.",
-      "cast": "Ji Chang-wook, Imada Mio",
-      "txt": "Une romance pleine de douceur à suivre sur Disney+ chaque semaine 🍓",
-      "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-k-drama-ott-releases-this-week-nov-16-22-the-blue-road-good-partner-crash-season-2-on-netflix-disney-and-more",
-      "src": "Esquire India"
-    },
-    {
-      "id": "d26",
-      "title": "Gift",
-      "pf": "Netflix",
-      "st": "new",
-      "at": "2026-12-05T21:00:00+09:00",
-      "sched": "Samedi et dimanche · dès le 5 décembre",
-      "cast": "Kim Woo-bin, Seo Eun-soo, Seo Hyun-woo",
-      "txt": "Après un accident, un ancien coach de baseball découvre un don : lire le talent des joueurs. Il prend en main une équipe de lycée classée dernière ⚾ Adapté d’un webtoon.",
-      "url": "https://www.whats-on-netflix.com/news/k-dramas/netflix-k-dramas-december-2026-preview-tantara/",
-      "src": "What's on Netflix"
-    },
-    {
-      "id": "d27",
-      "title": "Sacred Jewel",
-      "pf": "Prime Video",
-      "st": "new",
-      "at": "2026-12-05T22:00:00+09:00",
-      "sched": "Dès le 5 décembre",
-      "cast": "Ahn Bo-hyun, Lee Sung-min, Claudia Kim",
-      "txt": "En 1258, sous la dynastie Goryeo, une unité part en expédition pour retrouver une relique sacrée censée protéger le royaume face aux invasions mongoles ⚔️",
-      "url": "https://www.whats-on-netflix.com/news/k-dramas/netflix-k-dramas-december-2026-preview-tantara/",
-      "src": "What's on Netflix"
-    }
-  ],
-  "pevents": [
-    {
-      "id": "v-20261129-1",
-      "city": "Paris",
-      "by": "Kick Café",
-      "title": "IVE 5th Anniversary – fan-event au Kick Café",
-      "type": "cafe",
-      "date": "2026-12-02",
-      "time": "11:00",
-      "venue": "Kick Café, 12 rue d'Alexandrie, Paris 2e",
-      "desc": "Deux jours pour fêter les 5 ans d'IVE entre fans dans un café K-pop parisien : déco, goodies et ambiance anniversaire, les 2 et 3 décembre de 11h à 19h !",
-      "url": "https://www.kpopisforcoolkids.com/event-details/ive-5th-anniversary-2-au-3-decembre-2026"
-    },
-    {
-      "id": "v-20261129-2",
-      "city": "Paris",
-      "by": "Kick Café",
-      "title": "SUNGHOON & NIKI (ENHYPEN) – Birthdays au Kick Café",
-      "type": "cafe",
-      "date": "2026-12-05",
-      "time": "11:00",
-      "venue": "Kick Café, 12 rue d'Alexandrie, Paris 2e",
-      "desc": "Les anniversaires de Sunghoon et Niki d'ENHYPEN fêtés entre Engenes au Kick Café, les 5 et 6 décembre de 11h à 19h. Viens célébrer tes bias !",
-      "url": "https://www.kpopisforcoolkids.com/event-details/sunghoon-niki-birthdays-5-au-6-decembre-2026"
-    },
-    {
-      "id": "v-20261129-3",
-      "city": "Paris",
-      "by": "Kick Café, Q:U Entertainment, BEAT Interactive",
-      "title": "NEWBEAT – 1er idol barista à Paris",
-      "type": "cafe",
-      "date": "2026-12-14",
-      "time": "14:30",
-      "venue": "Kick Café, 12 rue d'Alexandrie, Paris 2e",
-      "price": "35 € + 0,88 € de frais",
-      "desc": "Les NEWBEAT deviennent baristas le temps d'une session ! Boisson incluse et set de 7 photocards. Deux sessions (14h30 et 15h30), 40 places max, pièce d'identité demandée.",
-      "url": "https://www.kpopisforcoolkids.com/event-details/newbeat-1er-idol-barista-a-paris-lundi-14-decembre-2026"
-    },
-    {
-      "id": "v-20261129-4",
-      "city": "Paris",
-      "by": "HYBE (avec Dreamus Company)",
-      "title": "Holiday House : pop-up HYBE MUSIC GROUP à la Fnac Ternes",
-      "type": "popup",
-      "date": "2026-12-17",
-      "venue": "Fnac Paris-Ternes, 26-30 avenue des Ternes, Paris 17e",
-      "desc": "Pop-up Season's Greetings 2027 de HYBE avec SEVENTEEN, TXT, ENHYPEN, LE SSERAFIM, ILLIT, CORTIS… Paris est la seule étape européenne ! Du 17 décembre au 7 janvier.",
-      "url": "https://altselection.ouest-france.fr/seventeen-enhypen-txt-illit-hybe-ouvre-une-boutique-a-paris-juste-avant-noel/"
-    },
-    {
-      "id": "v-20261129-5",
-      "city": "Paris",
-      "by": "Centre Culturel Coréen",
-      "title": "K-Zone – espace K-lifestyle au Centre Culturel Coréen",
-      "type": "conv",
-      "date": "2026-12-01",
-      "time": "12:00",
-      "venue": "Centre Culturel Coréen, 20 rue La Boétie, Paris 8e",
-      "price": "Gratuit",
-      "desc": "Un nouvel espace dédié au mode de vie coréen avec café et douceurs offertes (200 par jour, selon stocks). Jusqu'au 5 décembre, fermé le dimanche.",
-      "url": "https://www.coree-culture.org/?lang=fr"
-    },
-    {
-      "id": "k-universe-arras-2027",
-      "city": "Lille",
-      "by": "Association K-Chingus",
-      "title": "K-UNIVERSE · 3e salon K-Chingus, culture sud-coréenne",
-      "type": "conv",
-      "date": "2027-01-09",
-      "venue": "Salle des Orfèvres, Arras (62000)",
-      "desc": "Deux jours (9 et 10 janvier 2027) de découvertes, de rencontres, de musique et de passion pour la Corée du Sud. Un invité spécial sera révélé bientôt. L'association cherche encore des artistes, danseurs, performers, intervenants et exposants : contact par message privé sur leur page.",
-      "url": "https://www.instagram.com/p/DemkTMFNb4D/",
-      "price": "Entrée gratuite"
-    },
-    {
-      "id": "kdreamers-workshop-mons-2026-12-20",
-      "city": "Lille",
-      "by": "KDREAMERS",
-      "title": "Workshop spécial fin d'année · « Christmas EveL » (Stray Kids)",
-      "type": "cours",
-      "date": "2026-12-20",
-      "time": "13:00",
-      "venue": "Studio 4 (DANC'ART), 4 place de la République, Mons-en-Barœul",
-      "price": "20 € le cours",
-      "desc": "Workshop K-pop de Mathew : 13h-14h, création d'une chorégraphie inédite sur « Christmas EveL » de Stray Kids. 14h-15h : jeux K-pop et random dance animés par Mathew, réservés aux participants du workshop (places limitées). Inscriptions via le lien en bio de l'association.",
-      "url": "https://www.helloasso.com/associations/kdreamers"
-    },
-    {
-      "id": "kcontest-avignon-geek-expo-2027",
-      "city": "Marseille",
-      "by": "Avignon Geek Expo × Vix Crew",
-      "title": "K-Contest · concours de danse K-pop (Avignon Geek Expo)",
-      "type": "dance",
-      "date": "2027-02-06",
-      "venue": "Parc des expositions, 800 chemin des Félons, Avignon",
-      "desc": "Pour la 10e édition de l'Avignon Geek Expo (6 et 7 février 2027), les danseuses du Vix Crew sont invitées et un concours de danse K-pop est organisé : 300 € à gagner. Solo ou équipe, confirmé ou débutant. Inscriptions via le lien de la story « K-Pop » du compte Instagram de l'organisateur (geek_expo). Le jour exact du concours n'est pas précisé : samedi 6 ou dimanche 7 février.",
-      "url": "https://www.geekexpoavignon.fr/"
-    },
-    {
-      "id": "hallyu-market-pantin-2026-12-06",
-      "city": "Paris",
-      "by": "Association dear. korea",
-      "title": "Hallyu Market · marché de Noël coréen",
-      "type": "popup",
-      "date": "2026-12-06",
-      "time": "12:00",
-      "price": "Entrée libre et gratuite",
-      "venue": "La Cité Fertile, 14 avenue Édouard Vaillant, Pantin (93500)",
-      "desc": "Marché de Noël coréen organisé par l'association dear. korea dans le cadre de la Cité de Noël, les 5 et 6 décembre 2026 (samedi 12h-minuit, dimanche 12h-22h). Exposants K-pop, K-food et K-beauty, idées cadeaux et activités. Entrée gratuite avec billet gratuit : lien de la billetterie dans la bio TikTok de dear. korea."
-    }
-  ],
-  "daily": [
-    {
-      "d": "2026-12-05",
-      "q": "Ce que tu préfères dans K-Seoulmate ? 💜",
-      "o": [
-        "Les événements près de chez moi 📍",
-        "Les actus et les sorties du jour 📰",
-        "Les photocards 🃏",
-        "Les tutos de chorégraphies 💃"
-      ]
-    },
-    {
-      "d": "2026-12-06",
-      "q": "Quelle fonction ajouter en premier ?",
-      "o": [
-        "Un rappel avant un événement ⏰",
-        "Plus de villes 🗺️",
-        "Plus de jeux 🎮",
-        "Des messages entre fans 💬"
-      ]
-    },
-    {
-      "d": "2026-12-07",
-      "q": "Tu utilises K-Seoulmate surtout…",
-      "o": [
-        "Chaque jour",
-        "Quelques fois par semaine",
-        "Avant un événement",
-        "Je découvre l'appli"
-      ]
-    },
-    {
-      "d": "2026-12-08",
-      "q": "Quel type d'événement t'attire le plus ?",
-      "o": [
-        "Concerts 🎤",
-        "Cafés et anniversaires ☕",
-        "Cours et workshops 💃",
-        "Conventions et marchés 🎪"
-      ]
-    },
-    {
-      "d": "2026-12-09",
-      "q": "Ce qui te gêne le plus ?",
-      "o": [
-        "Pas assez d'événements dans ma ville",
-        "Trop d'infos à lire",
-        "Les temps de chargement",
-        "Rien, tout va bien 👍"
-      ]
-    },
-    {
-      "d": "2026-12-10",
-      "q": "Le meilleur moment pour un rappel ?",
-      "o": [
-        "Le matin ☀️",
-        "Le midi 🍜",
-        "Le soir 🌙",
-        "Jamais, je préfère ouvrir l'appli"
-      ]
-    },
-    {
-      "d": "2026-12-11",
-      "q": "Tu préfères les actus en…",
-      "o": [
-        "Cartes courtes",
-        "Vidéos courtes",
-        "Listes simples",
-        "Un récap du jour"
-      ]
-    },
-    {
-      "d": "2026-12-12",
-      "q": "Dans quelle ville veux-tu plus d'événements ?",
-      "o": [
-        "Paris",
-        "Lyon",
-        "Lille",
-        "Marseille",
-        "Toulouse",
-        "Une autre ville"
-      ]
-    },
-    {
-      "d": "2026-12-13",
-      "q": "Tu partages les événements avec tes amis ?",
-      "o": [
-        "Oui, souvent",
-        "Parfois",
-        "Jamais, mais je vais essayer",
-        "Non"
-      ]
-    },
-    {
-      "d": "2026-12-14",
-      "q": "Que voudrais-tu gagner avec tes points ?",
-      "o": [
-        "Un thème exclusif 🎨",
-        "Des photocards rares 🃏",
-        "Un badge fondateur 🏅",
-        "Une surprise 🎁"
-      ]
-    },
-    {
-      "d": "2026-12-15",
-      "q": "Tu vas aux événements…",
-      "o": [
-        "Seul(e)",
-        "Avec des amis",
-        "En famille",
-        "Je ne sors pas encore"
-      ]
-    },
-    {
-      "d": "2026-12-16",
-      "q": "Tu recommandes K-Seoulmate à…",
-      "o": [
-        "Mes amis fans",
-        "Ma famille",
-        "Les fans de ma ville",
-        "Personne pour l'instant"
-      ]
-    },
-    {
-      "d": "2026-12-17",
-      "q": "Ce que tu changerais en premier ?",
-      "o": [
-        "Le design 🎨",
-        "Les infos des événements 📍",
-        "Les jeux et récompenses 🎮",
-        "Rien, c'est bien comme ça"
-      ]
-    }
+ "updated": "2026-12-08T16:47:29.126Z",
+ "poll": {
+  "q": "Quelle sortie de la semaine t'attire le plus ? 🎧",
+  "o": [
+   "CHUU · Christmas Tree 🎄",
+   "1VERSE · UNCHARTED 🚀",
+   "NMIXX · N=MIXX 💜",
+   "JIHYO · On My Way 🎶"
   ]
+ },
+ "events": [
+  {
+   "id": "e22",
+   "g": "nmixx",
+   "type": "album",
+   "title": "Best-of japonais « N=MIXX »",
+   "at": "2026-12-09T12:00:00+01:00",
+   "tbc": true,
+   "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
+   "src": "kpopcomebacks.com"
+  },
+  {
+   "id": "e18",
+   "g": "verivery",
+   "type": "concert",
+   "title": "Concert à Paris, Bataclan",
+   "at": "2026-12-11T19:30:00+01:00",
+   "tbc": false,
+   "url": "https://75.agendaculturel.fr/concert/verivery-give-me-five-keep-that-vibe-2026.html",
+   "src": "Agenda Culturel"
+  },
+  {
+   "id": "e19",
+   "g": "aespa",
+   "type": "concert",
+   "title": "Concert à Paris, Accor Arena",
+   "at": "2027-02-02T20:00:00+01:00",
+   "tbc": true,
+   "url": "https://blog.ticketmaster.fr/musique/concerts-kpop-france-2026-paris-billets/",
+   "src": "Ticketmaster"
+  },
+  {
+   "id": "e29",
+   "g": "straykids",
+   "type": "concert",
+   "title": "Concert à Paris, Plenitude Arena (Nanterre)",
+   "at": "2027-07-09T20:00:00+02:00",
+   "tbc": true,
+   "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357805-stray-kids-in-concert-in-paris-in-2027-everything-you-need-to-know-about-when-tickets-go-on-sale",
+   "src": "Sortiraparis"
+  },
+  {
+   "id": "e30",
+   "g": "straykids",
+   "type": "album",
+   "title": "Album numérique « SKZ-REPLAY 2026 Pt. 2 »",
+   "at": "2026-12-17T14:00:00+09:00",
+   "tbc": false,
+   "url": "https://en.edaily.co.kr/news/eda202612055081/",
+   "src": "Edaily Global"
+  },
+  {
+   "id": "e31",
+   "g": "straykids",
+   "type": "concert",
+   "title": "Concert à Paris, Plenitude Arena (Nanterre), 2e soir",
+   "at": "2027-07-10T20:00:00+02:00",
+   "tbc": true,
+   "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357805-stray-kids-in-concert-in-paris-in-2027-ticket-prices-and-when-tickets-go-on-sale",
+   "src": "Sortiraparis"
+  },
+  {
+   "id": "e32",
+   "g": "txt",
+   "type": "concert",
+   "title": "Concert à Paris, tournée « STEAL THE WIND »",
+   "at": "2027-06-07T20:00:00+02:00",
+   "tbc": true,
+   "url": "https://k-gen.fr/txt-en-concert-a-paris/",
+   "src": "K-GEN"
+  }
+ ],
+ "posts": [
+  {
+   "id": "n158",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "D Awards",
+   "title": "D Awards 2027 : l’édition parisienne est annulée, la cérémonie aura lieu en Corée 🇰🇷",
+   "at": "2026-12-08T02:37:02+00:00",
+   "c": "#f472b6",
+   "txt": "Les organisateurs annulent l’édition parisienne des D Awards prévue les 15 et 16 janvier 2027 au Plenitude Arena, en raison de contraintes de calendrier liées au line-up. La cérémonie se tiendra le 16 janvier 2027 à l’Incheon Namdong Gymnasium (Corée). Au programme : Jihyo (animatrice), TXT, P1Harmony, WayV, ALPHA DRIVE ONE et d’autres. Les billets des 15 et 16 janvier sont annulés et remboursés automatiquement.",
+   "url": "https://www.soompi.com/article/1894887wpp/d-awards-2027-cancels-paris-edition-announces-new-venue-and-lineup",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/08112150/D-awards-2027-.jpg"
+  },
+  {
+   "id": "n159",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "NewJeans",
+   "title": "NewJeans : un album à deux membres prévu et des projets solo annoncés 💙",
+   "at": "2026-12-08T05:02:08+00:00",
+   "c": "#38bdf8",
+   "txt": "ADOR a dévoilé les prochaines activités de NewJeans : Haerin et Hyein préparent un nouvel album de NewJeans, attendu au premier semestre 2027. Minji explore des opportunités dans la comédie, et Hanni poursuivra une carrière solo avec de nouveaux titres. Les quatre membres restent ouvertes à des activités communes sous le nom NewJeans.",
+   "url": "https://www.soompi.com/article/1895059wpp/newjeans-announces-plans-for-2-member-album-and-upcoming-solo-activities",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/07/21083950/NewJeans-5.jpeg"
+  },
+  {
+   "id": "v67",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "CHUU",
+   "title": "CHUU dévoile « Christmas Tree », son 1er titre de Noël 🎄",
+   "at": "2026-12-08T18:00:00+09:00",
+   "c": "#2dd4bf",
+   "txt": "Chuu sort le single numérique « Christmas Tree », un titre pour les fans avec des cordes chaleureuses et un refrain facile à chanter. Elle a participé à l’écriture, à la composition et au concept du MV. C’est sa 1re sortie solo depuis 11 mois.",
+   "url": "https://www.youtube.com/results?search_query=CHUU+Christmas+Tree+MV",
+   "src": "Recherche YouTube",
+   "img": "https://images.khan.co.kr/article/2026/12/08/news-p.v1.20261208.b18a041c4d7c4b009a533b4c903f61f2_P1.jpg"
+  },
+  {
+   "id": "v68",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "Loco",
+   "title": "Loco revient avec l’EP « 쉬운생각 » et le MV de « 제발 가자 » 🎧",
+   "at": "2026-12-08T18:00:00+09:00",
+   "c": "#fb923c",
+   "txt": "Loco sort son 5e mini-album « 쉬운생각 », avec deux titres principaux : « 제발 가자 » (MV) et « 시속-10 » (feat. OSUN). Le MV était annoncé pour le 8 décembre à 18 h, heure de Séoul.",
+   "url": "https://www.youtube.com/results?search_query=Loco+제발+가자+MV",
+   "src": "Recherche YouTube",
+   "img": "https://cdn.topstarnews.net/news/photo/202612/16295372_2110363_2037_crop.jpg"
+  },
+  {
+   "id": "n153",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "NMIXX",
+   "title": "NMIXX décroche le Grand Prix « Performance of the Year » aux AAA 2026 🏆",
+   "at": "2026-12-08T13:23:00+09:00",
+   "c": "#f472b6",
+   "txt": "Au stade national de Kaohsiung le 6 décembre, NMIXX a reçu le Grand Prix AAA Performance of the Year, auquel s'ajoutent le Popularity Award et le Best Vocal Performance : un triplé ! Le groupe a remercié son fan club NSWER et promis de continuer à grandir. 💜",
+   "url": "https://starnewskorea.com/en/music/2026/12/08/2026120813225613309",
+   "src": "Star News Korea",
+   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120813225613309_1.jpg"
+  },
+  {
+   "id": "n154",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Stray Kids",
+   "title": "Stray Kids joue son 1er concert solo au Kai Tak Stadium de Hong Kong 🔥",
+   "at": "2026-12-08T11:20:13+09:00",
+   "c": "#f43f5e",
+   "txt": "Samedi 5 décembre, Stray Kids a investi pour la première fois le Kai Tak Stadium de Hong Kong dans le cadre de la tournée « Run It ». Au programme : des titres de leurs débuts jusqu'aux dernières sorties, avec « Hall of Fame » en ouverture, puis « Maniac », « S-Class » et « Back Door ».",
+   "url": "https://www.koreaherald.com/article/10962372",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.ddf4b8e8e4f244489e107a40da31fc9c_P1.jpg"
+  },
+  {
+   "id": "n155",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "BABYMONSTER",
+   "title": "L'album « DRIP » de BABYMONSTER atteint 1 milliard d'écoutes sur Spotify 🚀",
+   "at": "2026-12-08T11:18:00+09:00",
+   "c": "#fb923c",
+   "txt": "Selon YG Entertainment, le 1er album studio de BABYMONSTER, « DRIP », cumule désormais 1 milliard d'écoutes sur Spotify. Le titre « DRIP » dépasse à lui seul les 300 millions, et le groupe compte 9,66 millions d'abonnés sur la plateforme.",
+   "url": "https://www.starnewskorea.com/en/music/2026/12/08/2026120811180340763",
+   "src": "Star News Korea",
+   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120811180340763_1.jpg"
+  },
+  {
+   "id": "n156",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS (V)",
+   "title": "V (BTS) n°2 des artistes K-pop solo les plus partagés au Japon en 2026 🇯🇵",
+   "at": "2026-12-08T07:07:34+09:00",
+   "c": "#a78bfa",
+   "txt": "Dans le classement japonais des 10 artistes les plus partagés sur les réseaux en 2026, V arrive 2e, derrière le groupe de rock Mrs. GREEN APPLE, et BTS se classe 5e. V est le seul artiste K-pop solo du Top 10.",
+   "url": "https://www.starnewskorea.com/en/music/2026/12/08/2026120807054035237",
+   "src": "Star News Korea",
+   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120807054035237_1.jpg"
+  },
+  {
+   "id": "n157",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "TWICE (Jihyo)",
+   "title": "Jihyo sort son 1er titre depuis son départ de JYP et ira à Viña del Mar 🇨🇱",
+   "at": "2026-12-08T11:20:35+09:00",
+   "c": "#f472b6",
+   "txt": "Jihyo a ouvert une chaîne YouTube la semaine dernière, puis sorti « On My Way », première sortie depuis son départ de JYP Entertainment. Elle se produira aussi en février au festival de Viña del Mar 2027, première soliste K-pop à y participer.",
+   "url": "https://www.koreaherald.com/article/10962373",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.dca688e9134e4a53bcf645bf38745500_P1.jpg"
+  },
+  {
+   "id": "v65",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "MJ (ASTRO)",
+   "title": "MJ (ASTRO) sort son single spécial « Whale on the Asphalt » 🐳",
+   "at": "2026-12-07T18:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "MJ d'ASTRO dévoile un single de fin d'année au son band rafraîchissant. Le message : ce qui semble impossible dans la réalité peut devenir possible dans l'imagination, un encouragement à oser rêver. À écouter dès maintenant !",
+   "url": "https://www.youtube.com/results?search_query=MJ+ASTRO+Whale+on+the+Asphalt",
+   "src": "Recherche YouTube",
+   "img": "https://images.khan.co.kr/article/2026/12/07/news-p.v1.20261207.1db2827a4c634bc8b7fc87b08cba135d_P1.jpg"
+  },
+  {
+   "id": "v66",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "TWICE (Jihyo)",
+   "title": "Jihyo (TWICE) dévoile « On My Way », une ballade acoustique 🎶",
+   "at": "2026-12-07T18:00:00+09:00",
+   "c": "#fb7185",
+   "txt": "Jihyo a participé à l'écriture de « On My Way », une ballade acoustique pensée pour réconforter dans les moments difficiles. Un titre surprise sorti ce lundi.",
+   "url": "https://www.youtube.com/results?search_query=Jihyo+On+My+Way",
+   "src": "Recherche YouTube",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.dca688e9134e4a53bcf645bf38745500_P1.jpg"
+  },
+  {
+   "id": "a35",
+   "kind": "soon",
+   "vtype": "Album japonais",
+   "artist": "ITZY",
+   "title": "ITZY prépare son best-of japonais « ALL IN » pour le 22 décembre 🎁",
+   "at": "2026-12-22T12:00:00+09:00",
+   "c": "#f59e0b",
+   "txt": "ITZY sortira « ALL IN », un best-of japonais, le 22 décembre selon le calendrier des comebacks. Date et horaire susceptibles d'évoluer.",
+   "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
+   "src": "KpopComebacks"
+  },
+  {
+   "id": "n150",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "CORTIS",
+   "title": "CORTIS, artiste n°1 mondial de TikTok en 2026 🎵",
+   "at": "2026-12-07T13:29:11+09:00",
+   "c": "#f472b6",
+   "txt": "TikTok dévoile son bilan « The Year on TikTok 2026 » : CORTIS est nommé artiste mondial de l'année, et « RedRed » domine le classement des titres en Corée (9e dans le monde). La K-pop place 7 titres dans le top 10 coréen. Le groupe avait aussi battu un record de la plateforme le 25 novembre avec plus de 8 millions de spectateurs pour le live d'un seul artiste.",
+   "url": "https://www.koreaherald.com/article/10961339",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.7237711589f743118506562d23ed3347_P1.jpg"
+  },
+  {
+   "id": "n151",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS",
+   "title": "BTS lance sa tournée en Asie du Sud-Est à Bangkok 🇹🇭",
+   "at": "2026-12-07T14:11:00+09:00",
+   "c": "#a78bfa",
+   "txt": "Pour la première fois en sept ans au complet en Thaïlande, BTS ouvre la partie sud-est asiatique de la tournée « Arirang » avec trois concerts à guichets fermés au stade Rajamangala. Les fans ont fêté l'anniversaire de Jin avec des affichages dans le stade et en ville, et Lisa (BLACKPINK) était venue soutenir le groupe. Prochaines étapes : Kuala Lumpur, Singapour du 17 au 22 décembre, puis Jakarta.",
+   "url": "https://www.koreaherald.com/article/10961394",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.b40099502bbb47da88b3043a21ff8784_P1.jpg"
+  },
+  {
+   "id": "n152",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "CORTIS",
+   "title": "« RedRed » de CORTIS dépasse les 300 millions d'écoutes sur Spotify 🚀",
+   "at": "2026-12-07T10:34:56+09:00",
+   "c": "#fb923c",
+   "txt": "Selon son label Big Hit Music, « RedRed » a franchi les 300 millions de streams vendredi : c'est le premier titre d'un boys band débuté ces cinq dernières années à atteindre ce cap. L'EP « Greengreen », dont il est issu, approche les 600 millions d'écoutes. Il s'était vendu à plus de 2,3 millions d'exemplaires dès sa première semaine et avait atteint le n°3 du Billboard 200.",
+   "url": "https://www.koreaherald.com/article/10961027",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.6f3667ee517f478c9318d956954f039f_P1.jpg"
+  },
+  {
+   "id": "v64",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "JINYOUNG (B1A4)",
+   "title": "Jinyoung (B1A4) dévoile « Deep White », son 1er titre de Noël écrit par lui ❄️",
+   "at": "2026-12-07T20:32:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Jinyoung de B1A4 sort « Deep White », un single de Noël hivernal dont il a écrit lui-même les paroles et la musique, annoncé sur Instagram le 7 décembre avec une pochette d'arbre de Noël dans un champ enneigé. Parfait pour lancer la saison des fêtes.",
+   "url": "https://www.youtube.com/results?search_query=JINYOUNG+Deep+White+MV",
+   "src": "Recherche YouTube",
+   "img": "https://cdn.topstarnews.net/news/photo/202612/16295621_2110758_323_crop.jpg"
+  },
+  {
+   "id": "n144",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "TXT · CORTIS · NMIXX",
+   "title": "AAA 2026 : TXT « Artiste de l'année », CORTIS sacré pour « REDRED » 🏆",
+   "at": "2026-12-06T17:16:57+00:00",
+   "c": "#f59e0b",
+   "txt": "Lors de la 2e soirée des Asia Artist Awards 2026, le 6 décembre, TXT a reçu le Daesang « Artiste de l'année ». CORTIS repart avec « Chanson de l'année » pour « REDRED » et « Music Frontier of the Year », et NMIXX est récompensé pour sa « Performance of the Year ». Bravo à tous les gagnants ! 🎉",
+   "url": "https://www.soompi.com/article/1894303wpp/winners-of-2026-asia-artist-awards-day-2",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/07021547/2026-Asia-Artist-Awards-Day-2.jpg"
+  },
+  {
+   "id": "n145",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "TXT · ATEEZ · Stray Kids · ILLIT",
+   "title": "Billboard World Albums : TXT n°1 avec « PERFECT STORM » 📊",
+   "at": "2026-12-06T18:39:59+00:00",
+   "c": "#2dd4bf",
+   "txt": "Dans le classement Billboard World Albums de la semaine du 5 décembre, TXT est n°1 avec « PERFECT STORM ». ATEEZ suit au n°2 (« GOLDEN HOUR : Part.6 », n°12 au Billboard 200), Stray Kids place « THIS & THAT » au n°3 et ILLIT « BREAK EVEN » au n°4. CORTIS (n°5) a aussi un album de retour au Billboard 200 pour la 20e semaine.",
+   "url": "https://www.soompi.com/article/1894322wpp/txt-ateez-stray-kids-illit-cortis-enhypen-p1harmony-bts-lngshot-and-newjeans-sweep-top-spots-on-billboard-world-albums-chart",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/07031859/TXT-ATEEZ-Stray-Kids-ILLIT.jpg"
+  },
+  {
+   "id": "n146",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ILLIT",
+   "title": "ILLIT décroche sa 6e victoire avec « You're Under Arrest » à « Inkigayo » 🏆",
+   "at": "2026-12-06T15:17:06+00:00",
+   "c": "#f472b6",
+   "txt": "Le 6 décembre, ILLIT remporte un 6e trophée pour « You're Under Arrest » dans « Inkigayo » (SBS), avec 6 552 points, devant BESTie (« Love Options ») et MEOMURU. EXO-KASE, ENHYPEN, ONF ou encore Kim Jonghyeon (NU'EST) étaient aussi sur scène. Félicitations aux GLLIT ! 🎉",
+   "url": "https://www.soompi.com/article/1894297wpp/watch-illit-snags-6th-win-for-youre-under-arrest-on-inkigayo-performances-by-exo-kase-enhypen-and-more",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/07000001/ILLIT_e3273c.jpeg"
+  },
+  {
+   "id": "n147",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "aespa · SHINee · TWS",
+   "title": "MBC Music Festival 2026 : Karina, Minho et Dohoon aux commandes 🎄",
+   "at": "2026-12-07T01:07:55+00:00",
+   "c": "#a78bfa",
+   "txt": "MBC a annoncé le 7 décembre les présentateurs du MBC Music Festival 2026 : Karina (aespa, première fois comme MC), Minho (SHINee) et Dohoon (TWS). Minho devient le premier idol masculin MC principal 4 années de suite. Rendez-vous le 31 décembre à 20 h 50 (heure de Corée), thème « SHOUT OUT ».",
+   "url": "https://www.soompi.com/article/1894421wpp/aespas-karina-shinees-minho-and-twss-dohoon-to-host-2026-mbc-music-festival",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/07100524/Minho-Karina-Dohoon.jpg"
+  },
+  {
+   "id": "n148",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "Hwang Minhyun",
+   "title": "Hwang Minhyun rejoint ACE FACTORY après près de 15 ans chez PLEDIS 🤝",
+   "at": "2026-12-07T00:29:06+00:00",
+   "c": "#fb923c",
+   "txt": "ACE FACTORY a confirmé le 7 décembre que Hwang Minhyun a signé un contrat exclusif avec l'agence. Il quitte PLEDIS Entertainment, où il est resté près de 15 ans, à l'expiration de son contrat le 14 décembre. De nouvelles photos de profil ont été dévoilées pour l'occasion.",
+   "url": "https://www.soompi.com/article/1894407wpp/hwang-minhyun-unveils-profile-photos-after-signing-with-new-agency",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/07092726/Hwang-Minhyun.jpg"
+  },
+  {
+   "id": "n149",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "K-dramas",
+   "title": "« GIFT », « Sacred Jewel » et « Love on the Menu » battent leurs records d'audience 📺",
+   "at": "2026-12-07T00:04:30+00:00",
+   "c": "#38bdf8",
+   "txt": "Selon Soompi, « GIFT » (tvN) atteint 6,4 % pour son épisode 2, presque le double de sa première, « Sacred Jewel » (JTBC) 4,5 %, « Sword & Silence » (KBS 2TV) 5,3 % et « Love on the Menu » (KBS 2TV) 17,8 %, un record. De quoi remplir ta watchlist ! 🍿",
+   "url": "https://www.soompi.com/article/1894400wpp/gift-sacred-jewel-love-on-the-menu-and-sword-silence-all-earn-their-highest-ratings-yet",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/07090046/Gift-Sacred-Jewel-Love-on-the-Menu-Sword-Silence.jpg"
+  },
+  {
+   "id": "c5",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "aespa",
+   "title": "Accor Arena",
+   "at": "2027-02-02T20:00:00+01:00",
+   "c": "#c13cf0",
+   "txt": "Concert à Paris, à l'Accor Arena.",
+   "url": "https://blog.ticketmaster.fr/musique/concerts-kpop-france-2026-paris-billets/",
+   "src": "Ticketmaster"
+  },
+  {
+   "id": "c6",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "ENHYPEN",
+   "title": "Paris La Défense Arena",
+   "at": "2027-02-27T20:00:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "La tournée « BLOOD SAGA » passe par Paris La Défense Arena, à Nanterre 🦇 Heure à confirmer.",
+   "url": "https://www.parisladefense.com/en/news/events/enhyphen-concert-paris-defense-arena-saturday-february-27-2027",
+   "src": "Paris La Défense"
+  },
+  {
+   "id": "c10",
+   "kind": "live",
+   "vtype": "En direct",
+   "artist": "SBS Gayo Daejeon",
+   "title": "SBS Gayo Daejeon 2026 : le grand show de fin d'année 🎄",
+   "at": "2026-12-24T18:00:00+09:00",
+   "c": "#e0457b",
+   "txt": "Le grand show K-pop de Noël de SBS est prévu les 24 et 25 décembre 2026 en Corée. Diffusion et lineup à confirmer, dates et lieu à vérifier auprès de SBS 📺",
+   "url": "https://www.soompi.com/article/1882479wpp/guide-to-2026-year-end-shows-and-upcoming-awards-shows-schedules-lineups-nominees-and-more",
+   "src": "Soompi"
+  },
+  {
+   "id": "a28",
+   "kind": "soon",
+   "vtype": "EP",
+   "artist": "ZEROBASEONE (Kim Jiwoong)",
+   "title": "Kim Jiwoong (ZEROBASEONE) prépare son 1er EP solo « Noise in Blue » 💙",
+   "at": "2026-12-14T18:00:00+09:00",
+   "c": "#60a5fa",
+   "txt": "Kim Jiwoong de ZEROBASEONE sortira son premier EP solo, « Noise in Blue », le 14 décembre.",
+   "url": "https://www.koreaherald.com/article/10948880",
+   "src": "Korea Herald"
+  },
+  {
+   "id": "m-live-ateez-lyon",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "ATEEZ",
+   "title": "Lyon, 4 avril 2027",
+   "at": "2027-04-04T20:00:00+02:00",
+   "c": "#3a3a5e",
+   "txt": "La tournée « ZERO TO ALL » passe par Lyon : pour l'instant, c'est la seule date française annoncée 🏴‍☠️ Salle, prix et ouverture de la billetterie à confirmer, heure à confirmer.",
+   "url": "https://www.lyoncapitale.fr/?p=522101",
+   "src": "Lyon Capitale"
+  },
+  {
+   "id": "m-live-txt-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "TXT",
+   "title": "Paris, 7 juin 2027",
+   "at": "2027-06-07T20:00:00+02:00",
+   "c": "#3a3a5e",
+   "txt": "La tournée « STEAL THE WIND » s'arrête à Paris le lundi 7 juin 2027, parmi six dates européennes 🌬️ Salle, prix et billetterie à confirmer, heure à confirmer.",
+   "url": "https://k-gen.fr/txt-en-concert-a-paris/",
+   "src": "K-GEN"
+  },
+  {
+   "id": "a25",
+   "kind": "soon",
+   "vtype": "EP",
+   "artist": "1VERSE",
+   "title": "1VERSE prépare son 1er EP « UNCHARTED » 🚀",
+   "at": "2026-12-09T12:00:00+09:00",
+   "c": "#22c55e",
+   "txt": "Une pré-sortie, « Dancing in the Rain », arrive le 24 novembre à 12 h heure de Séoul, avant l’EP complet annoncé pour le 9 décembre.",
+   "url": "https://kpopofficial.com/kpop-comeback-schedule-november-2026/",
+   "src": "KpopOfficial"
+  },
+  {
+   "id": "n125",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "TWS (Hanjin)",
+   "title": "Hanjin (TWS) fait une pause cette semaine, dont les AAA 2026, pour raison de santé 💙",
+   "at": "2026-12-03T07:56:00+00:00",
+   "c": "#f59e0b",
+   "txt": "PLEDIS Entertainment annonce que Hanjin ne participera pas aux activités prévues cette semaine, y compris les AAA 2026, pour des raisons de santé. L'agence indique qu'il a besoin de repos et de temps pour récupérer, et demande la compréhension des fans.",
+   "url": "https://www.soompi.com/article/1893419wpp/twss-hanjin-to-sit-out-2026-aaa-and-this-weeks-activities-due-to-health-reasons",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/03165626/tws-hanjin2.jpg"
+  },
+  {
+   "id": "m-live-straykids-nanterre-0907",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "Stray Kids",
+   "title": "Nanterre, 9 juillet 2027",
+   "at": "2027-07-09T20:00:00+02:00",
+   "c": "#3a3a5e",
+   "txt": "Stray Kids lancent leur tournée RUN IT à la Plenitude Arena de Nanterre (ex-Paris La Défense Arena) ! 🔥 Heure à confirmer.",
+   "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357805-stray-kids-in-concert-in-paris-in-2027-ticket-prices-and-when-tickets-go-on-sale",
+   "src": "Sortiraparis"
+  },
+  {
+   "id": "m-live-straykids-nanterre-1007",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "Stray Kids",
+   "title": "Nanterre, 10 juillet 2027",
+   "at": "2027-07-10T20:00:00+02:00",
+   "c": "#3a3a5e",
+   "txt": "Deuxième soir pour Stray Kids et leur tournée RUN IT à la Plenitude Arena de Nanterre ! 🐺 Heure à confirmer.",
+   "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357805-stray-kids-in-concert-in-paris-in-2027-ticket-prices-and-when-tickets-go-on-sale",
+   "src": "Sortiraparis"
+  },
+  {
+   "id": "m-live-newbeat-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "NEWBEAT",
+   "title": "Paris, 15 décembre 2026",
+   "at": "2026-12-15T19:30:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "NEWBEAT débarque au Café de la Danse avec BREAK THE SOUND ! 🎶 Concert à 19h30.",
+   "url": "https://shotgun.live/events/newbeat-break-the-sound-paris",
+   "src": "Shotgun"
+  },
+  {
+   "id": "m-live-mcnd-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "MCND",
+   "title": "Paris, 8 décembre 2026",
+   "at": "2026-12-08T20:00:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "MCND en concert au Café de la Danse à Paris ! 🎤 Rendez-vous à 20h.",
+   "url": "https://75.agendaculturel.fr/concert/mcnd.html",
+   "src": "Agenda Culturel Paris"
+  },
+  {
+   "id": "m-live-evnne-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "EVNNE",
+   "title": "Paris, 14 février 2027",
+   "at": "2027-02-14T19:30:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "EVNNE fête la Saint-Valentin au Bataclan avec leur tournée ONE TAKE ! 💕 Billetterie à confirmer.",
+   "url": "https://75.agendaculturel.fr/concert/evnne.html",
+   "src": "Agenda Culturel Paris"
+  },
+  {
+   "id": "n132",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "Stray Kids",
+   "title": "Stray Kids : leur 4e EP japonais dépasse le million d'exemplaires dès le 1er jour 💥",
+   "at": "2026-12-04T11:05:48+09:00",
+   "c": "#f472b6",
+   "txt": "Sony Music Labels annonce que « Suiatsu », sorti le 25 novembre, a dépassé 1 million d'exemplaires expédiés le jour même de sa sortie. C'est le meilleur démarrage de 2026 pour un album d'artiste international au Japon, et le EP est n°1 des classements hebdomadaires de l'Oricon. Les huit membres sont à Hong Kong pour un concert de leur tournée « Run It » ce samedi, avant Taipei.",
+   "url": "https://www.koreaherald.com/article/10959145",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.bb92e0da35df46e09301c095d48c8bfc_P1.jpg"
+  },
+  {
+   "id": "n133",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "BTS (Jin)",
+   "title": "Jin (BTS) offre 300 millions de wons à trois hôpitaux pour son anniversaire 💜",
+   "at": "2026-12-04T11:23:09+09:00",
+   "c": "#f472b6",
+   "txt": "À l’occasion de son anniversaire, Jin a fait un don de 100 millions de wons à chacun de trois hôpitaux de Séoul, soit 300 millions au total, pour aider des patients en difficulté financière. Le don destiné à l’hôpital Anam a été fait au nom de l’ARMY, pour remercier les fans de leur soutien. « J’ai voulu contribuer à une cause utile à l’occasion de mon anniversaire », explique-t-il. Les établissements ont dévoilé ces dons ce vendredi 4 décembre.",
+   "url": "https://www.koreaherald.com/article/10959214",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.7da8898e37ce4ebf9c71e68af03cc5b0_P1.png"
+  },
+  {
+   "id": "v60",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "MARK",
+   "title": "MARK sort l'album « WINDMILL » (12 titres) avec un lyric video pour le titre 🌬️",
+   "at": "2026-12-04T14:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Ex-membre de NCT, Mark publie ce 4 décembre son 2e album solo, « WINDMILL », 12 titres dont « What's your dream? / Don't have one », avec un lyric video pour le titre. « C'est en voyant le moulin tourner qu'on reconnaît la présence du vent », explique-t-il, qui veut inspirer les gens à rêver.",
+   "url": "https://www.youtube.com/results?search_query=MARK+WINDMILL+lyric+video",
+   "src": "Recherche YouTube",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.a4a7456b649e41ad9e658f80aa557549_P1.jpg"
+  },
+  {
+   "id": "n136",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "ALPHA DRIVE ONE",
+   "title": "ALPHA DRIVE ONE : trois membres absents des Asia Artist Awards 2026",
+   "at": "2026-12-04T03:14:21+00:00",
+   "c": "#a78bfa",
+   "txt": "Le 3 décembre, l'agence WAKEONE a annoncé qu'Arno, Xinlong et Anxin ne participeront pas aux Asia Artist Awards, qui se tiennent les 5 et 6 décembre à Kaohsiung (Taïwan). L'agence évoque des « circonstances inévitables » sans donner plus de détails et demande aux fans de la comprendre. 💜",
+   "url": "https://www.soompi.com/article/1893712wpp/alpha-drive-ones-chinese-members-to-sit-out-2026-asia-artist-awards-aaa",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/04121226/Xinlong-Anxin-Arno.jpg"
+  },
+  {
+   "id": "a33",
+   "kind": "soon",
+   "vtype": "Single",
+   "artist": "Ryosuke Yamada & JEONGHAN (SEVENTEEN)",
+   "title": "JEONGHAN (SEVENTEEN) et Ryosuke Yamada : le single « Afterglow » le 14 décembre ✨",
+   "at": "2026-12-14T12:00:00+09:00",
+   "c": "#60a5fa",
+   "txt": "Collaboration annoncée entre JEONGHAN de SEVENTEEN et Ryosuke Yamada : le single « Afterglow » est attendu le 14 décembre, d'après le calendrier des comebacks de décembre.",
+   "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
+   "src": "KpopComebacks"
+  },
+  {
+   "id": "v62",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "KIM JONGHYEON",
+   "title": "Kim Jonghyeon revient avec « Happiness Score », son 1er single depuis son service militaire 🎸",
+   "at": "2026-12-04T18:00:00+09:00",
+   "c": "#f97316",
+   "txt": "Kim Jonghyeon est de retour ! Il a dévoilé le 4 décembre « Happiness Score », un titre rock rythmé qui invite chacun à définir le bonheur à sa façon. C’est sa première sortie depuis sa libération en mars. Il prévoit des promos sur les émissions musicales et un fan concert à Séoul le 13 décembre.",
+   "url": "https://www.youtube.com/results?search_query=KIM+JONGHYEON+Happiness+Score+MV",
+   "src": "Recherche YouTube",
+   "img": "https://cdn.topstarnews.net/news/photo/202612/16292847_2108026_29_crop.jpg"
+  },
+  {
+   "id": "n139",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "ATEEZ (Seonghwa)",
+   "title": "Un témoignage sur Seonghwa (ATEEZ) et les enfants d'un orphelinat émeut les fans 💙",
+   "at": "2026-12-05T00:00:00+01:00",
+   "c": "#60a5fa",
+   "txt": "Selon un témoignage posté sur le forum coréen Theqoo et relayé par K-Sélection, Seonghwa rendrait régulièrement visite à un orphelinat malgré sa tournée : il aurait participé à une journée sportive en mai, partagé des repas et des anniversaires avec les enfants. Une employée le décrit comme « toujours sincère et attentionné avec les enfants ». Témoignage non commenté par l'agence ; les internautes saluent le temps qu'il leur consacre.",
+   "url": "https://altselection.ouest-france.fr/un-temoignage-sur-seonghwa-ateez-emeut-les-internautes/",
+   "src": "K-Sélection (Ouest-France)",
+   "img": "https://altselection.ouest-france.fr/wp-content/uploads/2026/12/Un-temoignage-sur-Seonghwa-ATEEZ-emeut-les-internautes.jpeg"
+  },
+  {
+   "id": "v63",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "hanhee",
+   "title": "hanhee dévoile le MV de « WeCantStop:) », titre de son 1er EP « We » 🎬",
+   "at": "2026-12-05T12:00:00+09:00",
+   "c": "#22d3ee",
+   "txt": "hanhee sort son 1er EP « We » le 5 décembre à 12 h (Séoul) avec le MV officiel de « WeCantStop:) », à retrouver sur sa chaîne YouTube.",
+   "url": "https://www.youtube.com/watch?v=Wmxw1sLL0XE",
+   "src": "YouTube"
+  },
+  {
+   "id": "a34",
+   "kind": "soon",
+   "vtype": "Album numérique",
+   "artist": "Stray Kids",
+   "title": "Stray Kids : « SKZ-REPLAY 2026 Pt. 2 » arrive le 17 décembre 🎁",
+   "at": "2026-12-17T14:00:00+09:00",
+   "c": "#f87171",
+   "txt": "Stray Kids sortira l'album numérique « SKZ-REPLAY 2026 Pt. 2 » le 17 décembre à 14 h (Séoul). Le groupe donnera aussi deux concerts spéciaux « RUN IT SEOUL SPECIAL » les 1er et 2 janvier 2027 au Gocheok Sky Dome de Séoul : prévente fan club les 7 et 8 décembre, billetterie générale dès le 9 décembre.",
+   "url": "https://en.edaily.co.kr/news/eda202612055081/",
+   "src": "Edaily Global",
+   "img": "https://eda.edailystatic.com/data/eda/image/2026/12/05/eda20261205100058.jpg"
+  },
+  {
+   "id": "n141",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "&TEAM",
+   "title": "&TEAM sacré « Best Artist » aux AAA 2026 : « Nous aimons LUNÉ » 💙",
+   "at": "2026-12-06T11:17:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Le groupe global de HYBE a reçu le prix « Best Artist » aux Asia Artist Awards, remis le 5 décembre à Kaohsiung. Sur scène, le leader E.Ju a remercié le fandom LUNÉ et le groupe a interprété des titres du mini-album « Mark on Me ». Selon l'article, cet album s'est écoulé à plus de 1,35 million d'exemplaires la 1re semaine et a atteint la 20e place du Billboard 200.",
+   "url": "https://www.starnewskorea.com/en/music/2026/12/06/2026120611095374230",
+   "src": "Star News Korea",
+   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120611095374230_1.jpg"
+  },
+  {
+   "id": "n143",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "MEOVV · QWER · Yuna",
+   "title": "AAA 2026, jour 2 : MEOVV, QWER et Yuna reçoivent un prix « Best Musician » 🎤",
+   "at": "2026-12-06T21:48:00+09:00",
+   "c": "#ec4899",
+   "txt": "Le 6 décembre, deuxième et dernière soirée des Asia Artist Awards 2026 au stade national de Kaohsiung (Taïwan) : MEOVV, QWER et Yuna ont chacune reçu un prix « Best Musician ». Les deux soirées affichaient complet (100 000 places au total) et l'événement était diffusé en direct dans le monde sur Disney+.",
+   "url": "https://www.starnewskorea.com/en/music/2026/12/06/2026120621475823610",
+   "src": "Star News Korea",
+   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120621475823610_1.jpg"
+  },
+  {
+   "id": "rc-20261206",
+   "kind": "news",
+   "vtype": "Récap",
+   "artist": "K-Seoulmate",
+   "title": "La semaine K-pop en 5 infos 🗓️",
+   "at": "2026-12-06T18:00:00+01:00",
+   "c": "#a78bfa",
+   "txt": "• Mardi 1er déc : Billboard dévoile ses classements de fin d'année 2026, avec BTS n°18 des artistes et Stray Kids n°1 des ventes d'albums.\n• Jeudi 3 déc : LISA sort son single de fêtes « Christmas Came Early ».\n• Vendredi 4 déc : ENHYPEN décroche sa 1re victoire avec « I Want You » à Music Bank.\n• Vendredi 4 déc : le bilan Spotify 2026 place BTS n°1 des artistes K-pop dans le monde.\n• Samedi 5 et dimanche 6 déc : aux Asia Artist Awards, ATEEZ gagne l'« Album de l'année » et RIIZE la « Scène de l'année ».",
+   "url": "https://www.starnewskorea.com/en/star/2026/12/06/2026120523474963891",
+   "src": "Star News Korea",
+   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120523474963891_1.jpg"
+  },
+  {
+   "id": "m-live-verivery-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "Verivery",
+   "title": "Paris, 11 décembre 2026",
+   "at": "2026-12-11T19:30:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "Verivery arrive au Bataclan avec la tournée « Give Me Five, Keep That Vibe » ! 🎤 Billets annoncés dès 45 €.",
+   "url": "https://www.jds.fr/artistes/verivery-32077_N",
+   "src": "JDS"
+  },
+  {
+   "id": "m-live-ntx-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "NTX",
+   "title": "Paris, 20 janvier 2027",
+   "at": "2027-01-20T19:30:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "NTX passe par l'Alhambra avec l'« NTX 2027 Europe Tour – X:Connect » ! 🔥 Une des huit dates européennes de janvier.",
+   "url": "https://shotgun.live/fr/events/ntx-2027-europe-tour-x-connect-paris",
+   "src": "Shotgun"
+  },
+  {
+   "id": "m-live-justb-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "JUSTB",
+   "title": "Paris, 26 février 2027",
+   "at": "2027-02-26T19:30:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "JUSTB débarque au Bataclan avec la « K-Pop Rave 2027 Europe Tour » ! 💥 Billets dès 45 €.",
+   "url": "https://www.fnacspectacles.com/artist/justb/",
+   "src": "Fnac Spectacles"
+  },
+  {
+   "id": "m-live-jooyoung-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "JOOYOUNG",
+   "title": "Paris, 8 décembre 2026",
+   "at": "2026-12-08T20:00:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "JOOYOUNG est à La Dame de Canton avec sa « 90s Kids Europe Tour » ! 🎶 Heure à confirmer.",
+   "url": "https://75.agendaculturel.fr/concert/jooyoung.html",
+   "src": "Agenda Culturel"
+  },
+  {
+   "id": "v69",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "ENHYPEN",
+   "title": "ENHYPEN dévoile par surprise le MV « I Want You (for ENGENE) » ❄️",
+   "at": "2026-12-07T23:00:00+09:00",
+   "c": "#60a5fa",
+   "txt": "ENHYPEN a mis en ligne sur sa chaîne YouTube officielle un MV spécial de « I Want You (for ENGENE) », titre de son single « THE SIN : PARALLEL WORLD », pour dire merci à ses fans.",
+   "url": "https://www.youtube.com/results?search_query=ENHYPEN+I+Want+You+for+ENGENE+MV",
+   "src": "Recherche YouTube",
+   "img": "https://images.khan.co.kr/article/2026/12/08/news-p.v1.20261208.1a977255013b4649b1710d1daa625db2_P1.jpg"
+  },
+  {
+   "id": "n160",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "RIIZE",
+   "title": "SM met en garde contre les rassemblements dangereux autour de RIIZE 🚗",
+   "at": "2026-12-08T09:52:22+00:00",
+   "c": "#f59e0b",
+   "txt": "SM Entertainment indique que de grandes foules se sont formées aux déplacements non officiels de RIIZE, en Corée et à l'étranger. Un tournage prévu à New York avec les fans a été annulé le mois dernier pour des raisons de sécurité. L'agence demande à chacun de respecter les membres et la sécurité de tous.",
+   "url": "https://www.soompi.com/article/1895292wpp/sm-entertainment-warns-of-legal-action-against-those-who-threaten-riizes-safety",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/08185217/riize-2026.jpg"
+  },
+  {
+   "id": "n161",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "EXO",
+   "title": "« First Snow » d'EXO, titre K-pop le plus écouté de l'hiver sur Melon ❄️",
+   "at": "2026-12-08T11:19:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Sur les trois derniers hivers, « First Snow » d'EXO compte le plus d'auditeurs sur Melon parmi les titres de saison : environ 3,08 millions, devant « When It Snows » de Lee Mu-jin. « Santa Tell Me » de Mariah Carey et Ariana Grande reste n°1 en nombre d'écoutes.",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261208/exos-first-snow-leads-k-pop-winter-tracks-on-melon-behind-mariah-carey-ariana-grande",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/08/3ab50664-adaa-4190-9e8a-14cdc9427832.jpg"
+  },
+  {
+   "id": "n162",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "aespa (Karina)",
+   "title": "La robe de Père Noël de Karina (aespa) devient virale et est mise en vente 🎅",
+   "at": "2026-12-08T13:35:00+09:00",
+   "c": "#f472b6",
+   "txt": "Portée par Karina au fan meeting des 6 ans d'aespa, les 28 et 29 novembre, la robe rouge « SANTA BABY » de la marque KATHY Atelier a été mise en vente après l'engouement des fans, pour environ 170 000 wons. aespa démarre sa tournée européenne en janvier 2027.",
+   "url": "https://www.koreatimes.co.kr/entertainment/20261208/aespas-karina-sparks-viral-demand-for-santa-dress-prompting-official-release",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/08/5aa2e9b0-b0e4-4a6b-bd85-f144a061dc55.jpg"
+  }
+ ],
+ "dramas": [
+  {
+   "id": "d1",
+   "title": "Summer Vacation",
+   "pf": "Viki",
+   "st": "airing",
+   "at": "2026-10-26T22:50:00+09:00",
+   "sched": "Nouveaux épisodes lun. et mar.",
+   "cast": "Cho Yi-hyun, Jin Young, Hong Ye-ji",
+   "idol": "Jin Young (B1A4)",
+   "txt": "L'été d'une ado de 18 ans bascule quand elle rencontre le fils d'un riche propriétaire ☀️ Romance et mystère.",
+   "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-drama-ott-releases-this-week-oct-25-nov-1-summer-vacation-dead-end-job-the-perfect-lie-final-table-doctor-x-mafia-in-white-netflix-jiohotstar-viki",
+   "src": "Esquire India"
+  },
+  {
+   "id": "d4",
+   "title": "Final Table",
+   "pf": "Prime Video",
+   "st": "airing",
+   "at": "2026-10-24T22:40:00+09:00",
+   "sched": "Nouveaux épisodes sam. et dim.",
+   "cast": "Ahn Hyo-seop, Hong Hwa-yeon, Chang Ryul",
+   "txt": "Un chef se lance dans un grand concours de cuisine pour représenter son restaurant 🍳",
+   "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-drama-ott-releases-this-week-oct-25-nov-1-summer-vacation-dead-end-job-the-perfect-lie-final-table-doctor-x-mafia-in-white-netflix-jiohotstar-viki",
+   "src": "Esquire India"
+  },
+  {
+   "id": "d5",
+   "title": "Love in Disguise",
+   "pf": "Prime Video",
+   "st": "airing",
+   "at": "2026-10-19T20:50:00+09:00",
+   "sched": "Nouveaux épisodes lun. et mar.",
+   "cast": "Yim Si-wan, Seol In-ah",
+   "idol": "Yim Si-wan (ZE:A)",
+   "txt": "Un détective infiltré devient le secrétaire d'un héritier soupçonné de meurtre 🔍",
+   "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-drama-ott-releases-this-week-oct-25-nov-1-summer-vacation-dead-end-job-the-perfect-lie-final-table-doctor-x-mafia-in-white-netflix-jiohotstar-viki",
+   "src": "Esquire India"
+  },
+  {
+   "id": "d13",
+   "title": "Crash 2",
+   "pf": "Disney+",
+   "st": "airing",
+   "at": "2026-11-16T22:00:00+09:00",
+   "sched": "Début le 16 nov. · lun. et mar.",
+   "cast": "Lee Min-ki, Kwak Sun-young",
+   "txt": "La brigade des crimes routiers reprend la chasse aux chauffards, à l'échelle de tout le pays 🚗",
+   "url": "https://www.koreaboo.com/lists/new-k-drama-release-dates-november-2026-netflix-disney-watch/",
+   "src": "Koreaboo"
+  },
+  {
+   "id": "d16",
+   "title": "Good Partner 2",
+   "pf": "Viki",
+   "st": "airing",
+   "at": "2026-11-20T21:50:00+09:00",
+   "sched": "Début le 20 nov. · ven. et sam. · 16 épisodes",
+   "cast": "Jang Na-ra, Kim Hye-yoon, Park Hae-jin",
+   "txt": "L'avocate spécialiste des divorces Cha Eun-kyung a ouvert son propre cabinet et accueille une nouvelle recrue très ambitieuse ⚖️",
+   "url": "https://www.whats-on-netflix.com/news/k-dramas/good-partner-season-2-cast-kim-hye-yoon-release-date/",
+   "src": "What's on Netflix"
+  },
+  {
+   "id": "d18",
+   "title": "The Substitute",
+   "pf": "Viki",
+   "st": "airing",
+   "at": "2026-11-23T20:00:00+09:00",
+   "sched": "Début le 23 nov. · tous les lundis",
+   "cast": "Bae Hyeon Seong, Cha Kang Yoon, Park Yoon Ho, Uhm Ji Won",
+   "txt": "Trois jeunes hommes se retrouvent embarqués dans un mauvais coup le jour du concours d'entrée à l'université 📚",
+   "url": "https://www.soompi.com/article/1883792wpp/14-new-k-dramas-to-watch-in-november-2026",
+   "src": "Soompi"
+  },
+  {
+   "id": "d20",
+   "title": "The Perfect Lie",
+   "pf": "Disney+",
+   "st": "airing",
+   "at": "2026-10-30T21:00:00+09:00",
+   "sched": "Nouveaux épisodes ven. et sam.",
+   "cast": "Yoo Yeon-seok, Seo Hyun-jin",
+   "txt": "Un chirurgien et une bibliothécaire gardent des souvenirs opposés d'un même événement… qui dit la vérité ? 🔍",
+   "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/13-new-k-drama-ott-releases-this-week-nov-9-15-happy-anding-sword-silence-love-in-disguise-summer-vacation-between-steps-kidnap-game",
+   "src": "Esquire India"
+  },
+  {
+   "id": "d21",
+   "title": "Nine to Six",
+   "pf": "Prime Video",
+   "st": "airing",
+   "at": "2026-11-25T21:00:00+09:00",
+   "sched": "Début le 25 nov. · mercredis et jeudis · 12 épisodes",
+   "cast": "Distribution à confirmer",
+   "txt": "Une comédie romantique de bureau : une adjointe de direction très investie dans son travail se rapproche d'un jeune stagiaire du service juridique 💼",
+   "url": "https://www.koreaboo.com/lists/new-k-drama-release-dates-november-2026-netflix-disney-watch/",
+   "src": "Koreaboo"
+  },
+  {
+   "id": "d23",
+   "title": "Tantara",
+   "pf": "Netflix",
+   "st": "soon",
+   "at": "2026-12-11T17:00:00+09:00",
+   "sched": "Part 1 le 11 déc. · parties suivantes les 18 et 25 déc.",
+   "cast": "Song Hye-kyo, Gong Yoo, Kim Seol-hyun, Cha Seung-won",
+   "txt": "Entre les années 1960 et 1980, une jeune fille pauvre et son ami d’enfance se lancent dans le monde de la musique 🎶",
+   "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/5-upcoming-k-drama-ott-releases-november-december-2026-remarried-empress-one-of-a-kind-romance-gift-sacred-jewel-tantara",
+   "src": "Esquire India"
+  },
+  {
+   "id": "d24",
+   "title": "kiDnap GAME",
+   "pf": "Disney+",
+   "st": "airing",
+   "at": "2026-11-17T12:00:00+09:00",
+   "sched": "En cours · ép. 7 le 17 nov.",
+   "cast": "Lee Joon-gi, Sakaguchi Kentaro",
+   "txt": "Un thriller en cours de diffusion, où un jeu de kidnapping tourne au duel 🎲",
+   "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-k-drama-ott-releases-this-week-nov-16-22-the-blue-road-good-partner-crash-season-2-on-netflix-disney-and-more",
+   "src": "Esquire India"
+  },
+  {
+   "id": "d25",
+   "title": "Merry Berry Love",
+   "pf": "Disney+",
+   "st": "airing",
+   "at": "2026-11-18T12:00:00+09:00",
+   "sched": "En cours · ép. 7 le 18 nov.",
+   "cast": "Ji Chang-wook, Imada Mio",
+   "txt": "Une romance pleine de douceur à suivre sur Disney+ chaque semaine 🍓",
+   "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-k-drama-ott-releases-this-week-nov-16-22-the-blue-road-good-partner-crash-season-2-on-netflix-disney-and-more",
+   "src": "Esquire India"
+  },
+  {
+   "id": "d26",
+   "title": "Gift",
+   "pf": "Netflix",
+   "st": "new",
+   "at": "2026-12-05T21:00:00+09:00",
+   "sched": "Samedi et dimanche · dès le 5 décembre",
+   "cast": "Kim Woo-bin, Seo Eun-soo, Seo Hyun-woo",
+   "txt": "Après un accident, un ancien coach de baseball découvre un don : lire le talent des joueurs. Il prend en main une équipe de lycée classée dernière ⚾ Adapté d’un webtoon.",
+   "url": "https://www.whats-on-netflix.com/news/k-dramas/netflix-k-dramas-december-2026-preview-tantara/",
+   "src": "What's on Netflix"
+  },
+  {
+   "id": "d27",
+   "title": "Sacred Jewel",
+   "pf": "Prime Video",
+   "st": "new",
+   "at": "2026-12-05T22:00:00+09:00",
+   "sched": "Dès le 5 décembre",
+   "cast": "Ahn Bo-hyun, Lee Sung-min, Claudia Kim",
+   "txt": "En 1258, sous la dynastie Goryeo, une unité part en expédition pour retrouver une relique sacrée censée protéger le royaume face aux invasions mongoles ⚔️",
+   "url": "https://www.whats-on-netflix.com/news/k-dramas/netflix-k-dramas-december-2026-preview-tantara/",
+   "src": "What's on Netflix"
+  }
+ ],
+ "pevents": [
+  {
+   "id": "v-20261129-1",
+   "city": "Paris",
+   "by": "Kick Café",
+   "title": "IVE 5th Anniversary – fan-event au Kick Café",
+   "type": "cafe",
+   "date": "2026-12-02",
+   "time": "11:00",
+   "venue": "Kick Café, 12 rue d'Alexandrie, Paris 2e",
+   "desc": "Deux jours pour fêter les 5 ans d'IVE entre fans dans un café K-pop parisien : déco, goodies et ambiance anniversaire, les 2 et 3 décembre de 11h à 19h !",
+   "url": "https://www.kpopisforcoolkids.com/event-details/ive-5th-anniversary-2-au-3-decembre-2026"
+  },
+  {
+   "id": "v-20261129-2",
+   "city": "Paris",
+   "by": "Kick Café",
+   "title": "SUNGHOON & NIKI (ENHYPEN) – Birthdays au Kick Café",
+   "type": "cafe",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "venue": "Kick Café, 12 rue d'Alexandrie, Paris 2e",
+   "desc": "Les anniversaires de Sunghoon et Niki d'ENHYPEN fêtés entre Engenes au Kick Café, les 5 et 6 décembre de 11h à 19h. Viens célébrer tes bias !",
+   "url": "https://www.kpopisforcoolkids.com/event-details/sunghoon-niki-birthdays-5-au-6-decembre-2026"
+  },
+  {
+   "id": "v-20261129-3",
+   "city": "Paris",
+   "by": "Kick Café, Q:U Entertainment, BEAT Interactive",
+   "title": "NEWBEAT – 1er idol barista à Paris",
+   "type": "cafe",
+   "date": "2026-12-14",
+   "time": "14:30",
+   "venue": "Kick Café, 12 rue d'Alexandrie, Paris 2e",
+   "price": "35 € + 0,88 € de frais",
+   "desc": "Les NEWBEAT deviennent baristas le temps d'une session ! Boisson incluse et set de 7 photocards. Deux sessions (14h30 et 15h30), 40 places max, pièce d'identité demandée.",
+   "url": "https://www.kpopisforcoolkids.com/event-details/newbeat-1er-idol-barista-a-paris-lundi-14-decembre-2026"
+  },
+  {
+   "id": "v-20261129-4",
+   "city": "Paris",
+   "by": "HYBE (avec Dreamus Company)",
+   "title": "Holiday House : pop-up HYBE MUSIC GROUP à la Fnac Ternes",
+   "type": "popup",
+   "date": "2026-12-17",
+   "venue": "Fnac Paris-Ternes, 26-30 avenue des Ternes, Paris 17e",
+   "desc": "Pop-up Season's Greetings 2027 de HYBE avec SEVENTEEN, TXT, ENHYPEN, LE SSERAFIM, ILLIT, CORTIS… Paris est la seule étape européenne ! Du 17 décembre au 7 janvier.",
+   "url": "https://altselection.ouest-france.fr/seventeen-enhypen-txt-illit-hybe-ouvre-une-boutique-a-paris-juste-avant-noel/"
+  },
+  {
+   "id": "v-20261129-5",
+   "city": "Paris",
+   "by": "Centre Culturel Coréen",
+   "title": "K-Zone – espace K-lifestyle au Centre Culturel Coréen",
+   "type": "conv",
+   "date": "2026-12-01",
+   "time": "12:00",
+   "venue": "Centre Culturel Coréen, 20 rue La Boétie, Paris 8e",
+   "price": "Gratuit",
+   "desc": "Un nouvel espace dédié au mode de vie coréen avec café et douceurs offertes (200 par jour, selon stocks). Jusqu'au 5 décembre, fermé le dimanche.",
+   "url": "https://www.coree-culture.org/?lang=fr"
+  },
+  {
+   "id": "k-universe-arras-2027",
+   "city": "Lille",
+   "by": "Association K-Chingus",
+   "title": "K-UNIVERSE · 3e salon K-Chingus, culture sud-coréenne",
+   "type": "conv",
+   "date": "2027-01-09",
+   "venue": "Salle des Orfèvres, Arras (62000)",
+   "desc": "Deux jours (9 et 10 janvier 2027) de découvertes, de rencontres, de musique et de passion pour la Corée du Sud. Un invité spécial sera révélé bientôt. L'association cherche encore des artistes, danseurs, performers, intervenants et exposants : contact par message privé sur leur page.",
+   "url": "https://www.instagram.com/p/DemkTMFNb4D/",
+   "price": "Entrée gratuite"
+  },
+  {
+   "id": "kdreamers-workshop-mons-2026-12-20",
+   "city": "Lille",
+   "by": "KDREAMERS",
+   "title": "Workshop spécial fin d'année · « Christmas EveL » (Stray Kids)",
+   "type": "cours",
+   "date": "2026-12-20",
+   "time": "13:00",
+   "venue": "Studio 4 (DANC'ART), 4 place de la République, Mons-en-Barœul",
+   "price": "20 € le cours",
+   "desc": "Workshop K-pop de Mathew : 13h-14h, création d'une chorégraphie inédite sur « Christmas EveL » de Stray Kids. 14h-15h : jeux K-pop et random dance animés par Mathew, réservés aux participants du workshop (places limitées). Inscriptions via le lien en bio de l'association.",
+   "url": "https://www.helloasso.com/associations/kdreamers"
+  },
+  {
+   "id": "kcontest-avignon-geek-expo-2027",
+   "city": "Marseille",
+   "by": "Avignon Geek Expo × Vix Crew",
+   "title": "K-Contest · concours de danse K-pop (Avignon Geek Expo)",
+   "type": "dance",
+   "date": "2027-02-06",
+   "venue": "Parc des expositions, 800 chemin des Félons, Avignon",
+   "desc": "Pour la 10e édition de l'Avignon Geek Expo (6 et 7 février 2027), les danseuses du Vix Crew sont invitées et un concours de danse K-pop est organisé : 300 € à gagner. Solo ou équipe, confirmé ou débutant. Inscriptions via le lien de la story « K-Pop » du compte Instagram de l'organisateur (geek_expo). Le jour exact du concours n'est pas précisé : samedi 6 ou dimanche 7 février.",
+   "url": "https://www.geekexpoavignon.fr/"
+  },
+  {
+   "id": "hallyu-market-pantin-2026-12-06",
+   "city": "Paris",
+   "by": "Association dear. korea",
+   "title": "Hallyu Market · marché de Noël coréen",
+   "type": "popup",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "price": "Entrée libre et gratuite",
+   "venue": "La Cité Fertile, 14 avenue Édouard Vaillant, Pantin (93500)",
+   "desc": "Marché de Noël coréen organisé par l'association dear. korea dans le cadre de la Cité de Noël, les 5 et 6 décembre 2026 (samedi 12h-minuit, dimanche 12h-22h). Exposants K-pop, K-food et K-beauty, idées cadeaux et activités. Entrée gratuite avec billet gratuit : lien de la billetterie dans la bio TikTok de dear. korea."
+  }
+ ],
+ "daily": [
+  {
+   "d": "2026-12-05",
+   "q": "Ce que tu préfères dans K-Seoulmate ? 💜",
+   "o": [
+    "Les événements près de chez moi 📍",
+    "Les actus et les sorties du jour 📰",
+    "Les photocards 🃏",
+    "Les tutos de chorégraphies 💃"
+   ]
+  },
+  {
+   "d": "2026-12-06",
+   "q": "Quelle fonction ajouter en premier ?",
+   "o": [
+    "Un rappel avant un événement ⏰",
+    "Plus de villes 🗺️",
+    "Plus de jeux 🎮",
+    "Des messages entre fans 💬"
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "q": "Tu utilises K-Seoulmate surtout…",
+   "o": [
+    "Chaque jour",
+    "Quelques fois par semaine",
+    "Avant un événement",
+    "Je découvre l'appli"
+   ]
+  },
+  {
+   "d": "2026-12-08",
+   "q": "Quel type d'événement t'attire le plus ?",
+   "o": [
+    "Concerts 🎤",
+    "Cafés et anniversaires ☕",
+    "Cours et workshops 💃",
+    "Conventions et marchés 🎪"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "q": "Ce qui te gêne le plus ?",
+   "o": [
+    "Pas assez d'événements dans ma ville",
+    "Trop d'infos à lire",
+    "Les temps de chargement",
+    "Rien, tout va bien 👍"
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "q": "Le meilleur moment pour un rappel ?",
+   "o": [
+    "Le matin ☀️",
+    "Le midi 🍜",
+    "Le soir 🌙",
+    "Jamais, je préfère ouvrir l'appli"
+   ]
+  },
+  {
+   "d": "2026-12-11",
+   "q": "Tu préfères les actus en…",
+   "o": [
+    "Cartes courtes",
+    "Vidéos courtes",
+    "Listes simples",
+    "Un récap du jour"
+   ]
+  },
+  {
+   "d": "2026-12-12",
+   "q": "Dans quelle ville veux-tu plus d'événements ?",
+   "o": [
+    "Paris",
+    "Lyon",
+    "Lille",
+    "Marseille",
+    "Toulouse",
+    "Une autre ville"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "q": "Tu partages les événements avec tes amis ?",
+   "o": [
+    "Oui, souvent",
+    "Parfois",
+    "Jamais, mais je vais essayer",
+    "Non"
+   ]
+  },
+  {
+   "d": "2026-12-14",
+   "q": "Que voudrais-tu gagner avec tes points ?",
+   "o": [
+    "Un thème exclusif 🎨",
+    "Des photocards rares 🃏",
+    "Un badge fondateur 🏅",
+    "Une surprise 🎁"
+   ]
+  },
+  {
+   "d": "2026-12-15",
+   "q": "Tu vas aux événements…",
+   "o": [
+    "Seul(e)",
+    "Avec des amis",
+    "En famille",
+    "Je ne sors pas encore"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "q": "Tu recommandes K-Seoulmate à…",
+   "o": [
+    "Mes amis fans",
+    "Ma famille",
+    "Les fans de ma ville",
+    "Personne pour l'instant"
+   ]
+  },
+  {
+   "d": "2026-12-17",
+   "q": "Ce que tu changerais en premier ?",
+   "o": [
+    "Le design 🎨",
+    "Les infos des événements 📍",
+    "Les jeux et récompenses 🎮",
+    "Rien, c'est bien comme ça"
+   ]
+  }
+ ]
 }
