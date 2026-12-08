@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:52:01.091Z",
+ "updated": "2026-12-08T09:41:46.506Z",
  "poll": {
   "q": "Quelle sortie de la semaine t'attire le plus ? 🎧",
   "o": [
@@ -29,46 +29,6 @@
    "tbc": false,
    "url": "https://75.agendaculturel.fr/concert/verivery-give-me-five-keep-that-vibe-2026.html",
    "src": "Agenda Culturel"
-  },
-  {
-   "id": "e24",
-   "g": "txt",
-   "type": "concert",
-   "title": "D Awards à Paris, Plenitude Arena (Nanterre)",
-   "at": "2027-01-15T19:00:00+01:00",
-   "tbc": false,
-   "url": "https://sports.khan.co.kr/en/article/202610131741007",
-   "src": "Sports Kyunghyang"
-  },
-  {
-   "id": "e25",
-   "g": "p1h",
-   "type": "concert",
-   "title": "D Awards à Paris, Plenitude Arena (Nanterre)",
-   "at": "2027-01-15T19:00:00+01:00",
-   "tbc": false,
-   "url": "https://sports.khan.co.kr/en/article/202610131741007",
-   "src": "Sports Kyunghyang"
-  },
-  {
-   "id": "e26",
-   "g": "kissoflife",
-   "type": "concert",
-   "title": "D Awards à Paris, Plenitude Arena (Nanterre)",
-   "at": "2027-01-15T19:00:00+01:00",
-   "tbc": false,
-   "url": "https://sports.khan.co.kr/en/article/202610131741007",
-   "src": "Sports Kyunghyang"
-  },
-  {
-   "id": "e27",
-   "g": "twice",
-   "type": "concert",
-   "title": "Jihyo · présentatrice des D Awards à Paris, Plenitude Arena",
-   "at": "2027-01-15T19:00:00+01:00",
-   "tbc": false,
-   "url": "https://sports.khan.co.kr/en/article/202610131741007",
-   "src": "Sports Kyunghyang"
   },
   {
    "id": "e19",
@@ -122,6 +82,58 @@
   }
  ],
  "posts": [
+  {
+   "id": "n158",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "D Awards",
+   "title": "D Awards 2027 : l’édition parisienne est annulée, la cérémonie aura lieu en Corée 🇰🇷",
+   "at": "2026-12-08T02:37:02+00:00",
+   "c": "#f472b6",
+   "txt": "Les organisateurs annulent l’édition parisienne des D Awards prévue les 15 et 16 janvier 2027 au Plenitude Arena, en raison de contraintes de calendrier liées au line-up. La cérémonie se tiendra le 16 janvier 2027 à l’Incheon Namdong Gymnasium (Corée). Au programme : Jihyo (animatrice), TXT, P1Harmony, WayV, ALPHA DRIVE ONE et d’autres. Les billets des 15 et 16 janvier sont annulés et remboursés automatiquement.",
+   "url": "https://www.soompi.com/article/1894887wpp/d-awards-2027-cancels-paris-edition-announces-new-venue-and-lineup",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/08112150/D-awards-2027-.jpg"
+  },
+  {
+   "id": "n159",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "NewJeans",
+   "title": "NewJeans : un album à deux membres prévu et des projets solo annoncés 💙",
+   "at": "2026-12-08T05:02:08+00:00",
+   "c": "#38bdf8",
+   "txt": "ADOR a dévoilé les prochaines activités de NewJeans : Haerin et Hyein préparent un nouvel album de NewJeans, attendu au premier semestre 2027. Minji explore des opportunités dans la comédie, et Hanni poursuivra une carrière solo avec de nouveaux titres. Les quatre membres restent ouvertes à des activités communes sous le nom NewJeans.",
+   "url": "https://www.soompi.com/article/1895059wpp/newjeans-announces-plans-for-2-member-album-and-upcoming-solo-activities",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/07/21083950/NewJeans-5.jpeg"
+  },
+  {
+   "id": "v67",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "CHUU",
+   "title": "CHUU dévoile « Christmas Tree », son 1er titre de Noël 🎄",
+   "at": "2026-12-08T18:00:00+09:00",
+   "c": "#2dd4bf",
+   "txt": "Chuu sort le single numérique « Christmas Tree », un titre pour les fans avec des cordes chaleureuses et un refrain facile à chanter. Elle a participé à l’écriture, à la composition et au concept du MV. C’est sa 1re sortie solo depuis 11 mois.",
+   "url": "https://www.youtube.com/results?search_query=CHUU+Christmas+Tree+MV",
+   "src": "Recherche YouTube",
+   "img": "https://images.khan.co.kr/article/2026/12/08/news-p.v1.20261208.b18a041c4d7c4b009a533b4c903f61f2_P1.jpg"
+  },
+  {
+   "id": "v68",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "Loco",
+   "title": "Loco revient avec l’EP « 쉬운생각 » et le MV de « 제발 가자 » 🎧",
+   "at": "2026-12-08T18:00:00+09:00",
+   "c": "#fb923c",
+   "txt": "Loco sort son 5e mini-album « 쉬운생각 », avec deux titres principaux : « 제발 가자 » (MV) et « 시속-10 » (feat. OSUN). Le MV était annoncé pour le 8 décembre à 18 h, heure de Séoul.",
+   "url": "https://www.youtube.com/results?search_query=Loco+제발+가자+MV",
+   "src": "Recherche YouTube",
+   "img": "https://cdn.topstarnews.net/news/photo/202612/16295372_2110363_2037_crop.jpg"
+  },
   {
    "id": "n153",
    "kind": "news",
@@ -380,18 +392,6 @@
    "src": "Paris La Défense"
   },
   {
-   "id": "c9",
-   "kind": "live",
-   "vtype": "Cérémonie",
-   "artist": "D Awards",
-   "title": "D Awards à la Plenitude Arena : 2 soirées K-pop à Nanterre 🏆",
-   "at": "2027-01-15T19:00:00+01:00",
-   "c": "#ffb020",
-   "txt": "La 3e édition des D Awards, la première hors de Corée, aura lieu à Paris La Défense (Plenitude Arena) : vendredi 15 janvier à 19 h et samedi 16 janvier 2027 à 18 h. Jusqu'à une vingtaine d'artistes annoncés au fil des semaines. Diffusion en direct sur Channel A en Corée ; modalités à l'international à préciser par l'organisateur 🎤",
-   "url": "https://www.defense-92.fr/?p=88883",
-   "src": "Défense 92"
-  },
-  {
    "id": "c10",
    "kind": "live",
    "vtype": "En direct",
@@ -525,19 +525,6 @@
    "src": "Agenda Culturel Paris"
   },
   {
-   "id": "v58",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "Na Yoon Kwon & Kyungmin (TWS)",
-   "title": "Na Yoon Kwon et Kyungmin (TWS) reprennent « Expectation » en duo 🎶",
-   "at": "2026-12-03T18:00:00+09:00",
-   "c": "#f472b6",
-   "txt": "Vingt ans après sa sortie en 2005, le tube « Expectation » de Na Yoon Kwon revient en version duo avec Kyungmin de TWS. Le single numérique est disponible depuis le 3 décembre à 18 h (heure de Séoul), selon l'agence S27M Entertainment.",
-   "url": "https://www.youtube.com/results?search_query=Na+Yoon+Kwon+Kyungmin+TWS+Expectation+MV",
-   "src": "Recherche YouTube",
-   "img": "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high,sharpen=2/21/2026/12/2026120309215193679_1.jpg"
-  },
-  {
    "id": "n132",
    "kind": "news",
    "vtype": "Coulisses",
@@ -588,30 +575,6 @@
    "url": "https://www.soompi.com/article/1893712wpp/alpha-drive-ones-chinese-members-to-sit-out-2026-asia-artist-awards-aaa",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/04121226/Xinlong-Anxin-Arno.jpg"
-  },
-  {
-   "id": "v61",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "LATENCY",
-   "title": "LATENCY revient avec le MV de « STUPID » 💥",
-   "at": "2026-12-03T18:00:00+09:00",
-   "c": "#fb7185",
-   "txt": "LATENCY dévoile le single « STUPID », avec une nouvelle formation à quatre : HEEYEON, SOOBIN, SEORYHN et YUJIN. Une déclaration sincère à une personne chère, à découvrir avec le MV et deux autres titres, dont « Flight Mode ».",
-   "url": "https://www.youtube.com/watch?v=LSpRrt9fbFk",
-   "src": "YouTube"
-  },
-  {
-   "id": "a32",
-   "kind": "soon",
-   "vtype": "Single",
-   "artist": "CHUU",
-   "title": "CHUU prépare « Christmas Tree » pour le 8 décembre 🎄",
-   "at": "2026-12-08T18:00:00+09:00",
-   "c": "#34d399",
-   "txt": "CHUU sort le single de fêtes « Christmas Tree » le 8 décembre, selon le calendrier des comebacks de décembre.",
-   "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-   "src": "KpopComebacks"
   },
   {
    "id": "a33",
