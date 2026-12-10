@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:51:44.809Z",
+ "updated": "2026-12-10T09:46:50.228Z",
  "poll": {
   "q": "Le titre de la semaine qui te trotte dans la tête ? 🎧",
   "o": [
@@ -72,6 +72,71 @@
   }
  ],
  "posts": [
+  {
+   "id": "v71",
+   "kind": "video",
+   "vtype": "Teaser",
+   "artist": "tripleS Aura",
+   "title": "tripleS Aura dévoile le teaser du MV de « Dream Drip » 💧",
+   "at": "2026-12-10T00:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Le MV du single de début « Dream Drip » de tripleS Aura arrive demain, le 11 décembre à 18 h (heure de Séoul), soit 10 h à Paris. Le teaser vient de tomber : rendez-vous demain pour la découverte complète ! 🎬",
+   "url": "https://www.youtube.com/watch?v=hHTYsSNrT-I",
+   "src": "YouTube",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/10001414/tripleS-Aura-2.jpg"
+  },
+  {
+   "id": "v72",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "LIGHTSUM",
+   "title": "LIGHTSUM sort « Merry Kiss (KR ver.) », son 1er titre de Noël en coréen 🎄",
+   "at": "2026-12-10T18:00:00+09:00",
+   "c": "#f472b6",
+   "txt": "Le groupe sort ce 10 décembre à 18 h (heure de Séoul) la version coréenne de « Merry Kiss », titre de fêtes déjà sorti en japonais le 6 novembre. Une ambiance de Noël toute douce à ajouter à ta playlist ! ✨",
+   "url": "https://www.youtube.com/results?search_query=LIGHTSUM+Merry+Kiss+KR+ver",
+   "src": "Recherche YouTube",
+   "img": "https://d.kpopstarz.com/en/full/1727571/lightsum-agf-korea-2026.jpg"
+  },
+  {
+   "id": "n171",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "TWICE",
+   "title": "TWICE n°11 du classement annuel des tournées Billboard, seul girl group K-pop 🌍",
+   "at": "2026-12-10T11:12:00+09:00",
+   "c": "#fb7185",
+   "txt": "Selon le Korea Times, TWICE se place au 11e rang du classement annuel Billboard des tournées 2026, seul girl group K-pop de la liste. Sa tournée « THIS IS FOR » a réuni environ 1,2 million de fans sur 66 concerts dans 38 villes, dont 8 étapes en Europe. 💖",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261210/twice-breaks-new-ground-with-no-11-spot-on-billboard-year-end-tour-chart",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/10/c77a5875-decc-43e2-b451-1a84453a9195.jpg"
+  },
+  {
+   "id": "n172",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Super Junior-D&E",
+   "title": "Super Junior-D&E annonce le calendrier de son album « THE 15/15 Part 1 » 🗓️",
+   "at": "2026-12-08T16:25:00+00:00",
+   "c": "#60a5fa",
+   "txt": "Pour les 15 ans de leurs débuts en duo, Donghae et Eunhyuk dévoilent leur programme : MV d’un titre de pré-sortie le 16 décembre, puis album et MV du titre phare le 4 janvier à 18 h (heure de Séoul). Un premier teaser a déjà été publié. 🎶",
+   "url": "https://www.soompi.com/article/1895346wpp/super-junior-de-announces-comeback-schedule-for-studio-album-the-15-15-part-1",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/09020808/Super-Junior-DE.jpeg"
+  },
+  {
+   "id": "n173",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "KATSEYE",
+   "title": "Sophia (KATSEYE) reprend ses activités et sera à Lollapalooza India 🎤",
+   "at": "2026-12-09T11:01:27+09:00",
+   "c": "#a78bfa",
+   "txt": "HYBE x Geffen Records a annoncé mercredi le retour de Sophia, en pause depuis fin août. Elle se produira avec KATSEYE à Lollapalooza India en janvier 2027 (tête d’affiche le 24 à Mumbai), mais manquera les trois dates américaines de début janvier. Le groupe annonce aussi un concert en plein air à Hambourg en août.",
+   "url": "https://www.koreaherald.com/article/10963724",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/09/news-p.v1.20261209.e54b49375c6145cdb9e2e4db97c9059c_P1.jpg"
+  },
   {
    "id": "n166",
    "kind": "news",
@@ -344,19 +409,6 @@
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.6f3667ee517f478c9318d956954f039f_P1.jpg"
   },
   {
-   "id": "v64",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "JINYOUNG (B1A4)",
-   "title": "Jinyoung (B1A4) dévoile « Deep White », son 1er titre de Noël écrit par lui ❄️",
-   "at": "2026-12-07T20:32:00+09:00",
-   "c": "#38bdf8",
-   "txt": "Jinyoung de B1A4 sort « Deep White », un single de Noël hivernal dont il a écrit lui-même les paroles et la musique, annoncé sur Instagram le 7 décembre avec une pochette d'arbre de Noël dans un champ enneigé. Parfait pour lancer la saison des fêtes.",
-   "url": "https://www.youtube.com/results?search_query=JINYOUNG+Deep+White+MV",
-   "src": "Recherche YouTube",
-   "img": "https://cdn.topstarnews.net/news/photo/202612/16295621_2110758_323_crop.jpg"
-  },
-  {
    "id": "c5",
    "kind": "live",
    "vtype": "Concert",
@@ -564,18 +616,6 @@
    "url": "https://altselection.ouest-france.fr/un-temoignage-sur-seonghwa-ateez-emeut-les-internautes/",
    "src": "K-Sélection (Ouest-France)",
    "img": "https://altselection.ouest-france.fr/wp-content/uploads/2026/12/Un-temoignage-sur-Seonghwa-ATEEZ-emeut-les-internautes.jpeg"
-  },
-  {
-   "id": "v63",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "hanhee",
-   "title": "hanhee dévoile le MV de « WeCantStop:) », titre de son 1er EP « We » 🎬",
-   "at": "2026-12-05T12:00:00+09:00",
-   "c": "#22d3ee",
-   "txt": "hanhee sort son 1er EP « We » le 5 décembre à 12 h (Séoul) avec le MV officiel de « WeCantStop:) », à retrouver sur sa chaîne YouTube.",
-   "url": "https://www.youtube.com/watch?v=Wmxw1sLL0XE",
-   "src": "YouTube"
   },
   {
    "id": "a34",
