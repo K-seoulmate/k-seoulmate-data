@@ -199,6 +199,21 @@
    "cle": "https://www.fnacspectacles.com/event/justb-k-pop-rave-2027-europe-tour-le-bataclan-22391402/|JUSTB – K-POP Rave 2027 Europe Tour|2027-02-26",
    "statut": "propose",
    "vu": "2026-12-08"
+  },
+  {
+   "cle": "https://www.paris.fr/activites/k-pop-123396|K-pop – cours hebdo Paris Anim' Oudiné|2026-12-16",
+   "statut": "propose",
+   "vu": "2026-12-10"
+  },
+  {
+   "cle": "https://www.helloasso.com/associations/dance-club-de-voiron/evenements/saison-2026-2027-stages-de-k-pop-avec-jessis|Stages K-pop Voiron/Coublevie|2026-12-12",
+   "statut": "refuse",
+   "vu": "2026-12-10"
+  },
+  {
+   "cle": "https://www.tickettailor.com/events/officialkeventsfr/|OfficialKEvents KPOP night (18+)|2026",
+   "statut": "refuse",
+   "vu": "2026-12-10"
   }
  ],
  "candidats": [
@@ -689,6 +704,19 @@
    "price": "dès 45 €",
    "desc": "Le groupe JUSTB débarque au Bataclan pour sa tournée européenne « K-POP Rave » : une soirée d'énergie et de show à ne pas manquer pour les fans !",
    "url": "https://www.fnacspectacles.com/event/justb-k-pop-rave-2027-europe-tour-le-bataclan-22391402/"
+  },
+  {
+   "id": "v-20261210-1",
+   "city": "Paris",
+   "by": "Centre Paris Anim' Oudiné",
+   "title": "Cours de danse K-pop au Centre Paris Anim' Oudiné",
+   "type": "cours",
+   "date": "2026-12-16",
+   "time": "18:30",
+   "venue": "Centre Paris Anim' Eugène Oudiné, 5 rue Eugène Oudiné, Paris 13e",
+   "price": "Selon quotient familial",
+   "desc": "Envie d'apprendre les chorés de tes groupes préférés ? Chaque mercredi (18h30-20h pour les 15 ans et plus, 17h-18h30 pour les 11-14 ans), un cours K-pop ouvert aux débutants comme aux initiés pour bosser rythme, mémoire et énergie. Séances jusqu'au 14 juin 2027, hors vacances scolaires.",
+   "url": "https://www.paris.fr/activites/k-pop-123396"
   }
  ]
 }
