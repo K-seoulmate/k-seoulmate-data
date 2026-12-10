@@ -1,25 +1,15 @@
 {
- "updated": "2026-12-09T09:41:27.912Z",
+ "updated": "2026-12-10T04:51:44.809Z",
  "poll": {
-  "q": "Ton week-end K-pop idéal ? 🎶",
+  "q": "Le titre de la semaine qui te trotte dans la tête ? 🎧",
   "o": [
-   "Marathon de K-dramas 📺",
-   "Concert ou fan-event 🎤",
-   "Cours de chorés 💃",
-   "Playlist et goûter entre fans 🍰"
+   "ILLIT · « Break Even » 💥",
+   "Jihyo (TWICE) · « On My Way » 🎹",
+   "CHUU · « Christmas Tree » 🎄",
+   "ENHYPEN · MV surprise « I Want You » 🖤"
   ]
  },
  "events": [
-  {
-   "id": "e22",
-   "g": "nmixx",
-   "type": "album",
-   "title": "Best-of japonais « N=MIXX »",
-   "at": "2026-12-09T12:00:00+01:00",
-   "tbc": true,
-   "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-   "src": "kpopcomebacks.com"
-  },
   {
    "id": "e18",
    "g": "verivery",
@@ -111,12 +101,12 @@
   {
    "id": "v70",
    "kind": "video",
-   "vtype": "EP",
+   "vtype": "Album",
    "artist": "1VERSE",
    "title": "1VERSE sort son 1er EP « UNCHARTED » aujourd’hui 🚀",
    "at": "2026-12-09T18:00:00+09:00",
    "c": "#22d3ee",
-   "txt": "Le 1er EP de 1VERSE, « UNCHARTED », est sorti ce mercredi 9 décembre à 18 h, heure de Séoul (10 h à Paris). Retrouve les titres et les MV sur la chaîne YouTube officielle du groupe 🎬",
+   "txt": "Le 1er mini-album de 1VERSE, « UNCHARTED », est sorti ce mercredi 9 décembre à 18 h, heure de Séoul (10 h à Paris), avec « IN N OUT » comme titre principal. Retrouve les titres et le MV sur la chaîne YouTube officielle du groupe 🎬",
    "url": "https://www.youtube.com/results?search_query=1VERSE+UNCHARTED+MV",
    "src": "Recherche YouTube"
   },
@@ -712,6 +702,45 @@
    "url": "https://www.koreatimes.co.kr/entertainment/20261208/aespas-karina-sparks-viral-demand-for-santa-dress-prompting-official-release",
    "src": "The Korea Times",
    "img": "https://newsimg.koreatimes.co.kr/2026/12/08/5aa2e9b0-b0e4-4a6b-bd85-f144a061dc55.jpg"
+  },
+  {
+   "id": "n168",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS",
+   "title": "BTS en tête du classement Billboard des tournées 2026 avec 586,3 millions de dollars 🏟️",
+   "at": "2026-12-09T14:17:05+09:00",
+   "c": "#a78bfa",
+   "txt": "Selon Billboard, relayé par le Korea Herald, BTS prend la 1re place du classement annuel des tournées avec 586,3 millions de dollars de recettes, le plus haut total annuel jamais enregistré par Boxscore. La tournée « Arirang » a vendu près de 3 millions de billets sur 48 concerts, et dépasse les 570,5 millions de Beyoncé en 2023. Il reste 12 dates en décembre et 11 au premier trimestre 2027 : le total devrait encore grimper 💜",
+   "url": "https://www.koreaherald.com/article/10964058",
+   "src": "Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/09/news-p.v1.20261209.4cf565b3c93d444da5c1190f6dc3fb37_P1.jpg"
+  },
+  {
+   "id": "n169",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "NewJeans (Minji)",
+   "title": "Minji (NewJeans) et le drama : ADOR dit que rien n'est encore décidé 🎬",
+   "at": "2026-12-09T00:24:45+00:00",
+   "c": "#f472b6",
+   "txt": "Un média coréen a annoncé que Minji tiendrait un rôle principal dans un drama sur les années 1990. L'agence ADOR a répondu que sa participation à un projet n'est « pas encore décidée ». Pour rappel, l'agence a indiqué le 8 décembre que Minji prévoit de débuter comme actrice, que Haerin et Hyein sortiront un album à deux au premier semestre 2027 et que Hanni continuera en solo ✨",
+   "url": "https://www.soompi.com/article/1895432wpp/newjeans-minji-reported-to-star-in-new-drama-ador-responds",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/09092401/Minji.jpeg"
+  },
+  {
+   "id": "n170",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ALPHA DRIVE ONE",
+   "title": "ALPHA DRIVE ONE fête sa 1re année avec un fan-event et un début au Japon 🎉",
+   "at": "2026-12-09T11:47:52+09:00",
+   "c": "#fbbf24",
+   "txt": "Pour son 1er anniversaire de début, le groupe de sept membres organise le 17 janvier à Séoul un fan-event sur le thème du camping, en deux sessions. Son 1er single japonais, qui marque ses débuts officiels au Japon, est prévu le 27 janvier avec un showcase à Tokyo. Rappel : son EP « Euphoria » s'est écoulé à plus de 1,44 million d'exemplaires en première semaine 🔥",
+   "url": "https://www.koreaherald.com/article/10963913",
+   "src": "Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/09/news-p.v1.20261209.5041d0e261094645babbe8018fc2e58b_P1.jpg"
   }
  ],
  "dramas": [
