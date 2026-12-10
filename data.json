@@ -680,18 +680,6 @@
    "src": "Fnac Spectacles"
   },
   {
-   "id": "m-live-jooyoung-paris",
-   "kind": "live",
-   "vtype": "Concert",
-   "artist": "JOOYOUNG",
-   "title": "Paris, 8 décembre 2026",
-   "at": "2026-12-08T20:00:00+01:00",
-   "c": "#3a3a5e",
-   "txt": "JOOYOUNG est à La Dame de Canton avec sa « 90s Kids Europe Tour » ! 🎶 Heure à confirmer.",
-   "url": "https://75.agendaculturel.fr/concert/jooyoung.html",
-   "src": "Agenda Culturel"
-  },
-  {
    "id": "v69",
    "kind": "video",
    "vtype": "MV",
