@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T16:51:55.975Z",
+ "updated": "2026-12-11T04:47:27.810Z",
  "poll": {
-  "q": "Le titre de la semaine qui te trotte dans la tête ? 🎧",
+  "q": "Ton week-end K-pop idéal ? 🎧",
   "o": [
-   "ILLIT · « Break Even » 💥",
-   "Jihyo (TWICE) · « On My Way » 🎹",
-   "CHUU · « Christmas Tree » 🎄",
-   "ENHYPEN · MV surprise « I Want You » 🖤"
+   "Playlist et MV en boucle 🎶",
+   "Apprendre une choré 💃",
+   "Marathon K-drama sous la couette 📺",
+   "Un concert près de chez moi 🎤"
   ]
  },
  "events": [
@@ -72,6 +72,110 @@
   }
  ],
  "posts": [
+  {
+   "id": "n177",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS · TWICE · SEVENTEEN",
+   "title": "Billboard dévoile les 10 tournées K-pop les plus rentables de 2026 🎤",
+   "at": "2026-12-11T03:38:49+00:00",
+   "c": "#f472b6",
+   "txt": "Billboard a publié le 10 décembre son classement des 10 tournées K-pop les plus rentables de 2026. La K-pop pèse 11,9 % des recettes des 100 plus grandes tournées, tous genres confondus, un record face aux 2,8 % de 2024. BTS domine avec 586,3 millions de dollars, devant TWICE (183,9 M$) et SEVENTEEN (92,4 M$). 🔥",
+   "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/11123524/BTS-TWICE-SEVENTEEN-1.jpg"
+  },
+  {
+   "id": "n178",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "tripleS (SoHyun)",
+   "title": "SoHyun (tripleS) fait une pause d’environ un mois pour se rétablir 💜",
+   "at": "2026-12-11T04:05:08+00:00",
+   "c": "#a78bfa",
+   "txt": "L’agence MODHAUS indique que SoHyun a été opérée d’une appendicite aiguë et que son équipe médicale recommande un repos prolongé. Elle suspend donc ses activités pendant environ un mois, la santé de l’artiste restant la priorité. Les dates des prochains fansigns seront communiquées par les revendeurs. Bon rétablissement à elle ! 🌷",
+   "url": "https://www.soompi.com/article/1896352wpp/tripless-sohyun-to-go-on-temporary-hiatus-to-recover-from-surgery",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/11130316/SoHyun.jpeg"
+  },
+  {
+   "id": "n179",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "SEVENTEEN (Mingyu)",
+   "title": "Mingyu (SEVENTEEN) offre à ses fans « Helelleh », un single surprise 🎁",
+   "at": "2026-12-10T06:11:00+00:00",
+   "c": "#38bdf8",
+   "txt": "Pledis Entertainment a annoncé la sortie surprise de « Helelleh », single numérique de Mingyu, le 10 décembre à 18 h (heure de Séoul), avec un MV. Le titre est de style EDM, avec un beat sobre et des basses dynamiques. Mingyu, actuellement en service militaire alternatif, en a écrit seul les paroles et a participé à la composition : un cadeau pour les CARATs. 💎",
+   "url": "https://en.koreadaily.com/seventeen-mingyu-helelleh-release/",
+   "src": "The Korea Daily",
+   "img": "https://en.koreadaily.com/wp-content/uploads/2026/12/202612101039778987_6b1a3f007f754.jpg"
+  },
+  {
+   "id": "n180",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Kang Daniel",
+   "title": "Kang Daniel sort « New Take », cinq titres réarrangés pour son anniversaire 🎂",
+   "at": "2026-12-10T05:05:00+00:00",
+   "c": "#fb923c",
+   "txt": "Le 10 décembre à 18 h (heure de Séoul), jour de son anniversaire, Kang Daniel a sorti l’album « New Take ». Il réunit cinq de ses anciens titres réarrangés, dont plusieurs en versions live avec groupe et une version pop classique de « Blue ». Une belle occasion de redécouvrir son parcours solo depuis 2019. 🎶",
+   "url": "https://www.koreajoongangdaily.com/entertainment/kang-daniel-revisits-hits-on-birthday-release/13016606",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13016650.jpg?imageId=13016650&x=0&y=32.04&cropw=100&croph=47.78&panox=0&panoy=32.04&panow=100&panoh=47.78&width=1200&height=683"
+  },
+  {
+   "id": "n181",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "KEYVITUP",
+   "title": "KEYVITUP double ses ventes de première semaine et vise le Rookie Award aux Golden Disc 🏆",
+   "at": "2026-12-11T02:00:00+00:00",
+   "c": "#34d399",
+   "txt": "Avec son 2e EP « NA-GARI », KEYVITUP a doublé ses ventes de première semaine par rapport à sa sortie précédente. L’EP a aussi atteint le n°5 de l’iTunes Thaïlande (albums) et le groupe est nommé dans la catégorie Rookie Award des 41es Golden Disc Awards, en janvier. Le magazine DAZED a même placé le titre dans sa liste des 20 meilleures chansons K-pop de l’année. 💫",
+   "url": "https://www.allkpop.com/article/2026/12/keyvitup-double-first-week-sales-with-na-gari-and-land-golden-disc-rookie-nomination",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/101853/1796946823-keyvitup-na-gari-header-1000x625.jpg"
+  },
+  {
+   "id": "n182",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Jung Seung Hwan",
+   "title": "Jung Seung Hwan sort « Flutter », sa dernière sortie sous Antenna 🎤",
+   "at": "2026-12-10T20:43:00+00:00",
+   "c": "#facc15",
+   "txt": "Jung Seung Hwan dévoile le 11 décembre le single numérique « Flutter », son premier nouveau titre depuis environ sept mois et sa dernière sortie avec le label Antenna, qu’il quitte fin décembre. Le titre accompagne son concert des dix ans de carrière à Séoul, du 11 au 13 décembre. 🎶",
+   "url": "https://www.allkpop.com/article/2026/12/jung-seung-hwan-to-release-new-single-flutter-on-december-11-his-final-release-under-antenna",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/101529/1796934593-allkpop-header-photo.jpg"
+  },
+  {
+   "id": "v73",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "SEVENTEEN (Mingyu)",
+   "title": "Mingyu (SEVENTEEN) dévoile le MV de « Helelleh » 💎",
+   "at": "2026-12-10T18:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Sortie surprise le 10 décembre à 18 h (heure de Séoul) : « Helelleh », single numérique EDM écrit par Mingyu, arrive avec son MV. Un cadeau pour les CARATs pendant son service militaire alternatif ! 🎬",
+   "url": "https://www.youtube.com/results?search_query=SEVENTEEN+Mingyu+Helelleh+MV",
+   "src": "Recherche YouTube",
+   "img": "https://en.koreadaily.com/wp-content/uploads/2026/12/202612101039778987_6b1a3f007f754.jpg"
+  },
+  {
+   "id": "v74",
+   "kind": "video",
+   "vtype": "Album",
+   "artist": "Kang Daniel",
+   "title": "Kang Daniel sort l’album « New Take » 🎂",
+   "at": "2026-12-10T18:00:00+09:00",
+   "c": "#fb923c",
+   "txt": "Pour son anniversaire, Kang Daniel a sorti « New Take » le 10 décembre à 18 h (heure de Séoul) : cinq de ses titres réarrangés, avec des versions live en groupe. 🎧",
+   "url": "https://www.youtube.com/results?search_query=Kang+Daniel+New+Take",
+   "src": "Recherche YouTube",
+   "img": "https://image.koreajoongangdaily.com/13016650.jpg?imageId=13016650&x=0&y=32.04&cropw=100&croph=47.78&panox=0&panoy=32.04&panow=100&panoh=47.78&width=1200&height=683"
+  },
   {
    "id": "n174",
    "kind": "news",
@@ -216,19 +320,6 @@
    "img": "https://kpop-france.com/wp-content/uploads/2026/12/1verse-uncharted-mini-album-officiel.webp"
   },
   {
-   "id": "n163",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ILLIT",
-   "title": "« Break Even » d'ILLIT : 5e semaine au Billboard 200, une série record cette année 📊",
-   "at": "2026-12-09T10:58:00+09:00",
-   "c": "#ec4899",
-   "txt": "Le 5e EP d'ILLIT, « Break Even », reste cinq semaines d'affilée au Billboard 200 : il remonte de 39 places pour atteindre la 139e (classement du 12 décembre), après une entrée à la 6e place. C'est la plus longue présence de 2026 pour un album de girl group K-pop. Le groupe se produira aussi au NHK Kohaku Uta Gassen le 31 décembre 🎄",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261209/illit-scores-k-pop-girl-groups-longest-billboard-200-run-of-2026",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/12/09/2773ec0f-9426-47d2-a5f0-c1d549010a17.jpg"
-  },
-  {
    "id": "n164",
    "kind": "news",
    "vtype": "Actu",
@@ -294,19 +385,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/08112150/D-awards-2027-.jpg"
   },
   {
-   "id": "n159",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "NewJeans",
-   "title": "NewJeans : un album à deux membres prévu et des projets solo annoncés 💙",
-   "at": "2026-12-08T05:02:08+00:00",
-   "c": "#38bdf8",
-   "txt": "ADOR a dévoilé les prochaines activités de NewJeans : Haerin et Hyein préparent un nouvel album de NewJeans, attendu au premier semestre 2027. Minji explore des opportunités dans la comédie, et Hanni poursuivra une carrière solo avec de nouveaux titres. Les quatre membres restent ouvertes à des activités communes sous le nom NewJeans.",
-   "url": "https://www.soompi.com/article/1895059wpp/newjeans-announces-plans-for-2-member-album-and-upcoming-solo-activities",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/07/21083950/NewJeans-5.jpeg"
-  },
-  {
    "id": "v67",
    "kind": "video",
    "vtype": "Single",
@@ -333,32 +411,6 @@
    "img": "https://cdn.topstarnews.net/news/photo/202612/16295372_2110363_2037_crop.jpg"
   },
   {
-   "id": "n153",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "NMIXX",
-   "title": "NMIXX décroche le Grand Prix « Performance of the Year » aux AAA 2026 🏆",
-   "at": "2026-12-08T13:23:00+09:00",
-   "c": "#f472b6",
-   "txt": "Au stade national de Kaohsiung le 6 décembre, NMIXX a reçu le Grand Prix AAA Performance of the Year, auquel s'ajoutent le Popularity Award et le Best Vocal Performance : un triplé ! Le groupe a remercié son fan club NSWER et promis de continuer à grandir. 💜",
-   "url": "https://starnewskorea.com/en/music/2026/12/08/2026120813225613309",
-   "src": "Star News Korea",
-   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120813225613309_1.jpg"
-  },
-  {
-   "id": "n154",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Stray Kids",
-   "title": "Stray Kids joue son 1er concert solo au Kai Tak Stadium de Hong Kong 🔥",
-   "at": "2026-12-08T11:20:13+09:00",
-   "c": "#f43f5e",
-   "txt": "Samedi 5 décembre, Stray Kids a investi pour la première fois le Kai Tak Stadium de Hong Kong dans le cadre de la tournée « Run It ». Au programme : des titres de leurs débuts jusqu'aux dernières sorties, avec « Hall of Fame » en ouverture, puis « Maniac », « S-Class » et « Back Door ».",
-   "url": "https://www.koreaherald.com/article/10962372",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.ddf4b8e8e4f244489e107a40da31fc9c_P1.jpg"
-  },
-  {
    "id": "n155",
    "kind": "news",
    "vtype": "Coulisses",
@@ -370,19 +422,6 @@
    "url": "https://www.starnewskorea.com/en/music/2026/12/08/2026120811180340763",
    "src": "Star News Korea",
    "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120811180340763_1.jpg"
-  },
-  {
-   "id": "n156",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS (V)",
-   "title": "V (BTS) n°2 des artistes K-pop solo les plus partagés au Japon en 2026 🇯🇵",
-   "at": "2026-12-08T07:07:34+09:00",
-   "c": "#a78bfa",
-   "txt": "Dans le classement japonais des 10 artistes les plus partagés sur les réseaux en 2026, V arrive 2e, derrière le groupe de rock Mrs. GREEN APPLE, et BTS se classe 5e. V est le seul artiste K-pop solo du Top 10.",
-   "url": "https://www.starnewskorea.com/en/music/2026/12/08/2026120807054035237",
-   "src": "Star News Korea",
-   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120807054035237_1.jpg"
   },
   {
    "id": "n157",
@@ -521,19 +560,6 @@
    "src": "K-GEN"
   },
   {
-   "id": "n125",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "TWS (Hanjin)",
-   "title": "Hanjin (TWS) fait une pause cette semaine, dont les AAA 2026, pour raison de santé 💙",
-   "at": "2026-12-03T07:56:00+00:00",
-   "c": "#f59e0b",
-   "txt": "PLEDIS Entertainment annonce que Hanjin ne participera pas aux activités prévues cette semaine, y compris les AAA 2026, pour des raisons de santé. L'agence indique qu'il a besoin de repos et de temps pour récupérer, et demande la compréhension des fans.",
-   "url": "https://www.soompi.com/article/1893419wpp/twss-hanjin-to-sit-out-2026-aaa-and-this-weeks-activities-due-to-health-reasons",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/03165626/tws-hanjin2.jpg"
-  },
-  {
    "id": "m-live-straykids-nanterre-0907",
    "kind": "live",
    "vtype": "Concert",
@@ -592,45 +618,6 @@
    "txt": "EVNNE fête la Saint-Valentin au Bataclan avec leur tournée ONE TAKE ! 💕 Billetterie à confirmer.",
    "url": "https://75.agendaculturel.fr/concert/evnne.html",
    "src": "Agenda Culturel Paris"
-  },
-  {
-   "id": "n132",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "Stray Kids",
-   "title": "Stray Kids : leur 4e EP japonais dépasse le million d'exemplaires dès le 1er jour 💥",
-   "at": "2026-12-04T11:05:48+09:00",
-   "c": "#f472b6",
-   "txt": "Sony Music Labels annonce que « Suiatsu », sorti le 25 novembre, a dépassé 1 million d'exemplaires expédiés le jour même de sa sortie. C'est le meilleur démarrage de 2026 pour un album d'artiste international au Japon, et le EP est n°1 des classements hebdomadaires de l'Oricon. Les huit membres sont à Hong Kong pour un concert de leur tournée « Run It » ce samedi, avant Taipei.",
-   "url": "https://www.koreaherald.com/article/10959145",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.bb92e0da35df46e09301c095d48c8bfc_P1.jpg"
-  },
-  {
-   "id": "n133",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "BTS (Jin)",
-   "title": "Jin (BTS) offre 300 millions de wons à trois hôpitaux pour son anniversaire 💜",
-   "at": "2026-12-04T11:23:09+09:00",
-   "c": "#f472b6",
-   "txt": "À l’occasion de son anniversaire, Jin a fait un don de 100 millions de wons à chacun de trois hôpitaux de Séoul, soit 300 millions au total, pour aider des patients en difficulté financière. Le don destiné à l’hôpital Anam a été fait au nom de l’ARMY, pour remercier les fans de leur soutien. « J’ai voulu contribuer à une cause utile à l’occasion de mon anniversaire », explique-t-il. Les établissements ont dévoilé ces dons ce vendredi 4 décembre.",
-   "url": "https://www.koreaherald.com/article/10959214",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.7da8898e37ce4ebf9c71e68af03cc5b0_P1.png"
-  },
-  {
-   "id": "n136",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "ALPHA DRIVE ONE",
-   "title": "ALPHA DRIVE ONE : trois membres absents des Asia Artist Awards 2026",
-   "at": "2026-12-04T03:14:21+00:00",
-   "c": "#a78bfa",
-   "txt": "Le 3 décembre, l'agence WAKEONE a annoncé qu'Arno, Xinlong et Anxin ne participeront pas aux Asia Artist Awards, qui se tiennent les 5 et 6 décembre à Kaohsiung (Taïwan). L'agence évoque des « circonstances inévitables » sans donner plus de détails et demande aux fans de la comprendre. 💜",
-   "url": "https://www.soompi.com/article/1893712wpp/alpha-drive-ones-chinese-members-to-sit-out-2026-asia-artist-awards-aaa",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/04121226/Xinlong-Anxin-Arno.jpg"
   },
   {
    "id": "a33",
@@ -744,32 +731,6 @@
    "url": "https://www.soompi.com/article/1895292wpp/sm-entertainment-warns-of-legal-action-against-those-who-threaten-riizes-safety",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/08185217/riize-2026.jpg"
-  },
-  {
-   "id": "n161",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "EXO",
-   "title": "« First Snow » d'EXO, titre K-pop le plus écouté de l'hiver sur Melon ❄️",
-   "at": "2026-12-08T11:19:00+09:00",
-   "c": "#38bdf8",
-   "txt": "Sur les trois derniers hivers, « First Snow » d'EXO compte le plus d'auditeurs sur Melon parmi les titres de saison : environ 3,08 millions, devant « When It Snows » de Lee Mu-jin. « Santa Tell Me » de Mariah Carey et Ariana Grande reste n°1 en nombre d'écoutes.",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261208/exos-first-snow-leads-k-pop-winter-tracks-on-melon-behind-mariah-carey-ariana-grande",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/12/08/3ab50664-adaa-4190-9e8a-14cdc9427832.jpg"
-  },
-  {
-   "id": "n162",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "aespa (Karina)",
-   "title": "La robe de Père Noël de Karina (aespa) devient virale et est mise en vente 🎅",
-   "at": "2026-12-08T13:35:00+09:00",
-   "c": "#f472b6",
-   "txt": "Portée par Karina au fan meeting des 6 ans d'aespa, les 28 et 29 novembre, la robe rouge « SANTA BABY » de la marque KATHY Atelier a été mise en vente après l'engouement des fans, pour environ 170 000 wons. aespa démarre sa tournée européenne en janvier 2027.",
-   "url": "https://www.koreatimes.co.kr/entertainment/20261208/aespas-karina-sparks-viral-demand-for-santa-dress-prompting-official-release",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/12/08/5aa2e9b0-b0e4-4a6b-bd85-f144a061dc55.jpg"
   },
   {
    "id": "n168",
@@ -914,7 +875,7 @@
    "id": "d23",
    "title": "Tantara",
    "pf": "Netflix",
-   "st": "soon",
+   "st": "new",
    "at": "2026-12-11T17:00:00+09:00",
    "sched": "Part 1 le 11 déc. · parties suivantes les 18 et 25 déc.",
    "cast": "Song Hye-kyo, Gong Yoo, Kim Seol-hyun, Cha Seung-won",
