@@ -214,6 +214,21 @@
    "cle": "https://www.tickettailor.com/events/officialkeventsfr/|OfficialKEvents KPOP night (18+)|2026",
    "statut": "refuse",
    "vu": "2026-12-10"
+  },
+  {
+   "cle": "https://75.agendaculturel.fr/concert/k-pop-sensations.html|K-Pop Sensations au Zénith de Paris La Villette|2027-03-14",
+   "statut": "propose",
+   "vu": "2026-12-11"
+  },
+  {
+   "cle": "https://www.jds.fr/artistes/k-pop-superstars-32505_N|K-Pop Superstars au Zénith d'Amiens|2027-03-21",
+   "statut": "propose",
+   "vu": "2026-12-11"
+  },
+  {
+   "cle": "https://www.fnacspectacles.com/event/d-awards-after-le-nama-22206393/|D-Awards After – Le Nama Paris (cérémonie D Awards annulée le 8/12, statut incertain)|2027-01-17",
+   "statut": "refuse",
+   "vu": "2026-12-11"
   }
  ],
  "candidats": [
@@ -717,6 +732,32 @@
    "price": "Selon quotient familial",
    "desc": "Envie d'apprendre les chorés de tes groupes préférés ? Chaque mercredi (18h30-20h pour les 15 ans et plus, 17h-18h30 pour les 11-14 ans), un cours K-pop ouvert aux débutants comme aux initiés pour bosser rythme, mémoire et énergie. Séances jusqu'au 14 juin 2027, hors vacances scolaires.",
    "url": "https://www.paris.fr/activites/k-pop-123396"
+  },
+  {
+   "id": "v-20261211-1",
+   "city": "Paris",
+   "by": "Non précisé (spectacle K-Pop Sensations, Zénith de Paris)",
+   "title": "K-Pop Sensations au Zénith de Paris La Villette",
+   "type": "live",
+   "date": "2027-03-14",
+   "time": "17:00",
+   "venue": "Zénith de Paris – La Villette, Paris 19e",
+   "price": "dès 59 €",
+   "desc": "Un show K-pop 100 % immersif : chanteurs, danseurs, chorés millimétrées, écrans LED et lumières, avec des hits de BTS, BLACKPINK et des groupes de la nouvelle génération. Parfait pour chanter à fond entre fans !",
+   "url": "https://75.agendaculturel.fr/concert/k-pop-sensations.html"
+  },
+  {
+   "id": "v-20261211-2",
+   "city": "Lille",
+   "by": "Les Rideaux du Fort",
+   "title": "K-Pop Superstars au Zénith d'Amiens",
+   "type": "live",
+   "date": "2027-03-21",
+   "time": "18:00",
+   "venue": "Zénith Amiens Métropole, Amiens",
+   "price": "35 € à 59 €",
+   "desc": "Un show K-pop avec chants et chorégraphies sur les plus gros tubes de la scène coréenne, à Amiens, pour les fans des Hauts-de-France qui veulent vivre l'ambiance d'un concert.",
+   "url": "https://www.jds.fr/artistes/k-pop-superstars-32505_N"
   }
  ]
 }
