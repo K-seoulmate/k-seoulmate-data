@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:47:27.810Z",
+ "updated": "2026-12-11T09:46:50.363Z",
  "poll": {
   "q": "Ton week-end K-pop idéal ? 🎧",
   "o": [
@@ -72,6 +72,97 @@
   }
  ],
  "posts": [
+  {
+   "id": "n183",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ATEEZ",
+   "title": "ATEEZ annonce « Aim for More », son 6e single japonais, pour le 10 février 🇯🇵",
+   "at": "2026-12-11T12:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "ATEEZ sortira « Aim for More » le 10 février : trois nouveaux titres japonais, dont un nouveau titre phare, plus les versions instrumentales, soit six pistes au total. Ce sera leur premier single japonais en sept mois, entre les dates de la tournée « Zero to All » à Tokyo (2 et 3 février) et à Kobe (13 et 14 février).",
+   "url": "https://www.koreaherald.com/article/10966873",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.01849c48815d42f580abc8b335a102c9_P1.jpg"
+  },
+  {
+   "id": "n184",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "ENHYPEN",
+   "title": "« Fever » d’ENHYPEN passe les 500 millions d’écoutes sur Spotify 🔥",
+   "at": "2026-12-11T12:00:00+09:00",
+   "c": "#f472b6",
+   "txt": "Selon Belift Lab, « Fever », titre de l’EP « Border: Carnival » sorti en avril 2021, vient de franchir les 500 millions d’écoutes sur Spotify. C’est le deuxième titre d’ENHYPEN à dépasser ce cap, après « Bite Me ». Le groupe est actuellement en tournée au Japon.",
+   "url": "https://www.koreaherald.com/article/10966791",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.b7026cf75e884a81a6f553e17c5d186d_P1.png"
+  },
+  {
+   "id": "n185",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "Mark (ex-NCT)",
+   "title": "Mark (ex-NCT) dépasse les 500 000 exemplaires en une semaine avec « WINDMILL » 💿",
+   "at": "2026-12-11T13:31:00+09:00",
+   "c": "#fbbf24",
+   "txt": "Son album solo « WINDMILL » s’est écoulé à 518 095 exemplaires en première semaine selon Hanteo, dont 452 613 dès le jour de sa sortie, le 4 décembre. Il a aussi atteint la 1re place du classement iTunes des albums dans sept pays et régions.",
+   "url": "https://starnewskorea.com/en/music/2026/12/11/2026121113291958015",
+   "src": "Star News Korea",
+   "img": "https://www.starnewskorea.com/og-card/en/2026121113291958015/1-20261211133145.jpg"
+  },
+  {
+   "id": "n186",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "LIGHTSUM",
+   "title": "LIGHTSUM se réinvente au Japon et teste la formule en Corée 🌸",
+   "at": "2026-12-11T17:49:00+09:00",
+   "c": "#34d399",
+   "txt": "Cinq ans après ses débuts, le groupe de Cube a misé sur un style d’idols à la japonaise : sa série documentaire « Re:Idol » a atteint la 2e place du classement quotidien d’albums de l’Oricon. De retour dans les émissions musicales coréennes depuis octobre, LIGHTSUM prépare son premier showcase japonais le 28 décembre, déjà complet.",
+   "url": "https://www.koreaherald.com/article/10967190",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.536deb9cc2484fb1909ba43e21334b5e_P1.jpg"
+  },
+  {
+   "id": "n187",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Super Junior-D&E",
+   "title": "Super Junior-D&E dévoile un teaser en noir et blanc de « FACE CHECK » 🖤",
+   "at": "2026-12-11T08:21:00+09:00",
+   "c": "#a78bfa",
+   "txt": "Le duo a publié un teaser en noir et blanc de son titre de pré-sortie « FACE CHECK », avec un extrait du refrain. Le MV sera dévoilé le 16 décembre, et l’album « THE 15/15 Part 1 » sortira en numérique le 4 janvier à 18 h (heure de Séoul).",
+   "url": "https://global.topstarnews.net/en/articleView.html?idxno=16298565",
+   "src": "Topstarnews",
+   "img": "https://cdn.topstarnews.net/news/photo/202612/16298565_2114159_2113_crop.jpg"
+  },
+  {
+   "id": "n188",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "The Black Label",
+   "title": "The Black Label fête ses 10 ans avec une collection anniversaire 🎁",
+   "at": "2026-12-11T09:00:00+09:00",
+   "c": "#fb7185",
+   "txt": "Pour son 10e anniversaire, l’agence de Teddy lance la collection « 2027 TheBlackLabel X Edition » : photobook, calendrier de bureau, posters, photocards, porte-clés, stickers et vêtements. Les articles sont en vente sur sa boutique en ligne jusqu’au 20 décembre.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/the-black-label-celebrates-10-years-with-exclusive-archive-collection-artist-merchandise/13018970",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13018997.jpg?imageId=13018997&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+  },
+  {
+   "id": "v75",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "tripleS Aura",
+   "title": "tripleS Aura sort « Dream Drip », son 1er single, aujourd’hui à 18 h (Séoul) 💧",
+   "at": "2026-12-11T18:00:00+09:00",
+   "c": "#60a5fa",
+   "txt": "Après le teaser publié à minuit le 10 décembre, la nouvelle unité ballade de tripleS dévoile « Dream Drip » ce vendredi à 18 h heure de Séoul (10 h à Paris). Un univers hivernal et rêveur pour quatre membres.",
+   "url": "https://www.youtube.com/results?search_query=tripleS+Aura+Dream+Drip+MV",
+   "src": "Recherche YouTube",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/092341/1796877685-triples-aura-dream-drip-teaser-header-1000x625.jpg"
+  },
   {
    "id": "n177",
    "kind": "news",
