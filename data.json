@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:46:50.363Z",
+ "updated": "2026-12-11T16:51:23.904Z",
  "poll": {
   "q": "Ton week-end K-pop idéal ? 🎧",
   "o": [
@@ -72,6 +72,58 @@
   }
  ],
  "posts": [
+  {
+   "id": "n192",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "oftheblue",
+   "title": "oftheblue : le futur boys band de JYP dévoile tous ses membres, débuts le 11 janvier 2027 💙",
+   "at": "2026-12-11T15:29:00+00:00",
+   "c": "#38bdf8",
+   "txt": "JYP Entertainment a révélé les visages de tous les membres d’oftheblue dans un nouveau trailer, « How to Bring Happiness ». On y voit les garçons choisir leurs prochaines activités avec un papier plié, entre pause thé et bonne humeur. Le nom vient de l’expression « out of the blue », réinterprétée pour évoquer liberté et jeunesse. Le groupe est préparé par SQU4D, la division à l’origine de NMIXX, et son début est annoncé pour le 11 janvier 2027.",
+   "url": "https://www.allkpop.com/video/2026/12/jyp-entertainments-upcoming-boy-group-oftheblue-unveils-all-members-in-dreamy-new-trailer",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/111029/1797002951_.jpg"
+  },
+  {
+   "id": "n191",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "MBC",
+   "title": "MBC dévoile ses K-dramas 2027 : Shin Min Ah, Song Kang, Lee Do Hyun… 📺",
+   "at": "2026-12-11T16:05:00+00:00",
+   "c": "#f472b6",
+   "txt": "La chaîne MBC a présenté sa programmation de K-dramas pour 2027, avec huit séries : « Wolves in Suits » (Jang Ki Yong, Oh Jung Se) ouvrira l’année, puis viendront entre autres « Wednesday, Thursday, Friday » (Shin Min Ah, Lee Jin Wook), « Good Boss, Bad Boss » (Lee Sung Kyung, Kim Do Hoon), « Destruction of the Earth » (Lee Do Hyun, Jeon So Nee) et « White Scandal » (Song Kang, Kim So Hyun). Le drama historique avec Park Eun Bin et Kim Jae Won est attendu pour le second semestre 2027. Les titres restent provisoires.",
+   "url": "https://www.allkpop.com/article/2026/12/mbc-unveils-2027-drama-lineup-featuring-shin-min-ah-kim-hee-sun-park-eun-bin-and-more",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/111047/1797004041-allkpop-header-photo.jpg"
+  },
+  {
+   "id": "n190",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "BABYMONSTER",
+   "title": "BABYMONSTER : leur scène des MAMA 2026 dépasse les 10 millions de vues 🔥",
+   "at": "2026-12-11T08:00:00+00:00",
+   "c": "#fb7185",
+   "txt": "Selon YG Entertainment, la vidéo de la performance de BABYMONSTER aux MAMA AWARDS 2026 a passé les 10 millions de vues sur la chaîne YouTube de Mnet. C’est la vidéo de scène la plus vue des deux jours de cérémonie, et le groupe garde cette place pour la deuxième année de suite. Elles y ont chanté « DESERVE » et « CHOOM ». Prochains rendez-vous : le SBS Gayo Daejeon le 25 décembre, puis Coachella en avril 2027.",
+   "url": "https://www.allkpop.com/article/2026/12/babymonster-pass-10-million-views-with-2026-mama-stage-most-viewed-for-second-straight-year",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/102122/1796955745-babymonster-mama-10m-header-1000x625.jpg"
+  },
+  {
+   "id": "n189",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "BTS · SEVENTEEN · TXT · ENHYPEN · LE SSERAFIM",
+   "title": "Tournées 2026 : cinq groupes HYBE font environ 70 % des revenus du top 10 K-pop 🎤",
+   "at": "2026-12-11T12:00:00+00:00",
+   "c": "#a78bfa",
+   "txt": "Dans le classement Billboard des tournées K-pop les plus rentables (shows du 1er octobre 2025 au 30 septembre 2026), BTS, SEVENTEEN, TOMORROW X TOGETHER, ENHYPEN et LE SSERAFIM occupent la moitié du top 10 et représentent environ 70 % des revenus de la liste. BTS est n°1 avec la tournée « ARIRANG » (586,3 millions de dollars, 3 millions de fans), devant le record de Beyoncé en 2023 selon l’article. Billboard note aussi que la part de la K-pop dans le Top 100 des tournées est passée de 2,8 % en 2024 à 11,9 % en 2026.",
+   "url": "https://www.allkpop.com/article/2026/12/bts-beats-beyoncs-record-as-hybe-acts-take-70-of-top-k-pop-tour-gross",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/110115/1796969735-bts-arirang-hybe-tour-70-header-1000x625.jpg"
+  },
   {
    "id": "n183",
    "kind": "news",
