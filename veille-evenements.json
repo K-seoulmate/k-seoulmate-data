@@ -229,6 +229,16 @@
    "cle": "https://www.fnacspectacles.com/event/d-awards-after-le-nama-22206393/|D-Awards After – Le Nama Paris (cérémonie D Awards annulée le 8/12, statut incertain)|2027-01-17",
    "statut": "refuse",
    "vu": "2026-12-11"
+  },
+  {
+   "cle": "https://www.cenon.fr/a-la-une/agenda/stage-de-urban-dance-kpop-house-shuflfe-mois-de-la-danse-2027|Stage de danse K-pop – Mois de la danse 2027 (Cenon)|2027-01-16",
+   "statut": "propose",
+   "vu": "2026-12-12"
+  },
+  {
+   "cle": "https://www.visiterlyon.com/sortir/l-agenda/musique-concerts/ateez|ATEEZ – World Tour 2027 « ZERO TO ALL » à la LDLC Arena|2027-04-04",
+   "statut": "propose",
+   "vu": "2026-12-12"
   }
  ],
  "candidats": [
@@ -758,6 +768,30 @@
    "price": "35 € à 59 €",
    "desc": "Un show K-pop avec chants et chorégraphies sur les plus gros tubes de la scène coréenne, à Amiens, pour les fans des Hauts-de-France qui veulent vivre l'ambiance d'un concert.",
    "url": "https://www.jds.fr/artistes/k-pop-superstars-32505_N"
+  },
+  {
+   "id": "v-20261212-1",
+   "city": "Bordeaux",
+   "by": "Mairie de Cenon / Office Culturel et d'Animation de Cenon",
+   "title": "Stage de danse K-pop – Mois de la danse 2027 (Cenon)",
+   "type": "cours",
+   "date": "2027-01-16",
+   "time": "14:00",
+   "venue": "Studio de danse Annie Cazou, complexe sportif de la Morlette, Cenon",
+   "price": "20–22 € (ateliers K-pop)",
+   "desc": "Un week-end pour apprendre des chorés K-pop en vrai studio, avec aussi des initiations shuffle et house le dimanche (gratuites). Ateliers dès 7 ans, ados et adultes : inscris-toi sur HelloAsso avec tes potes !",
+   "url": "https://www.cenon.fr/a-la-une/agenda/stage-de-urban-dance-kpop-house-shuflfe-mois-de-la-danse-2027"
+  },
+  {
+   "id": "v-20261212-2",
+   "city": "Lyon",
+   "by": "KQ Entertainment (d'après la presse)",
+   "title": "ATEEZ – World Tour 2027 « ZERO TO ALL » à la LDLC Arena",
+   "type": "live",
+   "date": "2027-04-04",
+   "venue": "LDLC Arena, Décines-Charpieu (Lyon)",
+   "desc": "ATEEZ revient en France avec sa tournée mondiale ZERO TO ALL : date unique à Lyon le dimanche 4 avril 2027. La vente générale a ouvert le 11 décembre, à toi de jouer pour les ATINY !",
+   "url": "https://www.visiterlyon.com/sortir/l-agenda/musique-concerts/ateez"
   }
  ]
 }
