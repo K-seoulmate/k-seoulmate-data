@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:52:16.578Z",
+ "updated": "2026-12-12T09:56:27.673Z",
  "poll": {
   "q": "Quel titre de la semaine tu écoutes en boucle ? 🎧",
   "o": [
@@ -62,6 +62,19 @@
   }
  ],
  "posts": [
+  {
+   "id": "n198",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "TOMORROW X TOGETHER",
+   "title": "TXT prend la parole à l'ONU : « Écoutez la voix des enfants » 🌍",
+   "at": "2026-12-12T05:00:00+00:00",
+   "c": "#a78bfa",
+   "txt": "Vendredi 11 décembre, TOMORROW X TOGETHER est monté sur la scène de l'Assemblée générale des Nations unies, à New York, pour les 80 ans de l'Unicef, dont le groupe est partenaire mondial pour la santé mentale des jeunes. Dans un discours d'environ cinq minutes en anglais, Soobin a rappelé que les enfants « ont besoin que les adultes les écoutent et, surtout, agissent », tandis que Yeonjun a invité les dirigeants à écouter les voix des jeunes et encouragé chacun à demander de l'aide en cas de difficulté. Un moment fort pour les MOA du monde entier 💜",
+   "url": "https://www.koreajoongangdaily.com/entertainment/tomorrow-x-together-urges-world-leaders-to-take-action-for-children-in-speech-at-united-nations/13019609",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13019617.jpg?imageId=13019617&x=16.99&y=33.82&cropw=63.11&croph=40.19&panox=16.99&panoy=33.82&panow=63.11&panoh=40.19&width=1200&height=683"
+  },
   {
    "id": "n193",
    "kind": "news",
