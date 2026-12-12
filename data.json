@@ -1,25 +1,15 @@
 {
- "updated": "2026-12-11T16:51:23.904Z",
+ "updated": "2026-12-12T04:52:16.578Z",
  "poll": {
-  "q": "Ton week-end K-pop idéal ? 🎧",
+  "q": "Quel titre de la semaine tu écoutes en boucle ? 🎧",
   "o": [
-   "Playlist et MV en boucle 🎶",
-   "Apprendre une choré 💃",
-   "Marathon K-drama sous la couette 📺",
-   "Un concert près de chez moi 🎤"
+   "Mingyu · Helelleh 💎",
+   "Kang Daniel · New Take 🎂",
+   "tripleS Aura · Dream Drip 💧",
+   "LIGHTSUM · Merry Kiss ❄️"
   ]
  },
  "events": [
-  {
-   "id": "e18",
-   "g": "verivery",
-   "type": "concert",
-   "title": "Concert à Paris, Bataclan",
-   "at": "2026-12-11T19:30:00+01:00",
-   "tbc": false,
-   "url": "https://75.agendaculturel.fr/concert/verivery-give-me-five-keep-that-vibe-2026.html",
-   "src": "Agenda Culturel"
-  },
   {
    "id": "e19",
    "g": "aespa",
@@ -72,6 +62,95 @@
   }
  ],
  "posts": [
+  {
+   "id": "n193",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "NouerA",
+   "title": "NouerA annonce son comeback avec le mini-album « TOAST » le 6 janvier 🥂",
+   "at": "2026-12-11T16:01:25+00:00",
+   "c": "#f472b6",
+   "txt": "NouerA dévoile la date de son retour : le mini-album « TOAST » sortira le 6 janvier à 18 h (heure de Séoul). Un teaser vient d'être publié pour lancer le compte à rebours. À noter dans ton calendrier K-pop de début d'année ! 🎶",
+   "url": "https://www.soompi.com/article/1896483wpp/nouera-announces-comeback-date-with-toast-teaser",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/12010111/nouera.jpeg"
+  },
+  {
+   "id": "n194",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "tripleS",
+   "title": "tripleS : Modhaus proteste contre l'usage de visuels du groupe dans une autre appli 📱",
+   "at": "2026-12-12T01:58:00+00:00",
+   "c": "#a78bfa",
+   "txt": "L'agence Modhaus explique que des images de tripleS figuraient sans autorisation sur la page de présentation de l'appli « DeCODE : CODE ZiGU », dont l'interface rappelle selon elle sa plateforme fan COSMO. Elle a envoyé une protestation formelle aux sociétés concernées et n'exclut pas des poursuites. Les images ont été remplacées après les signalements de fans.",
+   "url": "https://www.allkpop.com/article/2026/12/modhaus-warns-of-possible-legal-action-over-alleged-unauthorized-use-of-triples-images-and-platform-similarities",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/112037/1797039435-5c4e0191-24b1-4f83-8774-d5232e16d98b.jpeg"
+  },
+  {
+   "id": "n195",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Kim Woo Bin · Seo Eun Soo",
+   "title": "« GIFT » : Kim Woo Bin et Seo Eun Soo s'affrontent, batte de baseball à la main ⚾",
+   "at": "2026-12-11T02:16:00+00:00",
+   "c": "#fb923c",
+   "txt": "Dans le drama « GIFT », Kim Woo Bin joue un ancien entraîneur de lanceurs devenu coach d'une équipe de lycée classée dernière du pays. Les nouveaux épisodes sont disponibles ce week-end : son remaniement de l'équipe provoque un face-à-face tendu avec Seo Eun Soo, qui va jusqu'à saisir une batte.",
+   "url": "https://www.soompi.com/article/1896275wpp/kim-woo-bin-makes-seo-eun-soo-so-mad-she-picks-up-a-baseball-bat-in-gift",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/11111236/Gift_050a8f.jpg"
+  },
+  {
+   "id": "n196",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "IVE",
+   "title": "IVE chantera « Renegade » en direct pour la première fois à Istanbul 🎮",
+   "at": "2026-12-10T04:20:00+00:00",
+   "c": "#38bdf8",
+   "txt": "IVE ouvrira la finale du PUBG MOBILE Global Championship 2026 à Istanbul, du 11 au 13 décembre. Le groupe y interprétera pour la première fois sur scène « Renegade », le titre de la collaboration entre PUBG MOBILE et PUBG: BATTLEGROUNDS.",
+   "url": "https://www.allkpop.com/article/2026/12/ive-to-give-first-live-renegade-stage-at-pubg-mobile-global-championship-in-istanbul",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/092150/1796871029-ive-pubg-pmgc-istanbul-header-1000x625.jpg"
+  },
+  {
+   "id": "n197",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "Hearts2Hearts",
+   "title": "SM dépose des plaintes contre des publications de harcèlement visant Hearts2Hearts 🛡️",
+   "at": "2026-12-10T10:00:00+00:00",
+   "c": "#34d399",
+   "txt": "SM Entertainment annonce avoir déposé des plaintes pénales contre les auteurs de publications injurieuses et harcelantes visant Hearts2Hearts. L'agence dit surveiller aussi les messages diffusant de fausses informations et prévoit d'autres démarches.",
+   "url": "https://www.allkpop.com/article/2026/12/hearts2hearts-agency-sm-files-criminal-complaints-over-sexual-harassment-posts-vows-no-leniency",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/100115/1796883342-hearts2hearts-sm-legal-action-header-1000x625.jpg"
+  },
+  {
+   "id": "a36",
+   "kind": "soon",
+   "vtype": "Single",
+   "artist": "NAVILLERA",
+   "title": "NAVILLERA : le single « Mr.Nutcraker » arrive le 16 décembre 🎄",
+   "at": "2026-12-16T12:00:00+09:00",
+   "c": "#f87171",
+   "txt": "Selon le calendrier des sorties de Kpopping, NAVILLERA sort le single « Mr.Nutcraker » le 16 décembre, pile pour l'ambiance de Noël.",
+   "url": "https://kpopping.com/calendar",
+   "src": "Kpopping"
+  },
+  {
+   "id": "a37",
+   "kind": "soon",
+   "vtype": "Mini-album",
+   "artist": "H//PE Princess",
+   "title": "H//PE Princess : le mini-album « [ARCH//PE 365] » sort le 18 décembre 👑",
+   "at": "2026-12-18T12:00:00+09:00",
+   "c": "#c084fc",
+   "txt": "D'après le calendrier de Kpopping, H//PE Princess revient le 18 décembre avec le mini-album « [ARCH//PE 365] ».",
+   "url": "https://kpopping.com/calendar",
+   "src": "Kpopping"
+  },
   {
    "id": "n192",
    "kind": "news",
@@ -398,32 +477,6 @@
    "img": "https://newsimg.koreatimes.co.kr/2026/12/10/c77a5875-decc-43e2-b451-1a84453a9195.jpg"
   },
   {
-   "id": "n172",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Super Junior-D&E",
-   "title": "Super Junior-D&E annonce le calendrier de son album « THE 15/15 Part 1 » 🗓️",
-   "at": "2026-12-08T16:25:00+00:00",
-   "c": "#60a5fa",
-   "txt": "Pour les 15 ans de leurs débuts en duo, Donghae et Eunhyuk dévoilent leur programme : MV d’un titre de pré-sortie le 16 décembre, puis album et MV du titre phare le 4 janvier à 18 h (heure de Séoul). Un premier teaser a déjà été publié. 🎶",
-   "url": "https://www.soompi.com/article/1895346wpp/super-junior-de-announces-comeback-schedule-for-studio-album-the-15-15-part-1",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/09020808/Super-Junior-DE.jpeg"
-  },
-  {
-   "id": "n173",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "KATSEYE",
-   "title": "Sophia (KATSEYE) reprend ses activités et sera à Lollapalooza India 🎤",
-   "at": "2026-12-09T11:01:27+09:00",
-   "c": "#a78bfa",
-   "txt": "HYBE x Geffen Records a annoncé mercredi le retour de Sophia, en pause depuis fin août. Elle se produira avec KATSEYE à Lollapalooza India en janvier 2027 (tête d’affiche le 24 à Mumbai), mais manquera les trois dates américaines de début janvier. Le groupe annonce aussi un concert en plein air à Hambourg en août.",
-   "url": "https://www.koreaherald.com/article/10963724",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/09/news-p.v1.20261209.e54b49375c6145cdb9e2e4db97c9059c_P1.jpg"
-  },
-  {
    "id": "n166",
    "kind": "news",
    "vtype": "Actu",
@@ -437,19 +490,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/09123000/chani.jpg"
   },
   {
-   "id": "n167",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS · Jennie · NMIXX",
-   "title": "Billboard : BTS, Jennie et NMIXX dans les 100 meilleurs titres de 2026 🎵",
-   "at": "2026-12-08T19:32:00+00:00",
-   "c": "#f472b6",
-   "txt": "Billboard a publié sa liste « The 100 Best Songs of 2026 ». « SWIM » de BTS se classe n°40, « Dracula » de Jennie avec Tame Impala n°52, et « Crescendo » de NMIXX n°87. La rédaction salue notamment le groove de « SWIM » 🎧",
-   "url": "https://www.soompi.com/article/1895371wpp/bts-jennie-and-nmixx-make-billboards-the-100-best-songs-of-2026-list",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/09063203/BTS-Jennie-NMIXX.jpg"
-  },
-  {
    "id": "v70",
    "kind": "video",
    "vtype": "Album",
@@ -461,32 +501,6 @@
    "url": "https://www.youtube.com/results?search_query=1VERSE+UNCHARTED+MV",
    "src": "Recherche YouTube",
    "img": "https://kpop-france.com/wp-content/uploads/2026/12/1verse-uncharted-mini-album-officiel.webp"
-  },
-  {
-   "id": "n164",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS",
-   "title": "BTS dans le top 10 des artistes de l'année selon Genius 🏆",
-   "at": "2026-12-09T11:23:34+09:00",
-   "c": "#8b5cf6",
-   "txt": "BTS est le seul groupe K-pop du top 10 des artistes de l'année de la plateforme Genius, aux côtés de Taylor Swift, Drake et Olivia Rodrigo. Son album « Arirang » remonte de dix places au Billboard 200 (n°55) et « Swim » est 44e du Global 200. La tournée mondiale « Arirang » est aussi n°1 du classement Top Tours de Billboard.",
-   "url": "https://www.koreaherald.com/article/10963799",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/09/news-p.v1.20261209.a72df8eeefe543029747de2da77e8d2f_P1.jpg"
-  },
-  {
-   "id": "n165",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "ATEEZ",
-   "title": "ATEEZ ajoute une 2e date à Lyon, la billetterie ouvre cette semaine 🎟️",
-   "at": "2026-12-08T15:15:00+00:00",
-   "c": "#f59e0b",
-   "txt": "Après le 4 avril, ATEEZ jouera aussi le 5 avril 2027 à la LDLC Arena (Décines-Charpieu) pour sa tournée « ZERO TO ALL ». Places à partir de 84 €. Prévente de la 2e date le jeudi 10 décembre, vente générale pour les deux dates le vendredi 11 décembre.",
-   "url": "https://www.k-world.fr/une-seconde-date-a-lyon-pour-ateez/",
-   "src": "K World",
-   "img": "https://www.k-world.fr/wp-content/uploads/kworld-kpop-ateez-concert-lyon-france-europe-paris-1-1024x1024.jpeg"
   },
   {
    "id": "cl-20261209",
@@ -515,32 +529,6 @@
    "img": "https://www.k-world.fr/wp-content/uploads/kworld-kpop-ateez-concert-lyon-france-europe-paris-1-1024x1024.jpeg"
   },
   {
-   "id": "n158",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "D Awards",
-   "title": "D Awards 2027 : l’édition parisienne est annulée, la cérémonie aura lieu en Corée 🇰🇷",
-   "at": "2026-12-08T02:37:02+00:00",
-   "c": "#f472b6",
-   "txt": "Les organisateurs annulent l’édition parisienne des D Awards prévue les 15 et 16 janvier 2027 au Plenitude Arena, en raison de contraintes de calendrier liées au line-up. La cérémonie se tiendra le 16 janvier 2027 à l’Incheon Namdong Gymnasium (Corée). Au programme : Jihyo (animatrice), TXT, P1Harmony, WayV, ALPHA DRIVE ONE et d’autres. Les billets des 15 et 16 janvier sont annulés et remboursés automatiquement.",
-   "url": "https://www.soompi.com/article/1894887wpp/d-awards-2027-cancels-paris-edition-announces-new-venue-and-lineup",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/08112150/D-awards-2027-.jpg"
-  },
-  {
-   "id": "v67",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "CHUU",
-   "title": "CHUU dévoile « Christmas Tree », son 1er titre de Noël 🎄",
-   "at": "2026-12-08T18:00:00+09:00",
-   "c": "#2dd4bf",
-   "txt": "Chuu sort le single numérique « Christmas Tree », un titre pour les fans avec des cordes chaleureuses et un refrain facile à chanter. Elle a participé à l’écriture, à la composition et au concept du MV. C’est sa 1re sortie solo depuis 11 mois.",
-   "url": "https://www.youtube.com/results?search_query=CHUU+Christmas+Tree+MV",
-   "src": "Recherche YouTube",
-   "img": "https://images.khan.co.kr/article/2026/12/08/news-p.v1.20261208.b18a041c4d7c4b009a533b4c903f61f2_P1.jpg"
-  },
-  {
    "id": "v68",
    "kind": "video",
    "vtype": "MV",
@@ -554,58 +542,6 @@
    "img": "https://cdn.topstarnews.net/news/photo/202612/16295372_2110363_2037_crop.jpg"
   },
   {
-   "id": "n155",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "BABYMONSTER",
-   "title": "L'album « DRIP » de BABYMONSTER atteint 1 milliard d'écoutes sur Spotify 🚀",
-   "at": "2026-12-08T11:18:00+09:00",
-   "c": "#fb923c",
-   "txt": "Selon YG Entertainment, le 1er album studio de BABYMONSTER, « DRIP », cumule désormais 1 milliard d'écoutes sur Spotify. Le titre « DRIP » dépasse à lui seul les 300 millions, et le groupe compte 9,66 millions d'abonnés sur la plateforme.",
-   "url": "https://www.starnewskorea.com/en/music/2026/12/08/2026120811180340763",
-   "src": "Star News Korea",
-   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026120811180340763_1.jpg"
-  },
-  {
-   "id": "n157",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "TWICE (Jihyo)",
-   "title": "Jihyo sort son 1er titre depuis son départ de JYP et ira à Viña del Mar 🇨🇱",
-   "at": "2026-12-08T11:20:35+09:00",
-   "c": "#f472b6",
-   "txt": "Jihyo a ouvert une chaîne YouTube la semaine dernière, puis sorti « On My Way », première sortie depuis son départ de JYP Entertainment. Elle se produira aussi en février au festival de Viña del Mar 2027, première soliste K-pop à y participer.",
-   "url": "https://www.koreaherald.com/article/10962373",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.dca688e9134e4a53bcf645bf38745500_P1.jpg"
-  },
-  {
-   "id": "v65",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "MJ (ASTRO)",
-   "title": "MJ (ASTRO) sort son single spécial « Whale on the Asphalt » 🐳",
-   "at": "2026-12-07T18:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "MJ d'ASTRO dévoile un single de fin d'année au son band rafraîchissant. Le message : ce qui semble impossible dans la réalité peut devenir possible dans l'imagination, un encouragement à oser rêver. À écouter dès maintenant !",
-   "url": "https://www.youtube.com/results?search_query=MJ+ASTRO+Whale+on+the+Asphalt",
-   "src": "Recherche YouTube",
-   "img": "https://images.khan.co.kr/article/2026/12/07/news-p.v1.20261207.1db2827a4c634bc8b7fc87b08cba135d_P1.jpg"
-  },
-  {
-   "id": "v66",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "TWICE (Jihyo)",
-   "title": "Jihyo (TWICE) dévoile « On My Way », une ballade acoustique 🎶",
-   "at": "2026-12-07T18:00:00+09:00",
-   "c": "#fb7185",
-   "txt": "Jihyo a participé à l'écriture de « On My Way », une ballade acoustique pensée pour réconforter dans les moments difficiles. Un titre surprise sorti ce lundi.",
-   "url": "https://www.youtube.com/results?search_query=Jihyo+On+My+Way",
-   "src": "Recherche YouTube",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.dca688e9134e4a53bcf645bf38745500_P1.jpg"
-  },
-  {
    "id": "a35",
    "kind": "soon",
    "vtype": "Album japonais",
@@ -616,19 +552,6 @@
    "txt": "ITZY sortira « ALL IN », un best-of japonais, le 22 décembre selon le calendrier des comebacks. Date et horaire susceptibles d'évoluer.",
    "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
    "src": "KpopComebacks"
-  },
-  {
-   "id": "n152",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "CORTIS",
-   "title": "« RedRed » de CORTIS dépasse les 300 millions d'écoutes sur Spotify 🚀",
-   "at": "2026-12-07T10:34:56+09:00",
-   "c": "#fb923c",
-   "txt": "Selon son label Big Hit Music, « RedRed » a franchi les 300 millions de streams vendredi : c'est le premier titre d'un boys band débuté ces cinq dernières années à atteindre ce cap. L'EP « Greengreen », dont il est issu, approche les 600 millions d'écoutes. Il s'était vendu à plus de 2,3 millions d'exemplaires dès sa première semaine et avait atteint le n°3 du Billboard 200.",
-   "url": "https://www.koreaherald.com/article/10961027",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/07/news-p.v1.20261207.6f3667ee517f478c9318d956954f039f_P1.jpg"
   },
   {
    "id": "c5",
@@ -775,19 +698,6 @@
    "src": "KpopComebacks"
   },
   {
-   "id": "n139",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "ATEEZ (Seonghwa)",
-   "title": "Un témoignage sur Seonghwa (ATEEZ) et les enfants d'un orphelinat émeut les fans 💙",
-   "at": "2026-12-05T00:00:00+01:00",
-   "c": "#60a5fa",
-   "txt": "Selon un témoignage posté sur le forum coréen Theqoo et relayé par K-Sélection, Seonghwa rendrait régulièrement visite à un orphelinat malgré sa tournée : il aurait participé à une journée sportive en mai, partagé des repas et des anniversaires avec les enfants. Une employée le décrit comme « toujours sincère et attentionné avec les enfants ». Témoignage non commenté par l'agence ; les internautes saluent le temps qu'il leur consacre.",
-   "url": "https://altselection.ouest-france.fr/un-temoignage-sur-seonghwa-ateez-emeut-les-internautes/",
-   "src": "K-Sélection (Ouest-France)",
-   "img": "https://altselection.ouest-france.fr/wp-content/uploads/2026/12/Un-temoignage-sur-Seonghwa-ATEEZ-emeut-les-internautes.jpeg"
-  },
-  {
    "id": "a34",
    "kind": "soon",
    "vtype": "Album numérique",
@@ -863,19 +773,6 @@
    "img": "https://images.khan.co.kr/article/2026/12/08/news-p.v1.20261208.1a977255013b4649b1710d1daa625db2_P1.jpg"
   },
   {
-   "id": "n160",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "RIIZE",
-   "title": "SM met en garde contre les rassemblements dangereux autour de RIIZE 🚗",
-   "at": "2026-12-08T09:52:22+00:00",
-   "c": "#f59e0b",
-   "txt": "SM Entertainment indique que de grandes foules se sont formées aux déplacements non officiels de RIIZE, en Corée et à l'étranger. Un tournage prévu à New York avec les fans a été annulé le mois dernier pour des raisons de sécurité. L'agence demande à chacun de respecter les membres et la sécurité de tous.",
-   "url": "https://www.soompi.com/article/1895292wpp/sm-entertainment-warns-of-legal-action-against-those-who-threaten-riizes-safety",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/08185217/riize-2026.jpg"
-  },
-  {
    "id": "n168",
    "kind": "news",
    "vtype": "Actu",
@@ -887,32 +784,6 @@
    "url": "https://www.koreaherald.com/article/10964058",
    "src": "Korea Herald",
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/09/news-p.v1.20261209.4cf565b3c93d444da5c1190f6dc3fb37_P1.jpg"
-  },
-  {
-   "id": "n169",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "NewJeans (Minji)",
-   "title": "Minji (NewJeans) et le drama : ADOR dit que rien n'est encore décidé 🎬",
-   "at": "2026-12-09T00:24:45+00:00",
-   "c": "#f472b6",
-   "txt": "Un média coréen a annoncé que Minji tiendrait un rôle principal dans un drama sur les années 1990. L'agence ADOR a répondu que sa participation à un projet n'est « pas encore décidée ». Pour rappel, l'agence a indiqué le 8 décembre que Minji prévoit de débuter comme actrice, que Haerin et Hyein sortiront un album à deux au premier semestre 2027 et que Hanni continuera en solo ✨",
-   "url": "https://www.soompi.com/article/1895432wpp/newjeans-minji-reported-to-star-in-new-drama-ador-responds",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/09092401/Minji.jpeg"
-  },
-  {
-   "id": "n170",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ALPHA DRIVE ONE",
-   "title": "ALPHA DRIVE ONE fête sa 1re année avec un fan-event et un début au Japon 🎉",
-   "at": "2026-12-09T11:47:52+09:00",
-   "c": "#fbbf24",
-   "txt": "Pour son 1er anniversaire de début, le groupe de sept membres organise le 17 janvier à Séoul un fan-event sur le thème du camping, en deux sessions. Son 1er single japonais, qui marque ses débuts officiels au Japon, est prévu le 27 janvier avec un showcase à Tokyo. Rappel : son EP « Euphoria » s'est écoulé à plus de 1,44 million d'exemplaires en première semaine 🔥",
-   "url": "https://www.koreaherald.com/article/10963913",
-   "src": "Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/09/news-p.v1.20261209.5041d0e261094645babbe8018fc2e58b_P1.jpg"
   }
  ],
  "dramas": [
@@ -1044,7 +915,7 @@
    "pf": "Disney+",
    "st": "airing",
    "at": "2026-11-18T12:00:00+09:00",
-   "sched": "En cours · ép. 7 le 18 nov.",
+   "sched": "Finale diffusé le 9 déc. · 10 épisodes",
    "cast": "Ji Chang-wook, Imada Mio",
    "txt": "Une romance pleine de douceur à suivre sur Disney+ chaque semaine 🍓",
    "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-k-drama-ott-releases-this-week-nov-16-22-the-blue-road-good-partner-crash-season-2-on-netflix-disney-and-more",
