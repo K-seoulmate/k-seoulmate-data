@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:52:16.531Z",
+  "updated": "2026-12-13T09:51:20.512Z",
   "poll": {
     "q": "Ton dimanche K-pop idéal ? 🎶",
     "o": [
@@ -62,6 +62,32 @@
     }
   ],
   "posts": [
+    {
+      "id": "n204",
+      "kind": "news",
+      "vtype": "Actu",
+      "artist": "ATEEZ",
+      "title": "ATEEZ annonce son 6e single japonais « AIM FOR MORE » pour le 10 février 🏴‍☠️",
+      "at": "2026-12-10T23:57:00+00:00",
+      "c": "#38bdf8",
+      "txt": "Après leur grand prix aux AAA 2026, ATEEZ vise le Japon : le 6e single japonais du groupe, « AIM FOR MORE », sort le 10 février 2027. Il contient six pistes (versions instrumentales comprises), dont trois titres originaux en japonais avec le titre principal. Le groupe a aussi confirmé des dates à Tokyo (2 et 3) et à Kobe (13 et 14) pour sa tournée mondiale « ZERO TO ALL » en 2027.",
+      "url": "https://www.starnewskorea.com/en/music/2026/12/11/2026121108490177355",
+      "src": "Star News Korea",
+      "img": "https://www.starnewskorea.com/og-card/en/2026121108490177355/1-20261211085702.jpg"
+    },
+    {
+      "id": "n205",
+      "kind": "news",
+      "vtype": "Coulisses",
+      "artist": "G-DRAGON",
+      "title": "G-Dragon : son agence assure que son contrat reste valide",
+      "at": "2026-12-11T00:53:43+00:00",
+      "c": "#f472b6",
+      "txt": "Galaxy Corporation a publié une deuxième déclaration le 10 décembre : le contrat exclusif de G-Dragon est toujours en vigueur et les informations sur des discussions avec une autre agence seraient sans fondement. L'agence précise que les deux parties travaillent ensemble sur de nouvelles musiques et des projets internationaux, sans détailler les termes du contrat. Elle demande aux fans de ne pas relayer les infos non confirmées.",
+      "url": "https://www.soompi.com/article/1896200wpp/g-dragons-agency-threatens-legal-action-against-false-rumors-about-his-contract",
+      "src": "Soompi",
+      "img": "https://0.soompi.io/wp-content/uploads/2026/12/11095155/G-Dragon.jpg"
+    },
     {
       "id": "n201",
       "kind": "news",
