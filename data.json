@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12T16:46:35.646Z",
+ "updated": "2026-12-13T04:52:16.531Z",
  "poll": {
-  "q": "Quel titre de la semaine tu écoutes en boucle ? 🎧",
+  "q": "Ton dimanche K-pop idéal ? 🎶",
   "o": [
-   "Mingyu · Helelleh 💎",
-   "Kang Daniel · New Take 🎂",
-   "tripleS Aura · Dream Drip 💧",
-   "LIGHTSUM · Merry Kiss ❄️"
+   "Binge d'un K-drama 📺",
+   "Playlist et danse dans ma chambre 💃",
+   "MV et lives en boucle 🎬",
+   "Sortie entre fans 🤝"
   ]
  },
  "events": [
@@ -62,6 +62,45 @@
   }
  ],
  "posts": [
+  {
+   "id": "n201",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "TOMORROW X TOGETHER",
+   "title": "TXT fait ses débuts au Jingle Ball Tour d'iHeartRadio aux États-Unis 🎄",
+   "at": "2026-12-13T01:36:00+00:00",
+   "c": "#f472b6",
+   "txt": "Pour la première fois, TXT rejoint la tournée Jingle Ball d'iHeartRadio, avec trois étapes : New York le 11 décembre, Boston le 13 et Washington D.C. le 14. Yeonjun figure aussi à l'affiche. Un beau coup d'envoi avant les fêtes. ✨",
+   "url": "https://www.allkpop.com/article/2026/12/tomorrow-x-together-to-make-jingle-ball-tour-debut",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/122032/1797125560-allkpop-92.png"
+  },
+  {
+   "id": "n202",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "SUPER JUNIOR-D&E",
+   "title": "Super Junior-D&E annonce son 2e album « THE 15/15 Part 1 » pour le 4 janvier 💙",
+   "at": "2026-12-12T22:16:00+00:00",
+   "c": "#38bdf8",
+   "txt": "Donghae et Eunhyuk sortiront leur 2e album complet le 4 janvier 2027 à 18 h (Séoul) pour les 15 ans de la sous-unité. Le MV du titre « FACE CHECK » est prévu le 16 décembre à 18 h, avec photos concept et medley à venir.",
+   "url": "https://www.allkpop.com/article/2026/12/super-junior-de-announces-the-release-of-their-second-full-length-album-commemorating-their-15th-anniversary",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/121655/1797112524-image.png"
+  },
+  {
+   "id": "n203",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "RESCENE · IVE · BLACKPINK",
+   "title": "Classement de décembre des girl groups : RESCENE prend la 1re place 🏆",
+   "at": "2026-12-13T04:06:47+00:00",
+   "c": "#fb923c",
+   "txt": "Dans le classement de réputation des girl groups de décembre, RESCENE arrive en tête, devant IVE, BLACKPINK, ILLIT et aespa. Un podium qui fait déjà beaucoup réagir les fans. 💬",
+   "url": "https://www.soompi.com/article/1896650wpp/december-girl-group-brand-reputation-rankings-announced-9",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/13130600/RESCENE-BLACKPINK-IVE.jpg"
+  },
   {
    "id": "n199",
    "kind": "news",
@@ -154,45 +193,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/112037/1797039435-5c4e0191-24b1-4f83-8774-d5232e16d98b.jpeg"
   },
   {
-   "id": "n195",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Kim Woo Bin · Seo Eun Soo",
-   "title": "« GIFT » : Kim Woo Bin et Seo Eun Soo s'affrontent, batte de baseball à la main ⚾",
-   "at": "2026-12-11T02:16:00+00:00",
-   "c": "#fb923c",
-   "txt": "Dans le drama « GIFT », Kim Woo Bin joue un ancien entraîneur de lanceurs devenu coach d'une équipe de lycée classée dernière du pays. Les nouveaux épisodes sont disponibles ce week-end : son remaniement de l'équipe provoque un face-à-face tendu avec Seo Eun Soo, qui va jusqu'à saisir une batte.",
-   "url": "https://www.soompi.com/article/1896275wpp/kim-woo-bin-makes-seo-eun-soo-so-mad-she-picks-up-a-baseball-bat-in-gift",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/11111236/Gift_050a8f.jpg"
-  },
-  {
-   "id": "n196",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "IVE",
-   "title": "IVE chantera « Renegade » en direct pour la première fois à Istanbul 🎮",
-   "at": "2026-12-10T04:20:00+00:00",
-   "c": "#38bdf8",
-   "txt": "IVE ouvrira la finale du PUBG MOBILE Global Championship 2026 à Istanbul, du 11 au 13 décembre. Le groupe y interprétera pour la première fois sur scène « Renegade », le titre de la collaboration entre PUBG MOBILE et PUBG: BATTLEGROUNDS.",
-   "url": "https://www.allkpop.com/article/2026/12/ive-to-give-first-live-renegade-stage-at-pubg-mobile-global-championship-in-istanbul",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/092150/1796871029-ive-pubg-pmgc-istanbul-header-1000x625.jpg"
-  },
-  {
-   "id": "n197",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "Hearts2Hearts",
-   "title": "SM dépose des plaintes contre des publications de harcèlement visant Hearts2Hearts 🛡️",
-   "at": "2026-12-10T10:00:00+00:00",
-   "c": "#34d399",
-   "txt": "SM Entertainment annonce avoir déposé des plaintes pénales contre les auteurs de publications injurieuses et harcelantes visant Hearts2Hearts. L'agence dit surveiller aussi les messages diffusant de fausses informations et prévoit d'autres démarches.",
-   "url": "https://www.allkpop.com/article/2026/12/hearts2hearts-agency-sm-files-criminal-complaints-over-sexual-harassment-posts-vows-no-leniency",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/100115/1796883342-hearts2hearts-sm-legal-action-header-1000x625.jpg"
-  },
-  {
    "id": "a36",
    "kind": "soon",
    "vtype": "Single",
@@ -269,45 +269,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/110115/1796969735-bts-arirang-hybe-tour-70-header-1000x625.jpg"
   },
   {
-   "id": "n183",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ATEEZ",
-   "title": "ATEEZ annonce « Aim for More », son 6e single japonais, pour le 10 février 🇯🇵",
-   "at": "2026-12-11T12:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "ATEEZ sortira « Aim for More » le 10 février : trois nouveaux titres japonais, dont un nouveau titre phare, plus les versions instrumentales, soit six pistes au total. Ce sera leur premier single japonais en sept mois, entre les dates de la tournée « Zero to All » à Tokyo (2 et 3 février) et à Kobe (13 et 14 février).",
-   "url": "https://www.koreaherald.com/article/10966873",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.01849c48815d42f580abc8b335a102c9_P1.jpg"
-  },
-  {
-   "id": "n184",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "ENHYPEN",
-   "title": "« Fever » d’ENHYPEN passe les 500 millions d’écoutes sur Spotify 🔥",
-   "at": "2026-12-11T12:00:00+09:00",
-   "c": "#f472b6",
-   "txt": "Selon Belift Lab, « Fever », titre de l’EP « Border: Carnival » sorti en avril 2021, vient de franchir les 500 millions d’écoutes sur Spotify. C’est le deuxième titre d’ENHYPEN à dépasser ce cap, après « Bite Me ». Le groupe est actuellement en tournée au Japon.",
-   "url": "https://www.koreaherald.com/article/10966791",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.b7026cf75e884a81a6f553e17c5d186d_P1.png"
-  },
-  {
-   "id": "n185",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "Mark (ex-NCT)",
-   "title": "Mark (ex-NCT) dépasse les 500 000 exemplaires en une semaine avec « WINDMILL » 💿",
-   "at": "2026-12-11T13:31:00+09:00",
-   "c": "#fbbf24",
-   "txt": "Son album solo « WINDMILL » s’est écoulé à 518 095 exemplaires en première semaine selon Hanteo, dont 452 613 dès le jour de sa sortie, le 4 décembre. Il a aussi atteint la 1re place du classement iTunes des albums dans sept pays et régions.",
-   "url": "https://starnewskorea.com/en/music/2026/12/11/2026121113291958015",
-   "src": "Star News Korea",
-   "img": "https://www.starnewskorea.com/og-card/en/2026121113291958015/1-20261211133145.jpg"
-  },
-  {
    "id": "n186",
    "kind": "news",
    "vtype": "Coulisses",
@@ -321,32 +282,6 @@
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.536deb9cc2484fb1909ba43e21334b5e_P1.jpg"
   },
   {
-   "id": "n187",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Super Junior-D&E",
-   "title": "Super Junior-D&E dévoile un teaser en noir et blanc de « FACE CHECK » 🖤",
-   "at": "2026-12-11T08:21:00+09:00",
-   "c": "#a78bfa",
-   "txt": "Le duo a publié un teaser en noir et blanc de son titre de pré-sortie « FACE CHECK », avec un extrait du refrain. Le MV sera dévoilé le 16 décembre, et l’album « THE 15/15 Part 1 » sortira en numérique le 4 janvier à 18 h (heure de Séoul).",
-   "url": "https://global.topstarnews.net/en/articleView.html?idxno=16298565",
-   "src": "Topstarnews",
-   "img": "https://cdn.topstarnews.net/news/photo/202612/16298565_2114159_2113_crop.jpg"
-  },
-  {
-   "id": "n188",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "The Black Label",
-   "title": "The Black Label fête ses 10 ans avec une collection anniversaire 🎁",
-   "at": "2026-12-11T09:00:00+09:00",
-   "c": "#fb7185",
-   "txt": "Pour son 10e anniversaire, l’agence de Teddy lance la collection « 2027 TheBlackLabel X Edition » : photobook, calendrier de bureau, posters, photocards, porte-clés, stickers et vêtements. Les articles sont en vente sur sa boutique en ligne jusqu’au 20 décembre.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/the-black-label-celebrates-10-years-with-exclusive-archive-collection-artist-merchandise/13018970",
-   "src": "Korea JoongAng Daily",
-   "img": "https://image.koreajoongangdaily.com/13018997.jpg?imageId=13018997&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
-  },
-  {
    "id": "v75",
    "kind": "video",
    "vtype": "Single",
@@ -358,84 +293,6 @@
    "url": "https://www.youtube.com/results?search_query=tripleS+Aura+Dream+Drip+MV",
    "src": "Recherche YouTube",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/092341/1796877685-triples-aura-dream-drip-teaser-header-1000x625.jpg"
-  },
-  {
-   "id": "n177",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS · TWICE · SEVENTEEN",
-   "title": "Billboard dévoile les 10 tournées K-pop les plus rentables de 2026 🎤",
-   "at": "2026-12-11T03:38:49+00:00",
-   "c": "#f472b6",
-   "txt": "Billboard a publié le 10 décembre son classement des 10 tournées K-pop les plus rentables de 2026. La K-pop pèse 11,9 % des recettes des 100 plus grandes tournées, tous genres confondus, un record face aux 2,8 % de 2024. BTS domine avec 586,3 millions de dollars, devant TWICE (183,9 M$) et SEVENTEEN (92,4 M$). 🔥",
-   "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/11123524/BTS-TWICE-SEVENTEEN-1.jpg"
-  },
-  {
-   "id": "n178",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "tripleS (SoHyun)",
-   "title": "SoHyun (tripleS) fait une pause d’environ un mois pour se rétablir 💜",
-   "at": "2026-12-11T04:05:08+00:00",
-   "c": "#a78bfa",
-   "txt": "L’agence MODHAUS indique que SoHyun a été opérée d’une appendicite aiguë et que son équipe médicale recommande un repos prolongé. Elle suspend donc ses activités pendant environ un mois, la santé de l’artiste restant la priorité. Les dates des prochains fansigns seront communiquées par les revendeurs. Bon rétablissement à elle ! 🌷",
-   "url": "https://www.soompi.com/article/1896352wpp/tripless-sohyun-to-go-on-temporary-hiatus-to-recover-from-surgery",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/11130316/SoHyun.jpeg"
-  },
-  {
-   "id": "n179",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "SEVENTEEN (Mingyu)",
-   "title": "Mingyu (SEVENTEEN) offre à ses fans « Helelleh », un single surprise 🎁",
-   "at": "2026-12-10T06:11:00+00:00",
-   "c": "#38bdf8",
-   "txt": "Pledis Entertainment a annoncé la sortie surprise de « Helelleh », single numérique de Mingyu, le 10 décembre à 18 h (heure de Séoul), avec un MV. Le titre est de style EDM, avec un beat sobre et des basses dynamiques. Mingyu, actuellement en service militaire alternatif, en a écrit seul les paroles et a participé à la composition : un cadeau pour les CARATs. 💎",
-   "url": "https://en.koreadaily.com/seventeen-mingyu-helelleh-release/",
-   "src": "The Korea Daily",
-   "img": "https://en.koreadaily.com/wp-content/uploads/2026/12/202612101039778987_6b1a3f007f754.jpg"
-  },
-  {
-   "id": "n180",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Kang Daniel",
-   "title": "Kang Daniel sort « New Take », cinq titres réarrangés pour son anniversaire 🎂",
-   "at": "2026-12-10T05:05:00+00:00",
-   "c": "#fb923c",
-   "txt": "Le 10 décembre à 18 h (heure de Séoul), jour de son anniversaire, Kang Daniel a sorti l’album « New Take ». Il réunit cinq de ses anciens titres réarrangés, dont plusieurs en versions live avec groupe et une version pop classique de « Blue ». Une belle occasion de redécouvrir son parcours solo depuis 2019. 🎶",
-   "url": "https://www.koreajoongangdaily.com/entertainment/kang-daniel-revisits-hits-on-birthday-release/13016606",
-   "src": "Korea JoongAng Daily",
-   "img": "https://image.koreajoongangdaily.com/13016650.jpg?imageId=13016650&x=0&y=32.04&cropw=100&croph=47.78&panox=0&panoy=32.04&panow=100&panoh=47.78&width=1200&height=683"
-  },
-  {
-   "id": "n181",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "KEYVITUP",
-   "title": "KEYVITUP double ses ventes de première semaine et vise le Rookie Award aux Golden Disc 🏆",
-   "at": "2026-12-11T02:00:00+00:00",
-   "c": "#34d399",
-   "txt": "Avec son 2e EP « NA-GARI », KEYVITUP a doublé ses ventes de première semaine par rapport à sa sortie précédente. L’EP a aussi atteint le n°5 de l’iTunes Thaïlande (albums) et le groupe est nommé dans la catégorie Rookie Award des 41es Golden Disc Awards, en janvier. Le magazine DAZED a même placé le titre dans sa liste des 20 meilleures chansons K-pop de l’année. 💫",
-   "url": "https://www.allkpop.com/article/2026/12/keyvitup-double-first-week-sales-with-na-gari-and-land-golden-disc-rookie-nomination",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/101853/1796946823-keyvitup-na-gari-header-1000x625.jpg"
-  },
-  {
-   "id": "n182",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Jung Seung Hwan",
-   "title": "Jung Seung Hwan sort « Flutter », sa dernière sortie sous Antenna 🎤",
-   "at": "2026-12-10T20:43:00+00:00",
-   "c": "#facc15",
-   "txt": "Jung Seung Hwan dévoile le 11 décembre le single numérique « Flutter », son premier nouveau titre depuis environ sept mois et sa dernière sortie avec le label Antenna, qu’il quitte fin décembre. Le titre accompagne son concert des dix ans de carrière à Séoul, du 11 au 13 décembre. 🎶",
-   "url": "https://www.allkpop.com/article/2026/12/jung-seung-hwan-to-release-new-single-flutter-on-december-11-his-final-release-under-antenna",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/101529/1796934593-allkpop-header-photo.jpg"
   },
   {
    "id": "v73",
@@ -464,45 +321,6 @@
    "img": "https://image.koreajoongangdaily.com/13016650.jpg?imageId=13016650&x=0&y=32.04&cropw=100&croph=47.78&panox=0&panoy=32.04&panow=100&panoh=47.78&width=1200&height=683"
   },
   {
-   "id": "n174",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "TWICE (Momo)",
-   "title": "Momo (TWICE) dévoile les visuels de son 1er photobook solo 📸",
-   "at": "2026-12-09T12:00:00+01:00",
-   "c": "#f472b6",
-   "txt": "Momo de TWICE présente les visuels de son premier photobook solo « Yes, I am MOMO. » : 254 pages, en versions Silver et Black, avec 50 exemplaires de la 1re impression contenant une photocard dédicacée. Les précommandes ont ouvert le 4 décembre et les premières expéditions sont attendues fin décembre. 💜",
-   "url": "https://kpop-france.com/momo-twice-photobook-yes-i-am-momo/",
-   "src": "Kpop France",
-   "img": "https://kpop-france.com/wp-content/uploads/2026/12/momo-photobook-yes-i-am-momo.jpg"
-  },
-  {
-   "id": "n175",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Stray Kids (Hyunjin)",
-   "title": "Hyunjin (Stray Kids) sort « LAUNDRY LAB », un court métrage qu’il a réalisé 🎬",
-   "at": "2026-12-09T12:00:00+01:00",
-   "c": "#38bdf8",
-   "txt": "Hyunjin de Stray Kids a publié le 9 décembre « LAUNDRY LAB », un court métrage qu’il a réalisé et dans lequel il joue. Les taches y servent de métaphore à ce que l’on essaie d’effacer. Il est disponible sur sa nouvelle chaîne YouTube personnelle et a été relayé le jour même par le compte officiel de Stray Kids.",
-   "url": "https://kpop-france.com/hyunjin-torse-nu-laundry-lab-court-metrage/",
-   "src": "Kpop France",
-   "img": "https://kpop-france.com/wp-content/uploads/2026/12/hyunjin-laundry-lab-court-metrage.jpg"
-  },
-  {
-   "id": "n176",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ENHYPEN · TXT · ILLIT",
-   "title": "Season’s Greetings 2027 : les dates de sortie et les prix en France 🗓️",
-   "at": "2026-12-09T12:00:00+01:00",
-   "c": "#facc15",
-   "txt": "Les Season’s Greetings 2027 arrivent : ENHYPEN dès le 7 décembre sur Weverse Global, TXT et BOYNEXTDOOR le 10 décembre, ILLIT le 18 décembre. Sur Weverse Shop, les coffrets standard TXT et ENHYPEN coûtent environ 32 €, et entre 47 et 49 € avec calendrier ou kit. Attention aux frais d’import hors UE.",
-   "url": "https://kpop-france.com/season-greetings-kpop-2027/",
-   "src": "Kpop France",
-   "img": "https://kpop-france.com/wp-content/uploads/2026/12/season-greetings-kpop-2027-guide-v3.webp"
-  },
-  {
    "id": "v71",
    "kind": "video",
    "vtype": "Teaser",
@@ -527,32 +345,6 @@
    "url": "https://www.youtube.com/results?search_query=LIGHTSUM+Merry+Kiss+KR+ver",
    "src": "Recherche YouTube",
    "img": "https://d.kpopstarz.com/en/full/1727571/lightsum-agf-korea-2026.jpg"
-  },
-  {
-   "id": "n171",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "TWICE",
-   "title": "TWICE n°11 du classement annuel des tournées Billboard, seul girl group K-pop 🌍",
-   "at": "2026-12-10T11:12:00+09:00",
-   "c": "#fb7185",
-   "txt": "Selon le Korea Times, TWICE se place au 11e rang du classement annuel Billboard des tournées 2026, seul girl group K-pop de la liste. Sa tournée « THIS IS FOR » a réuni environ 1,2 million de fans sur 66 concerts dans 38 villes, dont 8 étapes en Europe. 💖",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261210/twice-breaks-new-ground-with-no-11-spot-on-billboard-year-end-tour-chart",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/12/10/c77a5875-decc-43e2-b451-1a84453a9195.jpg"
-  },
-  {
-   "id": "n166",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "SF9 (Chani)",
-   "title": "Chani (SF9) annonce son enrôlement militaire le 11 janvier 2027 🫡",
-   "at": "2026-12-09T04:29:22+00:00",
-   "c": "#60a5fa",
-   "txt": "L’agence FNC Entertainment a annoncé que Chani, membre de SF9, a réussi la sélection finale pour intégrer la fanfare militaire et s’enrôlera le 11 janvier 2027. L’agence demande aux fans de ne pas se rendre sur le lieu d’enrôlement, qui est un site privé : aucun événement officiel n’est prévu ce jour-là. Un message de soutien à distance, c’est la meilleure façon de l’accompagner 💙",
-   "url": "https://www.soompi.com/article/1895557wpp/sf9s-chani-announces-military-enlistment-date",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/09123000/chani.jpg"
   },
   {
    "id": "v70",
@@ -836,19 +628,6 @@
    "url": "https://www.youtube.com/results?search_query=ENHYPEN+I+Want+You+for+ENGENE+MV",
    "src": "Recherche YouTube",
    "img": "https://images.khan.co.kr/article/2026/12/08/news-p.v1.20261208.1a977255013b4649b1710d1daa625db2_P1.jpg"
-  },
-  {
-   "id": "n168",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS",
-   "title": "BTS en tête du classement Billboard des tournées 2026 avec 586,3 millions de dollars 🏟️",
-   "at": "2026-12-09T14:17:05+09:00",
-   "c": "#a78bfa",
-   "txt": "Selon Billboard, relayé par le Korea Herald, BTS prend la 1re place du classement annuel des tournées avec 586,3 millions de dollars de recettes, le plus haut total annuel jamais enregistré par Boxscore. La tournée « Arirang » a vendu près de 3 millions de billets sur 48 concerts, et dépasse les 570,5 millions de Beyoncé en 2023. Il reste 12 dates en décembre et 11 au premier trimestre 2027 : le total devrait encore grimper 💜",
-   "url": "https://www.koreaherald.com/article/10964058",
-   "src": "Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/09/news-p.v1.20261209.4cf565b3c93d444da5c1190f6dc3fb37_P1.jpg"
   }
  ],
  "dramas": [
@@ -990,7 +769,7 @@
    "id": "d26",
    "title": "Gift",
    "pf": "Netflix",
-   "st": "new",
+   "st": "airing",
    "at": "2026-12-05T21:00:00+09:00",
    "sched": "Samedi et dimanche · dès le 5 décembre",
    "cast": "Kim Woo-bin, Seo Eun-soo, Seo Hyun-woo",
@@ -1002,7 +781,7 @@
    "id": "d27",
    "title": "Sacred Jewel",
    "pf": "Prime Video",
-   "st": "new",
+   "st": "airing",
    "at": "2026-12-05T22:00:00+09:00",
    "sched": "Dès le 5 décembre",
    "cast": "Ahn Bo-hyun, Lee Sung-min, Claudia Kim",
