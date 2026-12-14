@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-13T16:46:32.228Z",
+ "updated": "2026-12-14T04:47:40.988Z",
  "poll": {
-  "q": "Ton dimanche K-pop idéal ? 🎶",
+  "q": "Quelle sortie de la semaine t'attire le plus ? 🎧",
   "o": [
-   "Binge d'un K-drama 📺",
-   "Playlist et danse dans ma chambre 💃",
-   "MV et lives en boucle 🎬",
-   "Sortie entre fans 🤝"
+   "Stray Kids · SKZ-REPLAY 2026 Pt. 2",
+   "Kim Jiwoong · NOISE IN BLUE",
+   "JEONGHAN × Ryosuke Yamada · Afterglow",
+   "H//PE Princess · ARCH//PE 365"
   ]
  },
  "events": [
@@ -412,19 +412,6 @@
    "img": "https://www.k-world.fr/wp-content/uploads/kworld-kpop-ateez-concert-lyon-france-europe-paris-1-1024x1024.jpeg"
   },
   {
-   "id": "v68",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "Loco",
-   "title": "Loco revient avec l’EP « 쉬운생각 » et le MV de « 제발 가자 » 🎧",
-   "at": "2026-12-08T18:00:00+09:00",
-   "c": "#fb923c",
-   "txt": "Loco sort son 5e mini-album « 쉬운생각 », avec deux titres principaux : « 제발 가자 » (MV) et « 시속-10 » (feat. OSUN). Le MV était annoncé pour le 8 décembre à 18 h, heure de Séoul.",
-   "url": "https://www.youtube.com/results?search_query=Loco+제발+가자+MV",
-   "src": "Recherche YouTube",
-   "img": "https://cdn.topstarnews.net/news/photo/202612/16295372_2110363_2037_crop.jpg"
-  },
-  {
    "id": "a35",
    "kind": "soon",
    "vtype": "Album japonais",
@@ -471,18 +458,6 @@
    "txt": "Le grand show K-pop de Noël de SBS est prévu les 24 et 25 décembre 2026 en Corée. Diffusion et lineup à confirmer, dates et lieu à vérifier auprès de SBS 📺",
    "url": "https://www.soompi.com/article/1882479wpp/guide-to-2026-year-end-shows-and-upcoming-awards-shows-schedules-lineups-nominees-and-more",
    "src": "Soompi"
-  },
-  {
-   "id": "a28",
-   "kind": "soon",
-   "vtype": "EP",
-   "artist": "ZEROBASEONE (Kim Jiwoong)",
-   "title": "Kim Jiwoong (ZEROBASEONE) prépare son 1er EP solo « Noise in Blue » 💙",
-   "at": "2026-12-14T18:00:00+09:00",
-   "c": "#60a5fa",
-   "txt": "Kim Jiwoong de ZEROBASEONE sortira son premier EP solo, « Noise in Blue », le 14 décembre.",
-   "url": "https://www.koreaherald.com/article/10948880",
-   "src": "Korea Herald"
   },
   {
    "id": "m-live-ateez-lyon",
@@ -574,11 +549,12 @@
    "vtype": "Single",
    "artist": "Ryosuke Yamada & JEONGHAN (SEVENTEEN)",
    "title": "JEONGHAN (SEVENTEEN) et Ryosuke Yamada : le single « Afterglow » le 14 décembre ✨",
-   "at": "2026-12-14T12:00:00+09:00",
+   "at": "2026-12-14T21:00:00+09:00",
    "c": "#60a5fa",
    "txt": "Collaboration annoncée entre JEONGHAN de SEVENTEEN et Ryosuke Yamada : le single « Afterglow » est attendu le 14 décembre, d'après le calendrier des comebacks de décembre.",
-   "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
-   "src": "KpopComebacks"
+   "url": "https://sports.khan.co.kr/en/article/202612110456007",
+   "src": "Sports Kyunghyang",
+   "img": "https://images.khan.co.kr/article/2026/12/11/news-p.v1.20261211.71412403d45540eb852504bd2d58c5fc_P1.jpg"
   },
   {
    "id": "a34",
@@ -630,19 +606,6 @@
    "src": "Fnac Spectacles"
   },
   {
-   "id": "v69",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "ENHYPEN",
-   "title": "ENHYPEN dévoile par surprise le MV « I Want You (for ENGENE) » ❄️",
-   "at": "2026-12-07T23:00:00+09:00",
-   "c": "#60a5fa",
-   "txt": "ENHYPEN a mis en ligne sur sa chaîne YouTube officielle un MV spécial de « I Want You (for ENGENE) », titre de son single « THE SIN : PARALLEL WORLD », pour dire merci à ses fans.",
-   "url": "https://www.youtube.com/results?search_query=ENHYPEN+I+Want+You+for+ENGENE+MV",
-   "src": "Recherche YouTube",
-   "img": "https://images.khan.co.kr/article/2026/12/08/news-p.v1.20261208.1a977255013b4649b1710d1daa625db2_P1.jpg"
-  },
-  {
    "id": "rc-20261213",
    "kind": "news",
    "vtype": "Récap",
@@ -680,6 +643,58 @@
    "url": "https://www.youtube.com/watch?v=UO40CROuitg",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/101227/1796923652_.jpg"
+  },
+  {
+   "id": "v77",
+   "kind": "video",
+   "vtype": "Album",
+   "artist": "ZEROBASEONE (Kim Jiwoong)",
+   "title": "Kim Jiwoong (ZEROBASEONE) sort son 1er EP solo « NOISE IN BLUE » 💙",
+   "at": "2026-12-14T12:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Le membre de ZEROBASEONE lance aujourd'hui à midi, heure de Séoul, son premier EP en solo. D'après la presse, le MV et l'album sortent en même temps ; la liste des titres n'avait pas été dévoilée avant la sortie.",
+   "url": "https://www.youtube.com/results?search_query=Kim+Jiwoong+NOISE+IN+BLUE+MV",
+   "src": "Recherche YouTube",
+   "img": "https://otakukart.com/wp-content/uploads/2026/11/ihava5.jpg"
+  },
+  {
+   "id": "n207",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "aespa · ATEEZ · IVE · Stray Kids · TWS",
+   "title": "MBC Gayo Daejejeon 2026 : 37 artistes au programme du 31 décembre 🎄",
+   "at": "2026-12-14T01:40:00+00:00",
+   "c": "#f472b6",
+   "txt": "MBC a dévoilé l'affiche de « SHOUT OUT », son grand show de fin d'année, diffusé le 31 décembre à 20 h 50 (heure de Séoul). On y retrouvera notamment aespa, ATEEZ, IVE, Stray Kids, TWS et TXT, avec des scènes d'hommage et de collaboration. Minho (SHINee), Karina (aespa) et Dohoon (TWS) animeront la soirée.",
+   "url": "https://www.allkpop.com/article/2026/12/2026-mbc-gayo-daejejeon-reveals-37-act-lineup-with-stray-kids-aespa-ive-and-more",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/131912/1797207161-mbc-gayo-2026-lineup-hdr.jpg"
+  },
+  {
+   "id": "n208",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "IU",
+   "title": "IU annonce son retour avec « Unknown Person » pour le 4 janvier 🎶",
+   "at": "2026-12-12T16:01:50+00:00",
+   "c": "#a78bfa",
+   "txt": "Après un live surprise sur Instagram, sans parole et avec seulement des extraits instrumentaux, IU a révélé le titre de son prochain album, « Unknown Person », attendu le 4 janvier à 18 h (heure de Séoul). Une bande-annonce a ensuite été mise en ligne.",
+   "url": "https://www.soompi.com/article/1896548wpp/watch-iu-previews-new-music-with-live-broadcast-announces-unknown-person-comeback-date",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/14001254/IU.jpg"
+  },
+  {
+   "id": "n209",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Stray Kids · ITZY · IVE · LE SSERAFIM · ATEEZ · aespa",
+   "title": "Music Bank Global Festival : deux soirées au Stade national de Tokyo 🏟️",
+   "at": "2026-12-12T19:01:29+00:00",
+   "c": "#facc15",
+   "txt": "La KBS a réuni 25 artistes les 12 et 13 décembre au Stade national du Japon. Samedi : MISAMO, Nayeon (TWICE), ATEEZ, aespa, NiziU, INI, RIIZE… Dimanche : Stray Kids, ITZY, IVE, LE SSERAFIM, BOYNEXTDOOR, ZEROBASEONE…",
+   "url": "https://www.kpopstarz.com/articles/323559/20261212/2026-music-bank-global-festival-japan-lineup.htm",
+   "src": "KpopStarz",
+   "img": "https://d.kpopstarz.com/en/full/1727601/misamo-formula-1-abu-dhabi-grand-prix-2026.jpg"
   }
  ],
  "dramas": [
@@ -840,6 +855,30 @@
    "txt": "En 1258, sous la dynastie Goryeo, une unité part en expédition pour retrouver une relique sacrée censée protéger le royaume face aux invasions mongoles ⚔️",
    "url": "https://www.whats-on-netflix.com/news/k-dramas/netflix-k-dramas-december-2026-preview-tantara/",
    "src": "What's on Netflix"
+  },
+  {
+   "id": "d28",
+   "title": "Family Matters 2",
+   "pf": "Viki",
+   "st": "soon",
+   "at": "2026-12-18T20:00:00+09:00",
+   "sched": "Début le 18 déc. · vendredis",
+   "cast": "Bae Doona, Park Byung Eun, Baek Yoon Sik, Lomon, Lee Su Hyun",
+   "txt": "Une mère capable de modifier les souvenirs des gens déménage avec sa famille et doit affronter son passé 🧠",
+   "url": "https://www.soompi.com/article/1892465wpp/11-new-k-dramas-to-check-out-in-december-2026",
+   "src": "Soompi"
+  },
+  {
+   "id": "d29",
+   "title": "On Your Ground",
+   "pf": "Viki",
+   "st": "soon",
+   "at": "2026-12-25T21:50:00+09:00",
+   "sched": "Début le 25 déc. · vendredis et samedis",
+   "cast": "Han Hyo-joo, Gong Myoung, Sung Joon, Kim Shin-rock",
+   "txt": "La carrière d'un joueur de baseball s'arrête net après un échec. Il rencontre un ancien avocat devenu agent et tente de revenir sur le terrain ⚾",
+   "url": "https://www.soompi.com/article/1892465wpp/11-new-k-dramas-to-check-out-in-december-2026",
+   "src": "Soompi"
   }
  ],
  "pevents": [
