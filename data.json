@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:42:13.778Z",
+ "updated": "2026-12-14T16:51:26.921Z",
  "poll": {
   "q": "Quelle sortie de la semaine t'attire le plus ? 🎧",
   "o": [
@@ -152,19 +152,6 @@
    "url": "https://www.allkpop.com/article/2026/12/seventeens-v8-tops-billboards-best-k-pop-albums-of-2026-list",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/120235/1797060903-screenshot-2026-12-12-at-4.png"
-  },
-  {
-   "id": "a38",
-   "kind": "soon",
-   "vtype": "Single",
-   "artist": "N.Flying",
-   "title": "N.Flying : le single d’hiver « Snowball » arrive le 14 décembre ❄️",
-   "at": "2026-12-14T18:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "FNC a dévoilé un teaser de « Snowball », single spécial hiver coécrit par Lee Seung Hyub. Sortie le 14 décembre à 18 h (heure de Séoul) : l’histoire d’un couple qui se rapproche dans une boule à neige.",
-   "url": "https://www.allkpop.com/article/2026/12/nflying-previews-winter-single-snowball-ahead-of-december-14-release",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/120225/1797060359-screenshot-2026-12-12-at-4.png"
   },
   {
    "id": "a39",
@@ -531,19 +518,6 @@
    "src": "Agenda Culturel Paris"
   },
   {
-   "id": "a33",
-   "kind": "soon",
-   "vtype": "Single",
-   "artist": "Ryosuke Yamada & JEONGHAN (SEVENTEEN)",
-   "title": "JEONGHAN (SEVENTEEN) et Ryosuke Yamada : le single « Afterglow » le 14 décembre ✨",
-   "at": "2026-12-14T21:00:00+09:00",
-   "c": "#60a5fa",
-   "txt": "Collaboration annoncée entre JEONGHAN de SEVENTEEN et Ryosuke Yamada : le single « Afterglow » est attendu le 14 décembre, d'après le calendrier des comebacks de décembre.",
-   "url": "https://sports.khan.co.kr/en/article/202612110456007",
-   "src": "Sports Kyunghyang",
-   "img": "https://images.khan.co.kr/article/2026/12/11/news-p.v1.20261211.71412403d45540eb852504bd2d58c5fc_P1.jpg"
-  },
-  {
    "id": "a34",
    "kind": "soon",
    "vtype": "Album numérique",
@@ -721,6 +695,45 @@
    "url": "https://www.soompi.com/article/1897042wpp/lee-junho-teases-new-light-stick-design",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/14142058/lee-junho-2.jpeg"
+  },
+  {
+   "id": "n212",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "LIGHTSUM",
+   "title": "LIGHTSUM remporte sa toute première victoire en émission musicale 🏆",
+   "at": "2026-12-14T12:32:33+00:00",
+   "c": "#f472b6",
+   "txt": "Le 14 décembre, LIGHTSUM a décroché son premier trophée d'émission musicale lors de l'épisode spécial « SHOW K-POP » d'Arirang TV, avec un prix décidé par les votes des fans. C'est une première pour le groupe depuis ses débuts en juin 2021. Au programme aussi : AHOF, EVNNE, idntt, TUNEXX, VAYONN, X:IN, dodree et MMZ.",
+   "url": "https://www.soompi.com/article/1897202wpp/watch-lightsum-takes-1st-ever-music-show-win-on-show-k-pop-performances-by-ahof-tunexx-and-more",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/14213223/lightsum-show-kpop.jpg"
+  },
+  {
+   "id": "v79",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "JEONGHAN (SEVENTEEN) × Ryosuke Yamada",
+   "title": "JEONGHAN (SEVENTEEN) et Ryosuke Yamada dévoilent « Afterglow » 🌅",
+   "at": "2026-12-14T21:00:00+09:00",
+   "c": "#a78bfa",
+   "txt": "Le duo K-pop × J-pop sort le single « Afterglow » ce 14 décembre à 21 h (heure de Séoul). Le titre sera aussi interprété sur scène lors d'un festival de fin d'année.",
+   "url": "https://www.youtube.com/results?search_query=JEONGHAN+Ryosuke+Yamada+Afterglow",
+   "src": "Recherche YouTube",
+   "img": "https://images.khan.co.kr/article/2026/12/11/news-p.v1.20261211.71412403d45540eb852504bd2d58c5fc_P1.jpg"
+  },
+  {
+   "id": "v80",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "N.Flying",
+   "title": "N.Flying sort son single d'hiver « Snowball » ❄️",
+   "at": "2026-12-14T18:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "N.Flying revient ce 14 décembre à 18 h (heure de Séoul) avec « Snowball », un single spécial hiver.",
+   "url": "https://www.youtube.com/results?search_query=N.Flying+Snowball+MV",
+   "src": "Recherche YouTube",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/120225/1797060359-screenshot-2026-12-12-at-4.png"
   }
  ],
  "dramas": [
