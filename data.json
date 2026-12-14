@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:47:40.988Z",
+ "updated": "2026-12-14T09:42:13.778Z",
  "poll": {
   "q": "Quelle sortie de la semaine t'attire le plus ? 🎧",
   "o": [
@@ -347,19 +347,6 @@
    "img": "https://image.koreajoongangdaily.com/13016650.jpg?imageId=13016650&x=0&y=32.04&cropw=100&croph=47.78&panox=0&panoy=32.04&panow=100&panoh=47.78&width=1200&height=683"
   },
   {
-   "id": "v71",
-   "kind": "video",
-   "vtype": "Teaser",
-   "artist": "tripleS Aura",
-   "title": "tripleS Aura dévoile le teaser du MV de « Dream Drip » 💧",
-   "at": "2026-12-10T00:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "Le MV du single de début « Dream Drip » de tripleS Aura arrive demain, le 11 décembre à 18 h (heure de Séoul), soit 10 h à Paris. Le teaser vient de tomber : rendez-vous demain pour la découverte complète ! 🎬",
-   "url": "https://www.youtube.com/watch?v=hHTYsSNrT-I",
-   "src": "YouTube",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/10001414/tripleS-Aura-2.jpg"
-  },
-  {
    "id": "v72",
    "kind": "video",
    "vtype": "Single",
@@ -650,9 +637,9 @@
    "vtype": "Album",
    "artist": "ZEROBASEONE (Kim Jiwoong)",
    "title": "Kim Jiwoong (ZEROBASEONE) sort son 1er EP solo « NOISE IN BLUE » 💙",
-   "at": "2026-12-14T12:00:00+09:00",
+   "at": "2026-12-14T18:00:00+09:00",
    "c": "#38bdf8",
-   "txt": "Le membre de ZEROBASEONE lance aujourd'hui à midi, heure de Séoul, son premier EP en solo. D'après la presse, le MV et l'album sortent en même temps ; la liste des titres n'avait pas été dévoilée avant la sortie.",
+   "txt": "Le membre de ZEROBASEONE sort son 1er EP solo « NOISE IN BLUE » aujourd'hui : l'EP a été décalé de midi à 18 h (heure de Séoul), soit 10 h à Paris, tandis que le MV de « NOISE » est déjà en ligne depuis midi, le jour de son anniversaire 🎂",
    "url": "https://www.youtube.com/results?search_query=Kim+Jiwoong+NOISE+IN+BLUE+MV",
    "src": "Recherche YouTube",
    "img": "https://otakukart.com/wp-content/uploads/2026/11/ihava5.jpg"
@@ -695,6 +682,45 @@
    "url": "https://www.kpopstarz.com/articles/323559/20261212/2026-music-bank-global-festival-japan-lineup.htm",
    "src": "KpopStarz",
    "img": "https://d.kpopstarz.com/en/full/1727601/misamo-formula-1-abu-dhabi-grand-prix-2026.jpg"
+  },
+  {
+   "id": "v78",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "ZEROBASEONE (Kim Jiwoong)",
+   "title": "Kim Jiwoong (ZEROBASEONE) dévoile le MV de « NOISE » 🎬",
+   "at": "2026-12-14T12:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Pour son anniversaire, Kim Jiwoong a mis en ligne le MV de « NOISE », titre de son 1er EP solo « NOISE IN BLUE », aujourd'hui à midi (heure de Séoul). L'EP suit à 18 h, soit 10 h à Paris 💙",
+   "url": "https://www.youtube.com/watch?v=ZQ02L2B8kRY",
+   "src": "YouTube",
+   "img": "https://d.kpopstarz.com/en/full/1727615/kim-ji-woong-noise-blue-concept-photo.jpg"
+  },
+  {
+   "id": "n210",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "KickFlip",
+   "title": "KickFlip annonce sa 1re tournée « KICK OFF THE WALL » pour 2027 🎤",
+   "at": "2026-12-14T05:05:08+00:00",
+   "c": "#f472b6",
+   "txt": "KickFlip lance sa première tournée en 2027. Elle démarre à Séoul les 29, 30 et 31 janvier au KBS Arena, puis passe par Hong Kong, Taipei, Jakarta, Bangkok et Singapour. La France n'est pas (encore) au programme d'après l'annonce 🌍",
+   "url": "https://www.soompi.com/article/1897034wpp/kickflip-announces-stops-for-first-tour-kick-off-the-wall",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/14140319/kickflip-1-1-1.jpeg"
+  },
+  {
+   "id": "n211",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Lee Junho (2PM)",
+   "title": "Lee Junho (2PM) dévoile le design de son nouveau light stick 💛",
+   "at": "2026-12-14T05:21:58+00:00",
+   "c": "#a78bfa",
+   "txt": "Lee Junho laisse voir son light stick officiel, au centre qui semble prendre la forme d'un tournesol doré. Il sera en vente le 15 décembre à midi (heure de Séoul), avant son fan-meeting « Twilight » prévu du 15 au 17 janvier 2027.",
+   "url": "https://www.soompi.com/article/1897042wpp/lee-junho-teases-new-light-stick-design",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/14142058/lee-junho-2.jpeg"
   }
  ],
  "dramas": [
