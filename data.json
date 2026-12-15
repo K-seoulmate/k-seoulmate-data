@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:51:52.988Z",
+ "updated": "2026-12-15T16:46:57.735Z",
  "poll": {
   "q": "Ton concept K-pop préféré pour l'hiver ? ❄️",
   "o": [
@@ -165,19 +165,6 @@
    "src": "Kpopping"
   },
   {
-   "id": "n190",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "BABYMONSTER",
-   "title": "BABYMONSTER : leur scène des MAMA 2026 dépasse les 10 millions de vues 🔥",
-   "at": "2026-12-11T08:00:00+00:00",
-   "c": "#fb7185",
-   "txt": "Selon YG Entertainment, la vidéo de la performance de BABYMONSTER aux MAMA AWARDS 2026 a passé les 10 millions de vues sur la chaîne YouTube de Mnet. C’est la vidéo de scène la plus vue des deux jours de cérémonie, et le groupe garde cette place pour la deuxième année de suite. Elles y ont chanté « DESERVE » et « CHOOM ». Prochains rendez-vous : le SBS Gayo Daejeon le 25 décembre, puis Coachella en avril 2027.",
-   "url": "https://www.allkpop.com/article/2026/12/babymonster-pass-10-million-views-with-2026-mama-stage-most-viewed-for-second-straight-year",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/102122/1796955745-babymonster-mama-10m-header-1000x625.jpg"
-  },
-  {
    "id": "n189",
    "kind": "news",
    "vtype": "Coulisses",
@@ -189,19 +176,6 @@
    "url": "https://www.allkpop.com/article/2026/12/bts-beats-beyoncs-record-as-hybe-acts-take-70-of-top-k-pop-tour-gross",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/110115/1796969735-bts-arirang-hybe-tour-70-header-1000x625.jpg"
-  },
-  {
-   "id": "n186",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "LIGHTSUM",
-   "title": "LIGHTSUM se réinvente au Japon et teste la formule en Corée 🌸",
-   "at": "2026-12-11T17:49:00+09:00",
-   "c": "#34d399",
-   "txt": "Cinq ans après ses débuts, le groupe de Cube a misé sur un style d’idols à la japonaise : sa série documentaire « Re:Idol » a atteint la 2e place du classement quotidien d’albums de l’Oricon. De retour dans les émissions musicales coréennes depuis octobre, LIGHTSUM prépare son premier showcase japonais le 28 décembre, déjà complet.",
-   "url": "https://www.koreaherald.com/article/10967190",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/11/news-p.v1.20261211.536deb9cc2484fb1909ba43e21334b5e_P1.jpg"
   },
   {
    "id": "v75",
@@ -720,6 +694,58 @@
    "url": "https://www.youtube.com/results?search_query=BOYFRIEND+Our+Winter+MV",
    "src": "Recherche YouTube",
    "img": "https://static.inews24.com/v1/494eee7290b54d.jpg"
+  },
+  {
+   "id": "n219",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Idid",
+   "title": "Idid, la rookie du moment : 7 trophées remportés cette année 🏆",
+   "at": "2026-12-15T10:40:32+09:00",
+   "c": "#f472b6",
+   "txt": "Le boys band Idid a décroché sept trophées lors de grands événements musicaux coréens cette année, dont un prix de rookie et des récompenses « artiste à suivre », selon The Orchard. Le groupe, qui a débuté en septembre 2025 avec l'EP « I Did It », sera aussi présent aux The Awards 2027 à Paris les 15 et 16 janvier. 🇫🇷",
+   "url": "https://www.koreaherald.com/article/10969687",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.58c9a94ef91949638b9293717f6c01f8_P1.jpg"
+  },
+  {
+   "id": "n220",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "NewJeans",
+   "title": "NewJeans : « Ditto » passe le milliard d'écoutes sur Spotify 🎧",
+   "at": "2026-12-15T11:11:00+09:00",
+   "c": "#38bdf8",
+   "txt": "« Ditto » vient de franchir 1 milliard d'écoutes sur Spotify. C'est le 2e titre de NewJeans à rejoindre le Billions Club, après « OMG » plus tôt ce mois-ci. Sorti le 19 décembre 2022, ce titre au son Baltimore club est devenu un classique de l'hiver en Corée et avait offert au groupe sa première entrée au Billboard Hot 100.",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261215/newjeans-scores-2nd-spotify-billion-stream-hit-with-ditto",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/15/6951e47f-e446-49a6-9311-ced800d71a42.jpg"
+  },
+  {
+   "id": "n221",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BABYMONSTER",
+   "title": "BABYMONSTER ajoute une 2e date à São Paulo le 19 mars ✈️",
+   "at": "2026-12-15T11:04:26+09:00",
+   "c": "#fb7185",
+   "txt": "Les billets de la première date à São Paulo étant épuisés, YG Entertainment a annoncé un deuxième concert de BABYMONSTER le 19 mars, dans le cadre de sa tournée mondiale.",
+   "url": "https://koreaherald.com/article/10969749",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.a7df5b1aa0bf494da3f5c4274001948e_P1.jpg"
+  },
+  {
+   "id": "v83",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "Solji (EXID)",
+   "title": "Solji sort « Child », un titre rock orchestral autobiographique 🎻",
+   "at": "2026-12-15T18:00:00+09:00",
+   "c": "#a78bfa",
+   "txt": "Solji dévoile « Child », une chanson rock orchestrale autobiographique, disponible sur les plateformes à 18 h heure de Séoul le 15 décembre.",
+   "url": "https://www.youtube.com/results?search_query=Solji+Child+MV",
+   "src": "Recherche YouTube",
+   "img": "https://www.starnewskorea.com/og-card/en/2026121510455891897/1-20261215112027.jpg"
   }
  ],
  "dramas": [
