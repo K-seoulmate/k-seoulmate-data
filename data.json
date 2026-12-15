@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T16:51:26.921Z",
+ "updated": "2026-12-15T04:56:36.028Z",
  "poll": {
-  "q": "Quelle sortie de la semaine t'attire le plus ? 🎧",
+  "q": "Ton concept K-pop préféré pour l'hiver ? ❄️",
   "o": [
-   "Stray Kids · SKZ-REPLAY 2026 Pt. 2",
-   "Kim Jiwoong · NOISE IN BLUE",
-   "JEONGHAN × Ryosuke Yamada · Afterglow",
-   "H//PE Princess · ARCH//PE 365"
+   "Ballade douce et cosy 🎹",
+   "Titre de Noël 🎄",
+   "Chorégraphie puissante 🔥",
+   "Collab surprise entre artistes 🤝"
   ]
  },
  "events": [
@@ -734,6 +734,57 @@
    "url": "https://www.youtube.com/results?search_query=N.Flying+Snowball+MV",
    "src": "Recherche YouTube",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/120225/1797060359-screenshot-2026-12-12-at-4.png"
+  },
+  {
+   "id": "n213",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ENHYPEN",
+   "title": "ENHYPEN ajoute Abu Dhabi à sa tournée « BLOOD SAGA » pour avril 2027 🌍",
+   "at": "2026-12-14T07:52:00+00:00",
+   "c": "#f472b6",
+   "txt": "ENHYPEN donnera son tout premier concert solo au Moyen-Orient le 2 avril 2027 à l'Etihad Arena d'Abu Dhabi, dans le cadre de la tournée mondiale « BLOOD SAGA ». La date a été annoncée le 14 décembre sur Weverse. Les ENGENE de la région vont enfin pouvoir retrouver le groupe sur scène ✨",
+   "url": "https://www.koreajoongangdaily.com/entertainment/enhypen-to-make-middle-east-solo-concert-debut-in-abu-dhabi-next-april/13022145",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13022173.jpg?imageId=13022173&x=0&y=36.78&cropw=100&croph=33.77&panox=0&panoy=36.78&panow=100&panoh=33.77&width=1200&height=683"
+  },
+  {
+   "id": "n214",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "CORTIS",
+   "title": "CORTIS, seul groupe K-pop dans la liste des « Breakout Stars 2026 » de Variety 🌟",
+   "at": "2026-12-14T05:21:46+00:00",
+   "c": "#38bdf8",
+   "txt": "Le magazine américain Variety place CORTIS parmi ses 26 révélations de 2026, et c'est le seul groupe K-pop de la liste. Le média souligne plus de 1,2 milliard de streams et la 3e place de l'EP « GreenGreen » au Billboard 200. Le groupe vient aussi de remporter deux prix aux Asia Artist Awards, le 6 décembre 🏆",
+   "url": "https://www.koreajoongangdaily.com/entertainment/cortis-named-one-of-varietys-breakout-stars-of-2026/13021223",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13021549.jpg?imageId=13021549&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+  },
+  {
+   "id": "n215",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "Stray Kids · ROSÉ",
+   "title": "Records YouTube : « TOPLINE » de Stray Kids passe les 100 millions, « APT. » atteint 2,8 milliards 🎉",
+   "at": "2026-12-14T12:34:00+00:00",
+   "c": "#a78bfa",
+   "txt": "Deux jalons ce week-end : le MV de « TOPLINE » (Stray Kids avec Tiger JK) a franchi les 100 millions de vues le 13 décembre, ce qui porte à 23 le nombre de MV du groupe au-dessus de ce seuil. De son côté, « APT. » de ROSÉ et Bruno Mars a atteint 2,8 milliards de vues. Bravo aux STAY et aux BLINK 💜",
+   "url": "https://www.kpopstarz.com/articles/323575/20261214/rose-bruno-mars-apt-stray-kids-topline-youtube-milestones.htm",
+   "src": "KpopStarz",
+   "img": "https://d.kpopstarz.com/en/full/1725131/blackpinks-rose-bruno-mars-release-mv-apt.jpg"
+  },
+  {
+   "id": "v81",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "KO1KEYZ",
+   "title": "KO1KEYZ dévoile « White Love », son titre de saison ❄️",
+   "at": "2026-12-14T00:00:00+09:00",
+   "c": "#22d3ee",
+   "txt": "Le groupe sort le single japonais « White Love » le 14 décembre, un titre hivernal dont une partie de la performance avait été dévoilée aux MAMA AWARDS 2026.",
+   "url": "https://www.youtube.com/watch?v=9hAzFJj8FXo",
+   "src": "Kpopcomebacks"
   }
  ],
  "dramas": [
