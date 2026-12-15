@@ -239,111 +239,19 @@
    "cle": "https://www.visiterlyon.com/sortir/l-agenda/musique-concerts/ateez|ATEEZ – World Tour 2027 « ZERO TO ALL » à la LDLC Arena|2027-04-04",
    "statut": "propose",
    "vu": "2026-12-12"
+  },
+  {
+   "cle": "https://www.paris.fr/activites/k-pop-124819|K-pop – cours hebdo Paris Anim' Hautefeuille|2026-12-16",
+   "statut": "propose",
+   "vu": "2026-12-15"
+  },
+  {
+   "cle": "https://www.123seollal.com|1,2,3 Seollal Lille (dates provisoires non confirmées)|2027-01-16",
+   "statut": "refuse",
+   "vu": "2026-12-15"
   }
  ],
  "candidats": [
-  {
-   "id": "v-20261130-1",
-   "city": "Bordeaux",
-   "by": "Indigo Productions",
-   "title": "K-Pop Forever ! à l'Arkéa Arena",
-   "type": "live",
-   "date": "2026-12-13",
-   "time": "16:00",
-   "venue": "Arkéa Arena, Floirac (Bordeaux)",
-   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
-   "url": "https://billetterie-indigo-productions.tickandlive.com/reserver/k-pop-forever/144536",
-   "price": "dès 45,50 €"
-  },
-  {
-   "id": "v-20261130-2",
-   "city": "Nantes",
-   "by": "Indigo Productions (billetterie Fnac Spectacles)",
-   "title": "K-Pop Forever ! au Zénith de Nantes",
-   "type": "live",
-   "date": "2026-12-14",
-   "time": "19:30",
-   "venue": "Zénith de Nantes Métropole, Saint-Herblain",
-   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
-   "url": "https://www.fnacspectacles.com/en/event/k-pop-forever-tournee-zenith-de-nantes-metropole-21054301/",
-   "price": "44 € à 74 €"
-  },
-  {
-   "id": "v-20261130-3",
-   "city": "Marseille",
-   "by": "Indigo Productions / Taylor Entertainment",
-   "title": "K-Pop Forever ! au Dôme de Marseille",
-   "type": "live",
-   "date": "2026-12-28",
-   "time": "19:30",
-   "venue": "Le Dôme, 48 av. de Saint-Just, Marseille",
-   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
-   "url": "https://www.frequence-sud.fr/art-113805-k-pop_forever___marseille",
-   "price": "54 € à 74 €"
-  },
-  {
-   "id": "v-20261130-4",
-   "city": "Toulouse",
-   "by": "Bleu Citron Productions",
-   "title": "K-Pop Forever ! au Zénith de Toulouse",
-   "type": "live",
-   "date": "2026-12-29",
-   "time": "19:30",
-   "venue": "Zénith Toulouse Métropole",
-   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
-   "url": "https://spectacles.bleucitron.net/reserver/k-pop-forever-zenith-toulouse/8289",
-   "price": "dès 54 €"
-  },
-  {
-   "id": "v-20261130-5",
-   "city": "Montpellier",
-   "by": "Indigo Productions / Taylor Entertainment / Act One Presents",
-   "title": "K-Pop Forever ! au Zénith Sud",
-   "type": "live",
-   "date": "2026-12-30",
-   "time": "19:30",
-   "venue": "Zénith Sud, Montpellier",
-   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
-   "url": "https://www.jds.fr/montpellier/spectacles/k-pop-forever-tournee-1279465_A",
-   "price": "54 € à 74 €"
-  },
-  {
-   "id": "v-20261130-6",
-   "city": "Strasbourg",
-   "by": "Zénith de Strasbourg",
-   "title": "K-Pop Sensations au Zénith de Strasbourg",
-   "type": "live",
-   "date": "2027-03-05",
-   "time": "19:30",
-   "venue": "Zénith de Strasbourg Europe, Eckbolsheim",
-   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
-   "url": "https://www.zenith-strasbourg.fr/evenement/k-pop-sensations/"
-  },
-  {
-   "id": "v-20261130-7",
-   "city": "Rouen",
-   "by": "Zénith de Rouen",
-   "title": "K-Pop Sensations au Zénith de Rouen",
-   "type": "live",
-   "date": "2027-03-07",
-   "time": "17:00",
-   "venue": "Zénith de la Métropole Rouen Normandie, Grand-Quevilly",
-   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
-   "url": "https://www.zenith-de-rouen.com/evenement/k-pop-sensations/"
-  },
-  {
-   "id": "v-20261130-8",
-   "city": "Nice",
-   "by": "Non précisé (page de l'Office de Tourisme Nice Côte d'Azur)",
-   "title": "K-Pop Forever ! au Palais Nikaïa",
-   "type": "live",
-   "date": "2027-03-16",
-   "time": "19:30",
-   "venue": "Palais Nikaïa, 163 bd du Mercantour, Nice",
-   "desc": "Un show live qui célèbre les plus gros hits de la K-pop (tribute). Une soirée à partager entre fans, avec les tubes de BTS, BLACKPINK, TWICE ou encore KPop Demon Hunters. Spectacle de reprises (tribute), pas un concert des artistes originaux.",
-   "url": "https://www.explorenicecotedazur.com/en/event/k-pop-forever/",
-   "price": "54 € à 74 €"
-  },
   {
    "id": "v-20261201-1",
    "city": "Paris",
@@ -681,6 +589,19 @@
    "venue": "LDLC Arena, Décines-Charpieu (Lyon)",
    "desc": "ATEEZ revient en France avec sa tournée mondiale ZERO TO ALL : date unique à Lyon le dimanche 4 avril 2027. La vente générale a ouvert le 11 décembre, à toi de jouer pour les ATINY !",
    "url": "https://www.visiterlyon.com/sortir/l-agenda/musique-concerts/ateez"
+  },
+  {
+   "id": "v-20261215-1",
+   "city": "Paris",
+   "by": "Association ACTISCE – Centre Paris Anim' Hautefeuille",
+   "title": "Cours de danse K-pop au Centre Paris Anim' Hautefeuille",
+   "type": "cours",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "venue": "Centre Paris Anim' – Antenne Hautefeuille, 19 rue Hautefeuille, Paris 6e",
+   "price": "selon quotient familial",
+   "desc": "Envie d'apprendre les chorés de tes groupes préférés ? Ce cours K-pop a lieu chaque mercredi (hors vacances scolaires) jusqu'en juin 2027 : 17h-18h pour les 9-14 ans, 18h-19h30 pour les 12 ans et plus, tous niveaux. Inscription en ligne ou par téléphone.",
+   "url": "https://www.paris.fr/activites/k-pop-124819"
   }
  ]
 }
