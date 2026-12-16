@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:42:00.716Z",
+ "updated": "2026-12-16T16:46:39.572Z",
  "poll": {
   "q": "Quel MV de la semaine tu rejoues en boucle ? 🎬",
   "o": [
@@ -139,18 +139,6 @@
    "url": "https://www.allkpop.com/article/2026/12/modhaus-warns-of-possible-legal-action-over-alleged-unauthorized-use-of-triples-images-and-platform-similarities",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/112037/1797039435-5c4e0191-24b1-4f83-8774-d5232e16d98b.jpeg"
-  },
-  {
-   "id": "a36",
-   "kind": "soon",
-   "vtype": "Single",
-   "artist": "NAVILLERA",
-   "title": "NAVILLERA : le single « Mr.Nutcraker » arrive le 16 décembre 🎄",
-   "at": "2026-12-16T12:00:00+09:00",
-   "c": "#f87171",
-   "txt": "Selon le calendrier des sorties de Kpopping, NAVILLERA sort le single « Mr.Nutcraker » le 16 décembre, pile pour l'ambiance de Noël.",
-   "url": "https://kpopping.com/calendar",
-   "src": "Kpopping"
   },
   {
    "id": "a37",
@@ -850,6 +838,31 @@
    "url": "https://www.allkpop.com/article/2026/12/unchild-earns-spot-on-billboards-year-end-list-of-best-k-pop-songs-with-ting-ting",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/151210/1797354608-allkpop-header-photo.jpg"
+  },
+  {
+   "id": "v84",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "Super Junior-D&E",
+   "title": "Super Junior-D&E dévoile le MV de « FACE CHECK » 🎬",
+   "at": "2026-12-16T18:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Le duo Donghae et Eunhyuk ouvre le chemin vers leur 2e album studio « THE 15/15 Part 1 » avec le MV de pré-sortie « FACE CHECK », dévoilé le 16 décembre. Le MV du titre principal suivra le 4 janvier.",
+   "url": "https://www.youtube.com/results?search_query=Super+Junior-D%26E+FACE+CHECK+MV",
+   "src": "Recherche YouTube",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/09020808/Super-Junior-DE.jpeg"
+  },
+  {
+   "id": "n230",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "TWS",
+   "title": "TWS : Kyungmin cartonne avec sa performance « Love Options » 🔥",
+   "at": "2026-12-16T00:00:00+09:00",
+   "c": "#f472b6",
+   "txt": "Selon le Korea Herald, Kyungmin (TWS) casse son image de « gentil garçon » avec une performance de « Love Options » devenue virale. Les fans la rejouent en boucle !",
+   "url": "https://www.koreaherald.com/article/10971251",
+   "src": "Korea Herald"
   }
  ],
  "dramas": [
