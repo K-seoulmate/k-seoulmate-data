@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T16:46:57.735Z",
+ "updated": "2026-12-16T04:47:17.055Z",
  "poll": {
-  "q": "Ton concept K-pop préféré pour l'hiver ? ❄️",
+  "q": "Quel MV de la semaine tu rejoues en boucle ? 🎬",
   "o": [
-   "Ballade douce et cosy 🎹",
-   "Titre de Noël 🎄",
-   "Chorégraphie puissante 🔥",
-   "Collab surprise entre artistes 🤝"
+   "Kim Jiwoong · « NOISE » 🎧",
+   "N.Flying · « Snowball » ❄️",
+   "BOYFRIEND · « Our Winter » ☃️",
+   "JEONGHAN × Ryosuke Yamada · « Afterglow » ✨"
   ]
  },
  "events": [
@@ -746,6 +746,58 @@
    "url": "https://www.youtube.com/results?search_query=Solji+Child+MV",
    "src": "Recherche YouTube",
    "img": "https://www.starnewskorea.com/og-card/en/2026121510455891897/1-20261215112027.jpg"
+  },
+  {
+   "id": "n222",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "ENHYPEN",
+   "title": "ENHYPEN entre pour la 1re fois au Billboard Hot 100 avec « I Want You » 🎉",
+   "at": "2026-12-15T15:00:00+00:00",
+   "c": "#a78bfa",
+   "txt": "C'est une première pour le groupe : « I Want You » apparaît au n° 93 du Billboard Hot 100, selon Soompi (classement publié le 15 décembre). ENHYPEN rejoint ainsi BTS, Stray Kids et ATEEZ, les seuls groupes de garçons K-pop déjà passés par ce classement. Félicitations aux ENGENE 💜",
+   "url": "https://www.soompi.com/article/1897580wpp/enhypen-enters-billboard-hot-100-for-1st-time-with-i-want-you",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/15232453/ENHYPEN_cb7a07.jpeg"
+  },
+  {
+   "id": "n223",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "KATSEYE",
+   "title": "KATSEYE : « Animal » tient 20 semaines au Hot 100 et grimpe au n° 3 du Pop Airplay 🐾",
+   "at": "2026-12-16T01:06:14+00:00",
+   "c": "#a78bfa",
+   "txt": "Toujours là : « Animal » occupe le n° 72 du Billboard Hot 100 pour sa 20e semaine dans le classement. Le titre gagne aussi deux places au Pop Airplay, où il atteint le n° 3, son meilleur rang pour le groupe, d'après K-Popit. Belle série pour les fans du groupe !",
+   "url": "https://k-popit.com/articles/2026121628872",
+   "src": "K-Popit",
+   "img": "https://imagedelivery.net/l1Bzo8LRyoaogf5OFVsfnA/112c25f9-8ff7-4415-a8c4-ed875ad48200/news16x9"
+  },
+  {
+   "id": "n224",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "IU",
+   "title": "IU dévoile le teaser du MV de « B-movie » avant son album du 4 janvier 🎞️",
+   "at": "2026-12-16T01:20:00+00:00",
+   "c": "#f472b6",
+   "txt": "EDAM Entertainment a mis en ligne ce 16 décembre à minuit (heure de Séoul) un teaser d'environ 27 secondes du MV de « B-movie », titre de son 6e album studio. On y retrouve l'acteur Heo Nam Jun, avec une apparition surprise du critique de cinéma Lee Dong Jin. L'album sort le 4 janvier 2027 à 18 h (heure de Séoul) et le MV complet suit le 13 janvier.",
+   "url": "https://www.allkpop.com/article/2026/12/ius-b-movie-teaser-brings-back-heo-nam-jun-and-a-surprise-lee-dong-jin-cameo",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/142328/1797308925-iu-a-known-person-poster-header-1000x625.jpg"
+  },
+  {
+   "id": "n225",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "RESCENE · BTS · ATEEZ · aespa · ILLIT",
+   "title": "Réputation de marque de décembre : RESCENE prend la tête, BTS 2e, ATEEZ 3e 🏆",
+   "at": "2026-12-15T15:00:00+00:00",
+   "c": "#38bdf8",
+   "txt": "Le classement de réputation de marque des groupes d'idols de décembre place RESCENE n° 1, devant BTS, ATEEZ, aespa et ILLIT, d'après Soompi (15 décembre).",
+   "url": "https://www.soompi.com/article/1897665wpp/december-idol-group-brand-reputation-rankings-announced-6",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/16084948/RESCENE-BTS-ATEEZ.jpg"
   }
  ],
  "dramas": [
@@ -868,18 +920,6 @@
    "sched": "En cours · ép. 7 le 17 nov.",
    "cast": "Lee Joon-gi, Sakaguchi Kentaro",
    "txt": "Un thriller en cours de diffusion, où un jeu de kidnapping tourne au duel 🎲",
-   "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-k-drama-ott-releases-this-week-nov-16-22-the-blue-road-good-partner-crash-season-2-on-netflix-disney-and-more",
-   "src": "Esquire India"
-  },
-  {
-   "id": "d25",
-   "title": "Merry Berry Love",
-   "pf": "Disney+",
-   "st": "airing",
-   "at": "2026-11-18T12:00:00+09:00",
-   "sched": "Finale diffusé le 9 déc. · 10 épisodes",
-   "cast": "Ji Chang-wook, Imada Mio",
-   "txt": "Une romance pleine de douceur à suivre sur Disney+ chaque semaine 🍓",
    "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-k-drama-ott-releases-this-week-nov-16-22-the-blue-road-good-partner-crash-season-2-on-netflix-disney-and-more",
    "src": "Esquire India"
   },
