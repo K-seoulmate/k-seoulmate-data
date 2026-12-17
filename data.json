@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:57:57.555Z",
+ "updated": "2026-12-17T09:41:27.815Z",
  "poll": {
   "q": "Ton week-end K-pop idéal ? 🎄",
   "o": [
@@ -308,31 +308,6 @@
    "img": "https://images.khan.co.kr/article/2026/12/11/news-p.v1.20261211.71412403d45540eb852504bd2d58c5fc_P1.jpg"
   },
   {
-   "id": "v80",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "N.Flying",
-   "title": "N.Flying sort son single d'hiver « Snowball » ❄️",
-   "at": "2026-12-14T18:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "N.Flying revient ce 14 décembre à 18 h (heure de Séoul) avec « Snowball », un single spécial hiver.",
-   "url": "https://www.youtube.com/results?search_query=N.Flying+Snowball+MV",
-   "src": "Recherche YouTube",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/120225/1797060359-screenshot-2026-12-12-at-4.png"
-  },
-  {
-   "id": "v81",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "KO1KEYZ",
-   "title": "KO1KEYZ dévoile « White Love », son titre de saison ❄️",
-   "at": "2026-12-14T00:00:00+09:00",
-   "c": "#22d3ee",
-   "txt": "Le groupe sort le single japonais « White Love » le 14 décembre, un titre hivernal dont une partie de la performance avait été dévoilée aux MAMA AWARDS 2026.",
-   "url": "https://www.youtube.com/watch?v=9hAzFJj8FXo",
-   "src": "Kpopcomebacks"
-  },
-  {
    "id": "v82",
    "kind": "video",
    "vtype": "Single",
@@ -357,19 +332,6 @@
    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261215/newjeans-scores-2nd-spotify-billion-stream-hit-with-ditto",
    "src": "The Korea Times",
    "img": "https://newsimg.koreatimes.co.kr/2026/12/15/6951e47f-e446-49a6-9311-ced800d71a42.jpg"
-  },
-  {
-   "id": "n221",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BABYMONSTER",
-   "title": "BABYMONSTER ajoute une 2e date à São Paulo le 19 mars ✈️",
-   "at": "2026-12-15T11:04:26+09:00",
-   "c": "#fb7185",
-   "txt": "Les billets de la première date à São Paulo étant épuisés, YG Entertainment a annoncé un deuxième concert de BABYMONSTER le 19 mars, dans le cadre de sa tournée mondiale.",
-   "url": "https://koreaherald.com/article/10969749",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.a7df5b1aa0bf494da3f5c4274001948e_P1.jpg"
   },
   {
    "id": "v83",
@@ -591,6 +553,45 @@
    "url": "https://www.allkpop.com/article/2026/12/the-wind-confirm-january-5-comeback-with-fifth-mini-album-five-months-after-last-release",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/161903/1797465787-hdr.jpg"
+  },
+  {
+   "id": "n237",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "NCT · Taeyong",
+   "title": "Taeyong (NCT) annonce une tournée solo en Asie et un nouvel album en 2027 🎤",
+   "at": "2026-12-17T05:32:47+00:00",
+   "c": "#f472b6",
+   "txt": "Taeyong dévoile sa tournée « TY TRACK Ⅱ-PA:JANG » : neuf concerts dans sept villes, avec Séoul les 20 et 21 février 2027, puis Macao, Jakarta, Singapour, Bangkok, Kaohsiung et Yokohama jusqu’en avril. Un nouvel album solo est aussi prévu pour le premier semestre 2027. Les préventes pour Séoul démarrent le 21 décembre.",
+   "url": "https://www.soompi.com/article/1898139wpp/ncts-taeyong-announces-solo-asia-tour-new-solo-album-in-2027",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/17143007/nct-taeyong-2027-tour.jpg"
+  },
+  {
+   "id": "n238",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "n Moi",
+   "title": "Jellyfish prépare un nouveau girl group, n Moi, pour janvier 2027 ✨",
+   "at": "2026-12-17T04:20:00+00:00",
+   "c": "#38bdf8",
+   "txt": "Jellyfish Entertainment a annoncé le 16 décembre le début en janvier 2027 de son nouveau girl group « n Moi », son premier depuis gugudan. L’agence n’a pas encore révélé les membres, le titre de début ni le concept : de quoi patienter avec curiosité.",
+   "url": "https://www.allkpop.com/article/2026/12/jellyfish-entertainment-to-debut-new-girl-group-n-moi-in-january-first-since-gugudan",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/161908/1797466130-hdr.jpg"
+  },
+  {
+   "id": "n239",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "Hwasa",
+   "title": "Hwasa boucle une année 2026 record : 750 all-kills, Rock in Rio et premier concert solo 🏆",
+   "at": "2026-12-17T05:00:00+00:00",
+   "c": "#fb7185",
+   "txt": "Selon allkpop, « Good Goodbye » de Hwasa a atteint 750 perfect all-kills, un niveau jamais vu pour une artiste coréenne. Son année comprend aussi son premier concert solo en 12 ans, un passage à Rock in Rio (première artiste solo K-pop à s’y produire) et deux trophées aux MAMA Awards 2026.",
+   "url": "https://www.allkpop.com/article/2026/12/hwasa-wraps-career-best-2026-with-750-perfect-all-kills-rock-in-rio-and-first-solo-concert",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/161930/1797467423-hdr.jpg"
   }
  ],
  "dramas": [
