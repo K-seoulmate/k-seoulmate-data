@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:41:27.815Z",
+ "updated": "2026-12-17T16:47:19.354Z",
  "poll": {
   "q": "Ton week-end K-pop idéal ? 🎄",
   "o": [
@@ -29,16 +29,6 @@
    "tbc": true,
    "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/357805-stray-kids-in-concert-in-paris-in-2027-everything-you-need-to-know-about-when-tickets-go-on-sale",
    "src": "Sortiraparis"
-  },
-  {
-   "id": "e30",
-   "g": "straykids",
-   "type": "album",
-   "title": "Album numérique « SKZ-REPLAY 2026 Pt. 2 »",
-   "at": "2026-12-17T14:00:00+09:00",
-   "tbc": false,
-   "url": "https://en.edaily.co.kr/news/eda202612055081/",
-   "src": "Edaily Global"
   },
   {
    "id": "e31",
@@ -592,6 +582,32 @@
    "url": "https://www.allkpop.com/article/2026/12/hwasa-wraps-career-best-2026-with-750-perfect-all-kills-rock-in-rio-and-first-solo-concert",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/161930/1797467423-hdr.jpg"
+  },
+  {
+   "id": "n240",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Weverse",
+   "title": "Weverse accueille ses trois premiers artistes indiens 🇮🇳",
+   "at": "2026-12-17T02:01:03+00:00",
+   "c": "#38bdf8",
+   "txt": "La plateforme de fans de HYBE ouvre ses premières communautés officielles indiennes avec le rappeur KING, le duo RANJ X Clifr et la chanteuse gini. Ils s'ajoutent aux Philippins BINI et SB19 (mars) et au groupe thaïlandais PiXXiE (novembre). Les trois artistes se produiront au Weverse Con Festival India, à New Delhi, les 27 et 28 mars 2027.",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261217/weverse-signs-first-3-indian-artists-in-market-expansion",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/17/cff50f1d-9875-4ffa-b7c2-ce10584c63bc.png"
+  },
+  {
+   "id": "n241",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Bae Jin-young",
+   "title": "Bae Jin-young (ex-Wanna One) revient en solo avec le single « 26 » le 29 décembre 🎵",
+   "at": "2026-12-17T11:18:00+09:00",
+   "c": "#f472b6",
+   "txt": "Un an et deux mois après son premier EP solo « Still Young », l'ancien membre de Wanna One annonce « 26 », son tout premier single solo, attendu le 29 décembre. Un teaser a été dévoilé pour l'occasion.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/singer-bae-jinyoung-to-return-with-new-single-26/13027748",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13027757.jpg?imageId=13027757&x=0&y=15&cropw=100&croph=47.78&panox=0&panoy=15&panow=100&panoh=47.78&width=1200&height=683"
   }
  ],
  "dramas": [
