@@ -249,20 +249,19 @@
    "cle": "https://www.123seollal.com|1,2,3 Seollal Lille (dates provisoires non confirmées)|2027-01-16",
    "statut": "refuse",
    "vu": "2026-12-15"
+  },
+  {
+   "cle": "https://www.44dansestudio.com/event/stage-progressif-k-pop-8/|Stage progressif K-Pop (Nantes)|2027-01-31",
+   "statut": "propose",
+   "vu": "2026-12-17"
+  },
+  {
+   "cle": "https://cultucoree.fr/event/d-awards-2027-paris/|D Awards Paris 2027 (annulé, selon Cultu'Corée)|2027-01-15",
+   "statut": "refuse",
+   "vu": "2026-12-17"
   }
  ],
  "candidats": [
-  {
-   "id": "v-20261202-1",
-   "city": "Paris",
-   "by": "Sports Donga (D Awards)",
-   "title": "D Awards Paris 2027 – première cérémonie K-pop en Europe",
-   "type": "live",
-   "date": "2027-01-15",
-   "venue": "Plenitude Arena (Paris La Défense Arena), 99 Jardins de l'Arche, Nanterre",
-   "desc": "La toute première cérémonie D Awards en Europe débarque en Île-de-France les 15 et 16 janvier 2027 ! Au programme : concerts et remises de prix avec des artistes annoncés comme TXT, JIHYO ou JONGHO. Les détails de billetterie sont à suivre sur le site officiel.",
-   "url": "https://dlgaming.fr/d-awards-2027-a-paris-la-premiere-ceremonie-k-pop-en-europe-aura-lieu-en-janvier-idA4786.html"
-  },
   {
    "id": "v-20261203-1",
    "city": "Paris",
@@ -529,6 +528,19 @@
    "price": "selon quotient familial",
    "desc": "Envie d'apprendre les chorés de tes groupes préférés ? Ce cours K-pop a lieu chaque mercredi (hors vacances scolaires) jusqu'en juin 2027 : 17h-18h pour les 9-14 ans, 18h-19h30 pour les 12 ans et plus, tous niveaux. Inscription en ligne ou par téléphone.",
    "url": "https://www.paris.fr/activites/k-pop-124819"
+  },
+  {
+   "id": "v-20261217-1",
+   "city": "Nantes",
+   "by": "44 Danse Studio",
+   "title": "Stage progressif K-Pop – 44 Danse Studio",
+   "type": "cours",
+   "date": "2027-01-31",
+   "time": "11:00",
+   "venue": "44 Danse Studio, 6 rue Gabriel, Nantes (quartier Saint-Jacques)",
+   "price": "45 € à 390 € (selon formule)",
+   "desc": "Un stage K-pop progressif pour apprendre des chorés de tes groupes préférés, du débutant au confirmé, de 11h à 17h45 dans un studio nantais. Idéal pour se lancer ou progresser entre fans !",
+   "url": "https://www.44dansestudio.com/event/stage-progressif-k-pop-8/"
   }
  ]
 }
