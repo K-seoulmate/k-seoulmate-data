@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:47:52.015Z",
+ "updated": "2026-12-18T09:46:43.107Z",
  "poll": {
   "q": "Quel MV de la semaine t'a le plus marqué ? 🎬",
   "o": [
@@ -595,6 +595,32 @@
    "url": "https://www.allkpop.com/video/2026/12/iu-rolls-out-reels-tennis-mv-teaser-ahead-of-her-6th-full-length-album-release",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/171113/1797523983_.jpg"
+  },
+  {
+   "id": "n247",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "V (BTS)",
+   "title": "V (BTS) élu voix idéale pour narrer un documentaire de fin d'année 🎙️",
+   "at": "2026-12-18T09:17:45+00:00",
+   "c": "#f472b6",
+   "txt": "Dans un sondage de fans mené par Picnic du 20 novembre au 4 décembre, V de BTS a été choisi comme l'artiste K-pop le mieux adapté pour raconter un documentaire de fin d'année, devant Arno d'Alpha Drive One et Mark, ancien membre de NCT. Les votants ont salué sa voix chaleureuse et naturelle, qui irait aussi très bien à la radio.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/v-from-bts-named-as-kpop-artist-best-suited-for-yearend-documentary-narration/13030764",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13030770.jpg?imageId=13030770&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+  },
+  {
+   "id": "n248",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "RIIZE · Shotaro",
+   "title": "Shotaro (RIIZE) sacré porte-bonheur K-pop des candidats à l'examen d'entrée 🍀",
+   "at": "2026-12-18T04:30:00+00:00",
+   "c": "#34d399",
+   "txt": "Un sondage de fans mené par Picnic du 18 novembre au 2 décembre a désigné Shotaro de RIIZE comme l'artiste K-pop qui porte le plus chance aux élèves qui passent le CSAT, l'examen d'entrée à l'université en Corée. Il a réuni 30 229 votes, devant Beomgyu de TXT et Sakuya de NCT WISH.",
+   "url": "https://www.malaymail.com/news/showbiz/2026/12/18/exam-jitters-riizes-shotaro-tops-poll-as-k-pops-luckiest-charm/247668",
+   "src": "Malay Mail",
+   "img": "https://www.malaymail.com/malaymail/uploads/images/2026/12/18/380406.webp"
   }
  ],
  "dramas": [
