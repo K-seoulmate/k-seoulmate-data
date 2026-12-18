@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T16:47:19.354Z",
+ "updated": "2026-12-18T04:47:52.015Z",
  "poll": {
-  "q": "Ton week-end K-pop idéal ? 🎄",
+  "q": "Quel MV de la semaine t'a le plus marqué ? 🎬",
   "o": [
-   "Marathon de MV de Noël 🎬",
-   "Cours de chorégraphies 💃",
-   "Concert ou événement près de chez moi 🎤",
-   "Binge d'un K-drama 📺"
+   "Stray Kids · Irreplaceable",
+   "Super Junior-D&E · FACE CHECK",
+   "Solji · Child",
+   "BOYFRIEND · Our Winter"
   ]
  },
  "events": [
@@ -52,31 +52,6 @@
   }
  ],
  "posts": [
-  {
-   "id": "a39",
-   "kind": "soon",
-   "vtype": "Single",
-   "artist": "Tim",
-   "title": "Tim revient le 17 décembre avec « As Much as I Loved (Re:Tim) » 🎶",
-   "at": "2026-12-17T18:00:00+09:00",
-   "c": "#fb923c",
-   "txt": "Après sept ans d’absence, Tim sort une version réarrangée de l’un de ses titres, le 17 décembre à 18 h (heure de Séoul). C’est son premier projet chez Gemstone E&M.",
-   "url": "https://www.allkpop.com/article/2026/12/tim-announces-december-17-comeback-with-as-much-as-i-loved-retim",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/120749/1797079764-screenshot-2026-12-12-at-9.png"
-  },
-  {
-   "id": "a37",
-   "kind": "soon",
-   "vtype": "Mini-album",
-   "artist": "H//PE Princess",
-   "title": "H//PE Princess : le mini-album « [ARCH//PE 365] » sort le 18 décembre 👑",
-   "at": "2026-12-18T12:00:00+09:00",
-   "c": "#c084fc",
-   "txt": "D'après le calendrier de Kpopping, H//PE Princess revient le 18 décembre avec le mini-album « [ARCH//PE 365] ».",
-   "url": "https://kpopping.com/calendar",
-   "src": "Kpopping"
-  },
   {
    "id": "c11",
    "kind": "live",
@@ -223,19 +198,6 @@
    "src": "Agenda Culturel Paris"
   },
   {
-   "id": "a34",
-   "kind": "soon",
-   "vtype": "Album numérique",
-   "artist": "Stray Kids",
-   "title": "Stray Kids : « SKZ-REPLAY 2026 Pt. 2 » arrive le 17 décembre 🎁",
-   "at": "2026-12-17T14:00:00+09:00",
-   "c": "#f87171",
-   "txt": "Stray Kids sortira l'album numérique « SKZ-REPLAY 2026 Pt. 2 » le 17 décembre à 14 h (Séoul). Le groupe donnera aussi deux concerts spéciaux « RUN IT SEOUL SPECIAL » les 1er et 2 janvier 2027 au Gocheok Sky Dome de Séoul : prévente fan club les 7 et 8 décembre, billetterie générale dès le 9 décembre.",
-   "url": "https://en.edaily.co.kr/news/eda202612055081/",
-   "src": "Edaily Global",
-   "img": "https://eda.edailystatic.com/data/eda/image/2026/12/05/eda20261205100058.jpg"
-  },
-  {
    "id": "m-live-verivery-paris",
    "kind": "live",
    "vtype": "Concert",
@@ -311,19 +273,6 @@
    "img": "https://static.inews24.com/v1/494eee7290b54d.jpg"
   },
   {
-   "id": "n220",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "NewJeans",
-   "title": "NewJeans : « Ditto » passe le milliard d'écoutes sur Spotify 🎧",
-   "at": "2026-12-15T11:11:00+09:00",
-   "c": "#38bdf8",
-   "txt": "« Ditto » vient de franchir 1 milliard d'écoutes sur Spotify. C'est le 2e titre de NewJeans à rejoindre le Billions Club, après « OMG » plus tôt ce mois-ci. Sorti le 19 décembre 2022, ce titre au son Baltimore club est devenu un classique de l'hiver en Corée et avait offert au groupe sa première entrée au Billboard Hot 100.",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261215/newjeans-scores-2nd-spotify-billion-stream-hit-with-ditto",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/12/15/6951e47f-e446-49a6-9311-ced800d71a42.jpg"
-  },
-  {
    "id": "v83",
    "kind": "video",
    "vtype": "Single",
@@ -335,71 +284,6 @@
    "url": "https://www.youtube.com/results?search_query=Solji+Child+MV",
    "src": "Recherche YouTube",
    "img": "https://www.starnewskorea.com/og-card/en/2026121510455891897/1-20261215112027.jpg"
-  },
-  {
-   "id": "n222",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "ENHYPEN",
-   "title": "ENHYPEN entre pour la 1re fois au Billboard Hot 100 avec « I Want You » 🎉",
-   "at": "2026-12-15T15:00:00+00:00",
-   "c": "#a78bfa",
-   "txt": "C'est une première pour le groupe : « I Want You » apparaît au n° 93 du Billboard Hot 100, selon Soompi (classement publié le 15 décembre). ENHYPEN rejoint ainsi BTS, Stray Kids et ATEEZ, les seuls groupes de garçons K-pop déjà passés par ce classement. Félicitations aux ENGENE 💜",
-   "url": "https://www.soompi.com/article/1897580wpp/enhypen-enters-billboard-hot-100-for-1st-time-with-i-want-you",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/15232453/ENHYPEN_cb7a07.jpeg"
-  },
-  {
-   "id": "n223",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "KATSEYE",
-   "title": "KATSEYE : « Animal » tient 20 semaines au Hot 100 et grimpe au n° 3 du Pop Airplay 🐾",
-   "at": "2026-12-16T01:06:14+00:00",
-   "c": "#a78bfa",
-   "txt": "Toujours là : « Animal » occupe le n° 72 du Billboard Hot 100 pour sa 20e semaine dans le classement. Le titre gagne aussi deux places au Pop Airplay, où il atteint le n° 3, son meilleur rang pour le groupe, d'après K-Popit. Belle série pour les fans du groupe !",
-   "url": "https://k-popit.com/articles/2026121628872",
-   "src": "K-Popit",
-   "img": "https://imagedelivery.net/l1Bzo8LRyoaogf5OFVsfnA/112c25f9-8ff7-4415-a8c4-ed875ad48200/news16x9"
-  },
-  {
-   "id": "n224",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "IU",
-   "title": "IU dévoile le teaser du MV de « B-movie » avant son album du 4 janvier 🎞️",
-   "at": "2026-12-16T01:20:00+00:00",
-   "c": "#f472b6",
-   "txt": "EDAM Entertainment a mis en ligne ce 16 décembre à minuit (heure de Séoul) un teaser d'environ 27 secondes du MV de « B-movie », titre de son 6e album studio. On y retrouve l'acteur Heo Nam Jun, avec une apparition surprise du critique de cinéma Lee Dong Jin. L'album sort le 4 janvier 2027 à 18 h (heure de Séoul) et le MV complet suit le 13 janvier.",
-   "url": "https://www.allkpop.com/article/2026/12/ius-b-movie-teaser-brings-back-heo-nam-jun-and-a-surprise-lee-dong-jin-cameo",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/142328/1797308925-iu-a-known-person-poster-header-1000x625.jpg"
-  },
-  {
-   "id": "n225",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "RESCENE · BTS · ATEEZ · aespa · ILLIT",
-   "title": "Réputation de marque de décembre : RESCENE prend la tête, BTS 2e, ATEEZ 3e 🏆",
-   "at": "2026-12-15T15:00:00+00:00",
-   "c": "#38bdf8",
-   "txt": "Le classement de réputation de marque des groupes d'idols de décembre place RESCENE n° 1, devant BTS, ATEEZ, aespa et ILLIT, d'après Soompi (15 décembre).",
-   "url": "https://www.soompi.com/article/1897665wpp/december-idol-group-brand-reputation-rankings-announced-6",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/16084948/RESCENE-BTS-ATEEZ.jpg"
-  },
-  {
-   "id": "n228",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "LIGHTSUM",
-   "title": "LIGHTSUM chantera le générique d'un anime japonais 🎌",
-   "at": "2026-12-16T01:40:00+00:00",
-   "c": "#34d399",
-   "txt": "Cube Entertainment annonce que LIGHTSUM interprète « Seeno de Jump », générique de l'anime « Crowned in a Hundred Days », diffusé chaque mercredi à partir du 6 janvier, d'après allkpop. Une première pour le groupe, qui retrouve aussi le public japonais le 28 décembre à Tokyo.",
-   "url": "https://www.allkpop.com/article/2026/12/lightsum-land-their-first-anime-opening-theme-with-crowned-in-a-hundred-days",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/150114/1797315298-lightsum-first-win-header-1000x625.jpg"
   },
   {
    "id": "v84",
@@ -452,19 +336,6 @@
    "url": "https://www.allkpop.com/article/2026/12/i-dles-miyeon-to-hold-her-first-ever-solo-fan-concert-on-her-birthday",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/161755/1797461737-hdr.jpg"
-  },
-  {
-   "id": "n234",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Nine to Six",
-   "title": "« Nine to Six » reste n° 1 des dramas de semaine pour la 3e semaine 📺",
-   "at": "2026-12-16T22:25:00+00:00",
-   "c": "#34d399",
-   "txt": "La comédie romantique de SBS avec Park Min Young et Yuk Sung Jae garde la tête des dramas de semaine trois semaines de suite. Selon FlixPatrol, elle était n° 5 du classement mondial de Prime Video au 12 décembre et entrée dans le top 10 de 34 pays.",
-   "url": "https://www.allkpop.com/article/2026/12/park-min-youngs-nine-to-six-maintains-no-1-spot-for-3-consecutive-weeks-reaches-global-ott-charts",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/161648/1797457680-allkpop-header-photo.jpg"
   },
   {
    "id": "n235",
@@ -608,6 +479,122 @@
    "url": "https://www.koreajoongangdaily.com/entertainment/singer-bae-jinyoung-to-return-with-new-single-26/13027748",
    "src": "Korea JoongAng Daily",
    "img": "https://image.koreajoongangdaily.com/13027757.jpg?imageId=13027757&x=0&y=15&cropw=100&croph=47.78&panox=0&panoy=15&panow=100&panoh=47.78&width=1200&height=683"
+  },
+  {
+   "id": "n242",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "Stray Kids",
+   "title": "Stray Kids : le MV d'« Irreplaceable » dépasse les 8 millions de vues en moins d'une journée 🔥",
+   "at": "2026-12-17T22:27:46+00:00",
+   "c": "#f87171",
+   "txt": "Sorti le 17 décembre en même temps que l'album numérique « SKZ-REPLAY 2026 Pt. 2 » (21 titres), le MV d'« Irreplaceable » a passé les 8 millions de vues sur YouTube en moins d'un jour, selon KpopStarz. L'album réunit aussi plusieurs titres écrits par les membres, sortis officiellement pour la première fois. Bravo aux STAY 💛",
+   "url": "https://www.kpopstarz.com/articles/323608/20261217/stray-kids-irreplaceable-video-8-million-views.htm",
+   "src": "KpopStarz",
+   "img": "https://d.kpopstarz.com/en/full/1727630/stray-kids-irreplaceable-teaser-image.jpg"
+  },
+  {
+   "id": "n243",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "izna",
+   "title": "izna : trois grands shows de fin d'année au programme 🎤",
+   "at": "2026-12-17T23:11:36+00:00",
+   "c": "#38bdf8",
+   "txt": "Le girl group rookie izna est annoncé sur les trois grandes télés de fin d'année : le Global Festival du KBS Song Festival le 18 décembre (avec Bang Ji-min en MC), le SBS Gayo Daejeon le 24 décembre et le MBC Gayo Daejeon le 31 décembre, rapporte Korea Daily. Un beau programme pour clôturer 2026 ✨",
+   "url": "https://en.koreadaily.com/izna-sweeps-3-major-end-of-year-tv-music-shows/",
+   "src": "Korea Daily",
+   "img": "https://en.koreadaily.com/wp-content/uploads/2026/12/202612180746774104_6b2468efd23d1.jpg"
+  },
+  {
+   "id": "n244",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "AtHeart",
+   "title": "AtHeart revient le 18 janvier avec l'EP « Dear. Eve » 💌",
+   "at": "2026-12-18T12:08:24+09:00",
+   "c": "#f472b6",
+   "txt": "Le girl group AtHeart annonce son 2e EP « Dear. Eve » pour le 18 janvier, son premier retour en environ cinq mois après le single « 3!4! ». Le teaser évoque un voyage et une aventure ; la tracklist et le titre principal ne sont pas encore connus.",
+   "url": "https://www.koreaherald.com/article/10973960",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.25135a1dce93465283fe32b95ecd0491_P1.jpg"
+  },
+  {
+   "id": "n245",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Séoul",
+   "title": "Séoul : le festival de lumières du DDP brille jusqu'au 31 décembre ✨",
+   "at": "2026-12-18T12:29:34+09:00",
+   "c": "#fbbf24",
+   "txt": "Le Dongdaemun Design Plaza accueille « Seoul Light DDP 2026 Winter » depuis jeudi et jusqu'au 31 décembre : projections de lumière sur la façade, avec Haechi, les Kakao Friends et des projections K-pop les jours fériés. Le 31 au soir, show en direct et feux d'artifice à minuit, avec rues fermées et métro prolongé.",
+   "url": "https://www.koreaherald.com/article/10973970",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.ad61c552c3b348b3a9389cc916a1f423_P1.jpg"
+  },
+  {
+   "id": "n246",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Yuta (NCT 127)",
+   "title": "Yuta (NCT 127) sortira son EP « DEFY » le 17 mars 2027 🎧",
+   "at": "2026-12-17T17:52:16+00:00",
+   "c": "#a78bfa",
+   "txt": "Annoncé le 16 décembre sur le site japonais de NCT, l'EP « DEFY » compte six titres, dont tous les textes sont coécrits par Yuta. L'annonce dévoile aussi une nouvelle image d'artiste, un logo et des chaînes officielles solo.",
+   "url": "https://www.kpopstarz.com/articles/323604/20261217/yuta-defy-ep-release-march-17-2027.htm",
+   "src": "KpopStarz",
+   "img": "https://d.kpopstarz.com/en/full/560772/yuta.jpg"
+  },
+  {
+   "id": "v87",
+   "kind": "video",
+   "vtype": "Teaser",
+   "artist": "IU",
+   "title": "IU dévoile le teaser du MV de « Reels Tennis » 🎾",
+   "at": "2026-12-18T00:00:00+09:00",
+   "c": "#f472b6",
+   "txt": "À minuit (heure de Séoul) le 18 décembre, IU a publié un teaser du MV de « Reels Tennis ». Son 6e album studio sort le 4 janvier 2027 à 18 h (heure de Séoul), son premier depuis « LILAC » en mars 2021.",
+   "url": "https://www.youtube.com/watch?v=hcCr0dR5h74",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/171113/1797523983_.jpg"
+  },
+  {
+   "id": "v88",
+   "kind": "video",
+   "vtype": "Teaser",
+   "artist": "Wonho",
+   "title": "Wonho annonce le single « Blinded by Yellow » avec un teaser 🌼",
+   "at": "2026-12-18T00:00:00+09:00",
+   "c": "#fbbf24",
+   "txt": "Teaser publié à minuit (heure de Séoul) le 18 décembre : on y voit Wonho envoyer des lettres en savourant les petits plaisirs du quotidien. Il animera aussi le 27 décembre à Séoul le « 2026 WONHO CHRISTMAS SPECIAL : CHRISTMAS ON SCREEN ».",
+   "url": "https://www.youtube.com/watch?v=cFC_gNeNwUs",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/171043/1797522181_.jpg"
+  },
+  {
+   "id": "a41",
+   "kind": "soon",
+   "vtype": "Single spécial",
+   "artist": "MOON BYUL (MAMAMOO)",
+   "title": "MOON BYUL sort le single spécial « BDAY RECORD : 1222 » le 22 décembre 🎂",
+   "at": "2026-12-22T12:00:00+09:00",
+   "c": "#f59e0b",
+   "txt": "MOON BYUL (MAMAMOO) sortira un single spécial « BDAY RECORD : 1222 » le 22 décembre selon le calendrier des comebacks. Date et horaire susceptibles d'évoluer.",
+   "url": "https://www.kpopcomebacks.com/calendar/2026/12/",
+   "src": "KpopComebacks"
+  },
+  {
+   "id": "a42",
+   "kind": "soon",
+   "vtype": "Album",
+   "artist": "IU",
+   "title": "IU : son 6e album sort le 4 janvier 2027 💜",
+   "at": "2027-01-04T18:00:00+09:00",
+   "c": "#c084fc",
+   "txt": "Après les teasers de MV, IU sortira son 6e album studio le 4 janvier à 18 h (heure de Séoul), son premier depuis « LILAC » (mars 2021), d'après allkpop.",
+   "url": "https://www.allkpop.com/video/2026/12/iu-rolls-out-reels-tennis-mv-teaser-ahead-of-her-6th-full-length-album-release",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/171113/1797523983_.jpg"
   }
  ],
  "dramas": [
