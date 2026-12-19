@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:47:23.080Z",
+ "updated": "2026-12-19T09:47:16.140Z",
  "poll": {
   "q": "Quel K-drama regardes-tu ce week-end ? 📺",
   "o": [
@@ -174,18 +174,6 @@
    "src": "Shotgun"
   },
   {
-   "id": "m-live-mcnd-paris",
-   "kind": "live",
-   "vtype": "Concert",
-   "artist": "MCND",
-   "title": "Paris, 8 décembre 2026",
-   "at": "2026-12-08T20:00:00+01:00",
-   "c": "#3a3a5e",
-   "txt": "MCND en concert au Café de la Danse à Paris ! 🎤 Rendez-vous à 20h.",
-   "url": "https://75.agendaculturel.fr/concert/mcnd.html",
-   "src": "Agenda Culturel Paris"
-  },
-  {
    "id": "m-live-evnne-paris",
    "kind": "live",
    "vtype": "Concert",
@@ -351,45 +339,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/161903/1797465787-hdr.jpg"
   },
   {
-   "id": "n244",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "AtHeart",
-   "title": "AtHeart revient le 18 janvier avec l'EP « Dear. Eve » 💌",
-   "at": "2026-12-18T12:08:24+09:00",
-   "c": "#f472b6",
-   "txt": "Le girl group AtHeart annonce son 2e EP « Dear. Eve » pour le 18 janvier, son premier retour en environ cinq mois après le single « 3!4! ». Le teaser évoque un voyage et une aventure ; la tracklist et le titre principal ne sont pas encore connus.",
-   "url": "https://www.koreaherald.com/article/10973960",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.25135a1dce93465283fe32b95ecd0491_P1.jpg"
-  },
-  {
-   "id": "n245",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Séoul",
-   "title": "Séoul : le festival de lumières du DDP brille jusqu'au 31 décembre ✨",
-   "at": "2026-12-18T12:29:34+09:00",
-   "c": "#fbbf24",
-   "txt": "Le Dongdaemun Design Plaza accueille « Seoul Light DDP 2026 Winter » depuis jeudi et jusqu'au 31 décembre : projections de lumière sur la façade, avec Haechi, les Kakao Friends et des projections K-pop les jours fériés. Le 31 au soir, show en direct et feux d'artifice à minuit, avec rues fermées et métro prolongé.",
-   "url": "https://www.koreaherald.com/article/10973970",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.ad61c552c3b348b3a9389cc916a1f423_P1.jpg"
-  },
-  {
-   "id": "n246",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Yuta (NCT 127)",
-   "title": "Yuta (NCT 127) sortira son EP « DEFY » le 17 mars 2027 🎧",
-   "at": "2026-12-17T17:52:16+00:00",
-   "c": "#a78bfa",
-   "txt": "Annoncé le 16 décembre sur le site japonais de NCT, l'EP « DEFY » compte six titres, dont tous les textes sont coécrits par Yuta. L'annonce dévoile aussi une nouvelle image d'artiste, un logo et des chaînes officielles solo.",
-   "url": "https://www.kpopstarz.com/articles/323604/20261217/yuta-defy-ep-release-march-17-2027.htm",
-   "src": "KpopStarz",
-   "img": "https://d.kpopstarz.com/en/full/560772/yuta.jpg"
-  },
-  {
    "id": "v87",
    "kind": "video",
    "vtype": "Teaser",
@@ -454,19 +403,6 @@
    "img": "https://image.koreajoongangdaily.com/13030770.jpg?imageId=13030770&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
   },
   {
-   "id": "n248",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "RIIZE · Shotaro",
-   "title": "Shotaro (RIIZE) sacré porte-bonheur K-pop des candidats à l'examen d'entrée 🍀",
-   "at": "2026-12-18T04:30:00+00:00",
-   "c": "#34d399",
-   "txt": "Un sondage de fans mené par Picnic du 18 novembre au 2 décembre a désigné Shotaro de RIIZE comme l'artiste K-pop qui porte le plus chance aux élèves qui passent le CSAT, l'examen d'entrée à l'université en Corée. Il a réuni 30 229 votes, devant Beomgyu de TXT et Sakuya de NCT WISH.",
-   "url": "https://www.malaymail.com/news/showbiz/2026/12/18/exam-jitters-riizes-shotaro-tops-poll-as-k-pops-luckiest-charm/247668",
-   "src": "Malay Mail",
-   "img": "https://www.malaymail.com/malaymail/uploads/images/2026/12/18/380406.webp"
-  },
-  {
    "id": "n249",
    "kind": "news",
    "vtype": "Coulisses",
@@ -478,19 +414,6 @@
    "url": "https://www.koreajoongangdaily.com/entertainment/bts-returns-to-singapore-as-a-full-group-for-the-first-time-since-2019/13028470",
    "src": "Korea JoongAng Daily",
    "img": "https://image.koreajoongangdaily.com/13028507.jpg?imageId=13028507&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
-  },
-  {
-   "id": "n250",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "H//PE Princess",
-   "title": "H//PE Princess fête sa première année avec l'album spécial « ARCH//PE 365 » 🎂",
-   "at": "2026-12-18T00:00:00+00:00",
-   "c": "#fb7185",
-   "txt": "Le groupe sort le 18 décembre le mini-album spécial « ARCH//PE 365 » pour marquer sa première année ensemble. Il comprend une reprise de « Very Good » de Block B, soutenue par Zico, l'auteur du titre original, d'après allkpop.",
-   "url": "https://www.allkpop.com/article/2026/12/h-pe-princess-drop-anniversary-album-arch-pe-365-with-zico-backed-very-good-remake",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/171801/1797548473-hdr.jpg"
   },
   {
    "id": "cl-20261218",
@@ -556,6 +479,110 @@
    "url": "https://www.allkpop.com/article/2026/12/illit-releases-holiday-version-of-pop-bringing-festive-cheer-to-year-end-season",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/181042/1797608562-allkpop-header-photo.jpg"
+  },
+  {
+   "id": "n255",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "IVE",
+   "title": "IVE affiche complet pour ses 3 concerts bonus au KSPO Dome 🎪",
+   "at": "2026-12-19T05:31:00+00:00",
+   "c": "#f472b6",
+   "txt": "Starship Entertainment a annoncé le 19 décembre que les trois dates supplémentaires de la tournée « SHOW WHAT I AM » sont complètes. Rendez-vous les 29, 30 et 31 janvier 2027 au KSPO Dome de Séoul, là où la tournée avait démarré. Le mini-album « IVE SECRET » (octobre 2026) a dépassé le million d'exemplaires cumulés, selon l'article.",
+   "url": "https://www.allkpop.com/article/2026/12/ive-sells-out-all-three-encore-shows-at-the-venue-where-its-world-tour-began",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/182210/1797649835-f8e7e30e-31c4-4299-90d3-526f756b98c2.jpeg"
+  },
+  {
+   "id": "n256",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS",
+   "title": "BTS élu artiste n° 1 de 2026 par 38 experts de l'industrie musicale 🏆",
+   "at": "2026-12-19T07:16:00+00:00",
+   "c": "#a78bfa",
+   "txt": "Une enquête de News1 auprès de 38 professionnels de la musique place BTS en tête de 2026 avec 9 votes, devant ATEEZ (6) et BIGBANG (4). L'album « ARIRANG » est sorti le 20 mars et a débuté n° 1 au Billboard 200 ; la tournée compte 97 concerts dans 35 villes.",
+   "url": "https://www.allkpop.com/article/2026/12/bts-named-2026s-top-artist-in-survey-of-38-music-industry-experts",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/190212/1797664353-20260323085046992-3akcki9j.jpg"
+  },
+  {
+   "id": "n257",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "Kim Jae Joong",
+   "title": "Kim Jae Joong de retour au KBS Song Festival après 20 ans 🎤",
+   "at": "2026-12-19T08:24:00+00:00",
+   "c": "#fb923c",
+   "txt": "Le 18 décembre, Kim Jae Joong est monté sur la scène du « KBS Song Festival Global Festival » à la KBS Arena, sa première apparition à ce festival depuis 2006, selon son agence iNKODE Entertainment. Il a interprété de nouvelles versions de « Mine » et « Tonight ». Il sera en concert à Séoul les 23 et 24 janvier 2027.",
+   "url": "https://www.allkpop.com/article/2026/12/kim-jae-joong-returns-to-kbs-song-festival-for-the-first-time-in-20-years",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/190219/1797664747-screenshot-2026-12-19-at-4.png"
+  },
+  {
+   "id": "n258",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "SBS Gayo Daejeon",
+   "title": "SBS Gayo Daejeon : des places revendues illégalement annulées 🎟️",
+   "at": "2026-12-19T07:53:00+00:00",
+   "c": "#38bdf8",
+   "txt": "Les organisateurs ont annulé le droit d'entrée de billets revendus en infraction avec le règlement et annonceront d'autres annulations par étapes. Ils rappellent que les invitations ne se revendent pas et conseillent d'éviter les canaux non officiels. Le show se tient les 24 et 25 décembre au KINTEX d'Ilsan.",
+   "url": "https://www.allkpop.com/article/2026/12/sbs-gayo-daejeon-cancels-entry-rights-for-tickets-linked-to-unauthorized-resale",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/190242/1797666123-screenshot-2026-12-19-at-4.png"
+  },
+  {
+   "id": "n259",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "RESCENE · Woni",
+   "title": "Woni (RESCENE) se repose et manque une séance de dédicaces 💛",
+   "at": "2026-12-19T06:01:00+00:00",
+   "c": "#facc15",
+   "txt": "Son agence The Muze Entertainment indique que Woni a eu des symptômes de rhume et de la fièvre ; les médecins lui ont conseillé du repos, elle n'a donc pas participé à la séance de dédicaces du 18 décembre. L'agence dit la soutenir pour qu'elle retrouve ses fans en bonne santé.",
+   "url": "https://www.allkpop.com/article/2026/12/rescenes-woni-to-sit-out-fan-signing-event-due-to-health-concerns",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/182220/1797650425-d9235d81-5d28-489c-b29e-d7560c943e08.jpeg"
+  },
+  {
+   "id": "n260",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "K-Culture",
+   "title": "Live Nation prévoit une salle de 20 000 places à Goyang 🏟️",
+   "at": "2026-12-19T09:05:00+00:00",
+   "c": "#34d399",
+   "txt": "Live Nation projette une arène de 20 000 places à Goyang, dans la « K-Culture Valley », pour une ouverture visée en 2032. L'objectif est de répondre au manque de grandes salles de concert en Corée ; les retombées annoncées (1,6 million de visiteurs par an) sont des estimations.",
+   "url": "https://www.allkpop.com/article/2026/12/live-nation-plans-20000-seat-goyang-arena-as-korea-seeks-more-concert-venues",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/190256/1797666987-screenshot-2026-12-19-at-4.png"
+  },
+  {
+   "id": "n261",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Lee Min-ho",
+   "title": "Lee Min-ho : son prochain K-drama attendu sur Netflix en 2027 📺",
+   "at": "2026-12-19T07:57:24+00:00",
+   "c": "#60a5fa",
+   "txt": "« But Your Love » réunit Lee Min-ho et Park Gyu-young, avec 14 épisodes prévus les mercredis et jeudis à partir du 18 août 2027 sur SBS. Une diffusion simultanée sur Netflix est attendue en Corée, mais les droits internationaux (dont la France) ne sont pas confirmés et la date peut changer.",
+   "url": "https://altselection.ouest-france.fr/but-your-love-lee-min-ho-netflix-2027/",
+   "src": "K-Sélection",
+   "img": "https://altselection.ouest-france.fr/wp-content/uploads/2026/12/Le-nouveau-K-drama-de-Lee-Min-ho-debarquera-sur-Netflix.jpeg"
+  },
+  {
+   "id": "n262",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Song Kang",
+   "title": "Song Kang : « White Scandal » sera sur Disney+ plutôt que Netflix 🎬",
+   "at": "2026-12-19T04:34:49+00:00",
+   "c": "#c084fc",
+   "txt": "Le prochain K-drama de Song Kang, au programme 2027 de MBC, aura Disney+ comme diffuseur. Kim So-hyun, sa partenaire dans « Love Alarm », reprend le premier rôle féminin. Pas de date annoncée, et la disponibilité en France reste à confirmer.",
+   "url": "https://altselection.ouest-france.fr/white-scandal-song-kang-disney-netflix-2027/",
+   "src": "K-Sélection",
+   "img": "https://altselection.ouest-france.fr/wp-content/uploads/2026/12/Le-nouveau-K-drama-de-Song-Kang-debarquera-sur-Disney-plutot-que-sur-Netflix-en-2027.jpg"
   }
  ],
  "dramas": [
