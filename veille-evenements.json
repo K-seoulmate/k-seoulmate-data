@@ -259,72 +259,24 @@
    "cle": "https://cultucoree.fr/event/d-awards-2027-paris/|D Awards Paris 2027 (annulé, selon Cultu'Corée)|2027-01-15",
    "statut": "refuse",
    "vu": "2026-12-17"
+  },
+  {
+   "cle": "https://www.bataclan.fr/evenement/adela_2027-01-22_en|Adéla – Red Bottoms Tour (artiste non K-pop)|2027-01-22",
+   "statut": "refuse",
+   "vu": "2026-12-19"
+  },
+  {
+   "cle": "https://www.jds.fr/artistes/wild-wild-27324_N|WILD WILD (spectacle de danse, pas K-pop)|2027-03-08",
+   "statut": "refuse",
+   "vu": "2026-12-19"
+  },
+  {
+   "cle": "https://www.eventbrite.co.uk/e/oceanfromtheblue-back-to-blue-europe-tour-2027-paris-tickets-1999948061489|OCEANFROMTHEBLUE – Back To Blue à La Bellevilloise (non vérifié)|2027-03-14",
+   "statut": "refuse",
+   "vu": "2026-12-19"
   }
  ],
  "candidats": [
-  {
-   "id": "v-20261203-1",
-   "city": "Paris",
-   "by": "Village Coréen",
-   "title": "Marché de Noël coréen : K-pop, K-food et K-beauty",
-   "type": "conv",
-   "date": "2026-12-06",
-   "time": "11:00",
-   "venue": "Nama – Nazareth Market, 43 rue Notre-Dame-de-Nazareth, Paris 3e",
-   "price": "5 €",
-   "desc": "Un marché de Noël 100 % coréen de 400 m² dans le Marais : K-pop, street food, K-beauty, artisanat et animations. Parfait pour une sortie entre fans et dénicher des cadeaux de Noël !",
-   "url": "https://shotgun.live/fr/festivals/marche-de-noel-coreen"
-  },
-  {
-   "id": "v-20261203-2",
-   "city": "Paris",
-   "by": "Live Nation / Accor Arena",
-   "title": "aespa – LIVE TOUR « SYNK : COMPLAEXITY » à l'Accor Arena",
-   "type": "live",
-   "date": "2027-02-02",
-   "venue": "Accor Arena, 8 boulevard de Bercy, Paris 12e",
-   "price": "à partir de 62 €",
-   "desc": "Le girl group aespa débarque à Paris-Bercy pour sa tournée SYNK : COMPLAEXITY. Une grosse soirée à ne pas rater pour les MY !",
-   "url": "https://www.livenation.fr/aespa-tickets-adp1422768"
-  },
-  {
-   "id": "v-20261203-3",
-   "city": "Paris",
-   "by": "Fnac Spectacles (billetterie)",
-   "title": "K-Pop Forever ! à La Seine Musicale",
-   "type": "live",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "venue": "La Seine Musicale, Île Seguin, Boulogne-Billancourt",
-   "desc": "Le show hommage à la K-pop avec les hits de BLACKPINK, BTS et TWICE, mis en scène avec chorégraphies. Billetterie indiquée indisponible, des places peuvent se libérer.",
-   "url": "https://www.fnacspectacles.com/event/k-pop-forever-tournee-la-seine-musicale-boulogne-billancourt-21076318/"
-  },
-  {
-   "id": "v-20261204-1",
-   "city": "Rennes",
-   "by": "Indigo Productions",
-   "title": "K-Pop Forever ! au Liberté de Rennes",
-   "type": "live",
-   "date": "2026-12-12",
-   "time": "20:00",
-   "venue": "Le Liberté, Rennes",
-   "price": "44 à 74 €",
-   "desc": "Un show live qui revisite les tubes de BLACKPINK, BTS ou TWICE sur grande scène. Une soirée à chanter et danser entre fans, juste avant Noël !",
-   "url": "https://billetterie-indigo-productions.tickandlive.com/tournee/k-pop-forever"
-  },
-  {
-   "id": "v-20261204-2",
-   "city": "Dijon",
-   "by": "Label LN",
-   "title": "K-Pop Forever au Zénith de Dijon",
-   "type": "live",
-   "date": "2026-12-20",
-   "time": "16:00",
-   "venue": "Zénith de Dijon, Dijon",
-   "price": "44 à 74 €",
-   "desc": "Un dimanche après-midi K-pop avec un show qui reprend les gros hits de BLACKPINK, BTS ou TWICE. Idéal pour y aller en bande de fans !",
-   "url": "https://label-ln.trium.fr/fr/t/-/event/64762"
-  },
   {
    "id": "v-20261205-1",
    "city": "Paris",
