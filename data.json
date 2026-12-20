@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T16:51:34.754Z",
+ "updated": "2026-12-20T04:51:53.948Z",
  "poll": {
-  "q": "Quel K-drama regardes-tu ce week-end ? 📺",
+  "q": "Quel concept K-pop t'attire le plus en cette fin d'année ? ❄️",
   "o": [
-   "Gift · Netflix",
-   "Sacred Jewel · Prime Video",
-   "Good Partner 2 · Viki",
-   "Family Matters 2 · Viki"
+   "Ballades d'hiver 🎄",
+   "Chorégraphies explosives 🔥",
+   "Titres pop sucrés 🍬",
+   "Hip-hop et rap 🎤"
   ]
  },
  "events": [
@@ -352,19 +352,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/171113/1797523983_.jpg"
   },
   {
-   "id": "v88",
-   "kind": "video",
-   "vtype": "Teaser",
-   "artist": "Wonho",
-   "title": "Wonho annonce le single « Blinded by Yellow » avec un teaser 🌼",
-   "at": "2026-12-18T00:00:00+09:00",
-   "c": "#fbbf24",
-   "txt": "Teaser publié à minuit (heure de Séoul) le 18 décembre : on y voit Wonho envoyer des lettres en savourant les petits plaisirs du quotidien. Il animera aussi le 27 décembre à Séoul le « 2026 WONHO CHRISTMAS SPECIAL : CHRISTMAS ON SCREEN ».",
-   "url": "https://www.youtube.com/watch?v=cFC_gNeNwUs",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/171043/1797522181_.jpg"
-  },
-  {
    "id": "a41",
    "kind": "soon",
    "vtype": "Single spécial",
@@ -583,6 +570,84 @@
    "url": "https://soompi.com/article/1898058wpp/bae-jin-young-announces-1st-ever-solo-comeback-with-teaser-for-26",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/17125528/Bae-Jin-Young.jpg"
+  },
+  {
+   "id": "v89",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "Wonho",
+   "title": "Wonho dévoile le MV de « Blinded By Yellow » 🍊",
+   "at": "2026-12-19T16:39:00+00:00",
+   "c": "#fbbf24",
+   "txt": "Après la sortie du single anglophone le 18 décembre, Wonho publie son MV officiel : un titre nostalgique aux couleurs de l'hiver, avec des clémentines et des polaroïds, qui parle de souvenirs et d'un doux regret du passé.",
+   "url": "https://www.youtube.com/watch?v=jit2UPG844Y",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/191139/1797698369_.jpg"
+  },
+  {
+   "id": "n266",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BabyMonster",
+   "title": "BabyMonster lance « Baemoniez », sa gamme de personnages 🧸",
+   "at": "2026-12-20T03:32:54+00:00",
+   "c": "#f472b6",
+   "txt": "YG Entertainment a dévoilé vendredi le nom, le logo et les designs de « Baemoniez », une ligne de produits dérivés pour BabyMonster. Le nom mêle le surnom du groupe et celui de ses fans. Les personnages étaient apparus en mai sous forme de porte-clés en peluche avec l'EP « Choom », et d'autres produits sont prévus.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/babymonster-launches-baemoniez-character-merchandise/13031680",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13031695.jpg?imageId=13031695&x=0&y=37.53&cropw=100&croph=31.85&panox=0&panoy=37.53&panow=100&panoh=31.85&width=1200&height=683"
+  },
+  {
+   "id": "n267",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "K-pop",
+   "title": "Les ventes d'albums K-pop repassent la barre des 100 millions en Corée 💿",
+   "at": "2026-12-18T08:00:44+00:00",
+   "c": "#a78bfa",
+   "txt": "Selon le Circle Chart, environ 101 millions d'albums K-pop ont été vendus en Corée de janvier à novembre 2026, une première en trois ans (98 millions en 2024, 93 millions en 2025). Les LP et les albums à plateforme (QR ou NFC) tirent la hausse, avec « Arirang » de BTS en tête : près de 4,3 millions d'exemplaires.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/kpop-album-sales-surpass-100-million-sales-in-korea-with-btss-arirang-in-lead/13030646",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13030676.jpg?imageId=13030676&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+  },
+  {
+   "id": "n268",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS · GOT7 · ATEEZ",
+   "title": "Classement de réputation de décembre : Jimin en tête chez les garçons 📊",
+   "at": "2026-12-19T04:03:50+00:00",
+   "c": "#34d399",
+   "txt": "Le classement de réputation de marque de décembre pour les membres de boy groups place Jimin (BTS) n° 1, devant Park Jinyoung (GOT7) et Wooyoung (ATEEZ). Jin et Jung Kook (BTS) complètent le top 5.",
+   "url": "https://www.soompi.com/article/1898510wpp/december-boy-group-member-brand-reputation-rankings-announced-7",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/19125720/Jimin-Park-Jinyoung-Wooyoung.jpg"
+  },
+  {
+   "id": "n269",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Good Partner 2",
+   "title": "« Good Partner 2 » lance sa 2e moitié en tête des audiences de la semaine ⚖️",
+   "at": "2026-12-19T03:30:49+00:00",
+   "c": "#fb923c",
+   "txt": "Le drama juridique de SBS a démarré sa seconde moitié le 18 décembre : selon Nielsen Korea, l'épisode a réuni 14,2 % d'audience moyenne nationale, soit le drama le plus regardé de la semaine. Il domine aussi chez les 20-49 ans avec 4,7 %. Il est à voir sur Viki.",
+   "url": "https://www.soompi.com/article/1898504wpp/good-partner-2-kicks-off-2nd-half-as-most-watched-drama-of-entire-week",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/19122920/Good-Partner-2-30.jpg"
+  },
+  {
+   "id": "n270",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "KBS Song Festival",
+   "title": "KBS Song Festival 2026 : les scènes à revoir 🎤",
+   "at": "2026-12-18T17:55:01+00:00",
+   "c": "#f87171",
+   "txt": "Soompi réunit les performances du KBS Song Festival 2026, avec notamment KISS OF LIFE, P1Harmony, fromis_9, tripleS, NMIXX, TXT, MAMAMOO, Soyeon (i-dle), CL et un final avec tous les artistes.",
+   "url": "https://www.soompi.com/article/1898493wpp/watch-performances-from-2026-kbs-song-festival",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/19024232/kbs_fc4286.jpg"
   }
  ],
  "dramas": [
