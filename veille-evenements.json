@@ -274,21 +274,19 @@
    "cle": "https://www.eventbrite.co.uk/e/oceanfromtheblue-back-to-blue-europe-tour-2027-paris-tickets-1999948061489|OCEANFROMTHEBLUE – Back To Blue à La Bellevilloise (non vérifié)|2027-03-14",
    "statut": "refuse",
    "vu": "2026-12-19"
+  },
+  {
+   "cle": "https://www.jds.fr/paris/foires-et-salons/foires/korea-expo-paris-853230_A|Korea Expo Paris 2027 (17-19 juin, hors fenêtre 4 mois)|2027-06-17",
+   "statut": "refuse",
+   "vu": "2026-12-20"
+  },
+  {
+   "cle": "https://www.jds.fr/marseille/foires-et-salons/foires/japan-expo-sud-marseille-170837_A|Japan Expo Sud 2027 (date non confirmée)|2027-02",
+   "statut": "refuse",
+   "vu": "2026-12-20"
   }
  ],
  "candidats": [
-  {
-   "id": "v-20261205-1",
-   "city": "Paris",
-   "by": "Plenitude Arena (promoteur non précisé)",
-   "title": "ENHYPEN en concert à la Plenitude Arena (Nanterre)",
-   "type": "live",
-   "date": "2027-02-27",
-   "venue": "Plenitude Arena, 99 Jardins de l'Arche, Nanterre",
-   "price": "de 78,50 € à 209,40 €",
-   "desc": "ENHYPEN débarque en Île-de-France pour un concert à la Plenitude Arena ! Une grosse soirée en perspective pour les Engenes. L'horaire n'est pas encore précisé : à confirmer auprès de la salle.",
-   "url": "https://www.parisladefense.com/en/news/events/enhyphen-concert-paris-defense-arena-saturday-february-27-2027"
-  },
   {
    "id": "v-20261206-1",
    "city": "Paris",
