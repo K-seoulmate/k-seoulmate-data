@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:51:37.616Z",
+ "updated": "2026-12-20T16:46:25.906Z",
  "poll": {
   "q": "Quel concept K-pop t'attire le plus en cette fin d'année ? ❄️",
   "o": [
@@ -222,19 +222,6 @@
    "src": "Fnac Spectacles"
   },
   {
-   "id": "rc-20261213",
-   "kind": "news",
-   "vtype": "Récap",
-   "artist": "K-Seoulmate",
-   "title": "La semaine K-pop en 5 infos 🗓️",
-   "at": "2026-12-13T18:00:00+01:00",
-   "c": "#a78bfa",
-   "txt": "• Jeudi 10 déc. : Mingyu (SEVENTEEN) dévoile « Helelleh », single numérique accompagné de son MV.\n• Vendredi 11 déc. : TXT s'adresse à l'Assemblée générale de l'ONU pour les 80 ans de l'Unicef.\n• Vendredi 11 déc. : la scène des MAMA 2026 de BABYMONSTER dépasse les 10 millions de vues, selon YG Entertainment.\n• Vendredi 11 déc. : ATEEZ annonce son 6e single japonais « AIM FOR MORE », prévu le 10 février 2027.\n• Samedi 12 déc. : Super Junior-D&E annonce son 2e album « THE 15/15 Part 1 » pour le 4 janvier 2027.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/tomorrow-x-together-urges-world-leaders-to-take-action-for-children-in-speech-at-united-nations/13019609",
-   "src": "Korea JoongAng Daily",
-   "img": "https://image.koreajoongangdaily.com/13019617.jpg?imageId=13019617&x=16.99&y=33.82&cropw=63.11&croph=40.19&panox=16.99&panoy=33.82&panow=63.11&panoh=40.19&width=1200&height=683"
-  },
-  {
    "id": "v79",
    "kind": "video",
    "vtype": "Single",
@@ -401,19 +388,6 @@
    "url": "https://www.allkpop.com/article/2026/12/btss-arirang-hits-38-weeks-on-billboard-200-as-jung-kook-tops-digital-song-sales",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/151821/1797376865-bts-arirang-38wk-hdr.jpg"
-  },
-  {
-   "id": "n251",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "BESTie",
-   "title": "BESTie décroche son premier trophée d'émission musicale, 13 ans après ses débuts 🏆",
-   "at": "2026-12-18T09:53:55+00:00",
-   "c": "#f59e0b",
-   "txt": "Le groupe BESTie a remporté sa toute première victoire à « Music Bank » (KBS) avec « Love Options », titre sorti en 2013 : 4 348 points pour la période du 7 au 13 décembre. CORTIS (« REDRED », 3 907 points) et ILLIT (« You're Under Arrest », 3 343 points) complètent le podium.",
-   "url": "https://soompi.com/article/1898416wpp/bestie-takes-1st-ever-music-show-win-13-years-after-debut-on-music-bank",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/18185312/bestie-2026-1.jpg"
   },
   {
    "id": "n255",
@@ -661,6 +635,45 @@
    "url": "https://www.koreaherald.com/article/10973975",
    "src": "The Korea Herald",
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/18/news-p.v1.20261218.e7331b2863494e7f864f9baddfa0e088_P1.jpg"
+  },
+  {
+   "id": "rc-20261220",
+   "kind": "news",
+   "vtype": "Récap",
+   "artist": "K-Seoulmate",
+   "title": "La semaine K-pop en 5 infos 🗓️",
+   "at": "2026-12-20T18:00:00+01:00",
+   "c": "#a78bfa",
+   "txt": "• 17 déc. : Stray Kids dévoile le MV de « Irreplaceable », titre de son album digital « SKZ REPLAY 2026 Pt. 2 » 🎬\n• 17 déc. : BTS annonce quatre soirées à guichets fermés à Singapour, une première en groupe depuis 2019 🎤\n• 18 déc. : BESTIE décroche son premier trophée d'émission musicale avec « Love Options », 13 ans après ses débuts 🏆\n• 19 déc. : IVE affiche complet pour ses trois concerts bonus au KSPO Dome 🎪\n• 18 déc. : IU lance le teaser du MV de « Reels Tennis » avant son 6e album, attendu le 4 janvier 2027 💜",
+   "url": "https://www.koreajoongangdaily.com/entertainment/bts-returns-to-singapore-as-a-full-group-for-the-first-time-since-2019/13028470",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13028507.jpg?imageId=13028507&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+  },
+  {
+   "id": "n272",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "BESTIE",
+   "title": "« Love Options » de BESTIE : comment un titre de 2013 est redevenu viral 💃",
+   "at": "2026-12-20T10:55:50Z",
+   "c": "#f472b6",
+   "txt": "Après son premier trophée d'émission musicale, BESTIE voit « Love Options » revenir sur le devant de la scène. Selon le Korea Herald, tout est parti d'une vidéo de danse réalisée par une fan, puis un défi sur les réseaux a été repris par plusieurs idoles, dont TWS lors d'une reprise au Japon. Un critique cité par le journal y voit l'effet d'un refrain très accrocheur et du manque de tubes dansés viraux ces derniers temps.",
+   "url": "https://www.koreaherald.com/article/10975245",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.fb831eb9e03d4a13874f38bfb424e32b_P1.jpg"
+  },
+  {
+   "id": "n273",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "A2O Entertainment",
+   "title": "Lee Soo-man ouvre le KBS Song Festival avec les groupes de son nouveau label 🎶",
+   "at": "2026-12-20T12:25:10Z",
+   "c": "#38bdf8",
+   "txt": "Le fondateur de SM Entertainment, aujourd'hui producteur chez A2O Entertainment, a présenté trois groupes de son nouveau label au festival de fin d'année de la KBS, signe d'un retour sur le marché coréen. Selon le Korea Herald, A2O Soul et A2O Lite doivent aussi se produire aux festivals de la SBS et de la MBC.",
+   "url": "https://www.koreaherald.com/article/10975273",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.d1acace320e144f4ac0c7bb33412bf51_P1.jpg"
   }
  ],
  "dramas": [
