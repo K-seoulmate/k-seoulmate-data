@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:51:50.981Z",
+ "updated": "2026-12-21T09:51:26.373Z",
  "poll": {
   "q": "Quel titre de fin d'année tourne en boucle chez toi ? 🎧",
   "o": [
@@ -687,6 +687,42 @@
    "url": "https://www.koreaherald.com/article/10975273",
    "src": "The Korea Herald",
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.d1acace320e144f4ac0c7bb33412bf51_P1.jpg"
+  },
+  {
+   "id": "n274",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "YG Entertainment",
+   "title": "Tencent Music prend 4,3 % du capital de YG Entertainment 💼",
+   "at": "2026-12-21T12:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Info business du jour : Tencent Music Entertainment entre au capital de YG Entertainment avec une participation de 4,3 %, selon le Korea JoongAng Daily. Le label des familles BLACKPINK, TREASURE ou BABYMONSTER voit donc arriver un nouvel actionnaire de poids du côté de la musique en Asie.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/tencent-music-acquires-43-stake-in-yg-entertainment/13032787",
+   "src": "Korea JoongAng Daily"
+  },
+  {
+   "id": "n275",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ZEROBASEONE",
+   "title": "ZEROBASEONE revient avec son 7e EP « Fine Control » le 18 janvier 🎶",
+   "at": "2026-12-21T12:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Les ZB1 confirment leur retour : leur 7e EP, « Fine Control », sortira le 18 janvier. Le groupe avait dévoilé cette date de comeback lors des MAMA 2026, et les fans peuvent déjà le noter dans leur agenda !",
+   "url": "https://www.koreajoongangdaily.com/entertainment/zerobaseone-to-return-with-7th-ep-fine-control-on-jan-18/13032577",
+   "src": "Korea JoongAng Daily"
+  },
+  {
+   "id": "a44",
+   "kind": "soon",
+   "vtype": "EP",
+   "artist": "ZEROBASEONE",
+   "title": "ZEROBASEONE : le 7e EP « Fine Control » arrive le 18 janvier 🔥",
+   "at": "2027-01-18T18:00:00+09:00",
+   "c": "#c084fc",
+   "txt": "Comeback annoncé pour le 18 janvier avec « Fine Control », le 7e EP du groupe. Plus de détails à venir.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/zerobaseone-to-return-with-7th-ep-fine-control-on-jan-18/13032577",
+   "src": "Korea JoongAng Daily"
   }
  ],
  "dramas": [
