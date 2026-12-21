@@ -284,99 +284,14 @@
    "cle": "https://www.jds.fr/marseille/foires-et-salons/foires/japan-expo-sud-marseille-170837_A|Japan Expo Sud 2027 (date non confirmée)|2027-02",
    "statut": "refuse",
    "vu": "2026-12-20"
+  },
+  {
+   "cle": "https://shotgun.live/fr/festivals/stray-kids-corner|Stray Kids Évent – journée fan à Paris (Koree Event)|2027-01-17",
+   "statut": "propose",
+   "vu": "2026-12-21"
   }
  ],
  "candidats": [
-  {
-   "id": "v-20261206-1",
-   "city": "Paris",
-   "by": "Envol Production",
-   "title": "NEWBEAT – Break The Sound à Paris",
-   "type": "live",
-   "date": "2026-12-15",
-   "time": "19:30",
-   "venue": "Café de la Danse, 5 passage Louis-Philippe, Paris 11e",
-   "price": "dès 39 €",
-   "desc": "Les NEWBEAT font vibrer le Café de la Danse pour leur date parisienne « Break The Sound » ! Une salle à taille humaine pour les voir de près, de 19h30 à 21h30. Billets via Shotgun.",
-   "url": "https://shotgun.live/events/newbeat-break-the-sound-paris"
-  },
-  {
-   "id": "v-20261206-2",
-   "city": "Paris",
-   "by": "Envol Production",
-   "title": "NTX – 2027 Europe Tour « X:Connect » à Paris",
-   "type": "live",
-   "date": "2027-01-20",
-   "time": "19:30",
-   "venue": "Alhambra, 21 rue Yves Toudic, Paris 10e",
-   "price": "dès 47 €",
-   "desc": "NTX débarque à Paris avec son Europe Tour « X:Connect » pour une soirée live à l'Alhambra, de 19h30 à 21h30. Options VIP vendues à part. Pense à vérifier les conditions d'âge de la salle.",
-   "url": "https://shotgun.live/events/ntx-2027-europe-tour-x-connect-paris"
-  },
-  {
-   "id": "v-20261206-3",
-   "city": "Paris",
-   "by": "non précisé",
-   "title": "VERIVERY – Give Me Five, Keep That Vibe (Europe) au Bataclan",
-   "type": "live",
-   "date": "2026-12-11",
-   "time": "19:30",
-   "venue": "Le Bataclan, Paris 11e",
-   "price": "dès 45 €",
-   "desc": "VERIVERY fait escale à Paris pour son concert « Give Me Five, Keep That Vibe » au Bataclan, une seule date en France. Les places partent vite, à ne pas laisser filer, les VeriVery fans !",
-   "url": "https://www.jds.fr/paris/concerts/pop-folk/2026-verivery-concert-give-me-five-keep-that-vibe-europe-1717238_A"
-  },
-  {
-   "id": "v-20261206-4",
-   "city": "Paris",
-   "by": "non précisé",
-   "title": "EVNNE – fan-concert « One Take » Europe au Bataclan",
-   "type": "live",
-   "date": "2027-02-14",
-   "time": "19:30",
-   "venue": "Le Bataclan, Paris 11e",
-   "price": "dès 45 €",
-   "desc": "EVNNE célèbre la Saint-Valentin avec ses fans lors de son fan-concert « One Take – Europe » au Bataclan. Seule date en France, et les places partent généralement vite !",
-   "url": "https://www.jds.fr/paris/concerts/pop-folk/evnne-fan-concert-one-take-europe-1787456_A"
-  },
-  {
-   "id": "v-20261206-5",
-   "city": "Marseille",
-   "by": "non précisé (billetterie Ticketmaster)",
-   "title": "K-Pop Forever ! au Zénith de Toulon",
-   "type": "live",
-   "date": "2027-03-17",
-   "time": "19:30",
-   "venue": "Zénith de Toulon, bd du Commandant Nicolas, Toulon",
-   "price": "54 à 74 €",
-   "desc": "Le show hommage à la K-pop passe par Toulon : chorégraphies, effets visuels et hits de BLACKPINK, BTS, TWICE… Une soirée à chanter et danser entre fans.",
-   "url": "https://www.ticketmaster.fr/fr/manifestation/k-pop-forever-billet/idmanif/653406/idtier/27206069"
-  },
-  {
-   "id": "v-20261206-6",
-   "city": "Lyon",
-   "by": "non précisé (Fnac Spectacles, distributeur)",
-   "title": "K-Pop Forever ! au Zénith de Saint-Étienne",
-   "type": "live",
-   "date": "2027-03-18",
-   "time": "19:30",
-   "venue": "Zénith de Saint-Étienne, rue Scheurer Kestner, Saint-Étienne",
-   "price": "49 à 74 €",
-   "desc": "Le spectacle tribute K-pop fait étape à Saint-Étienne avec chanteurs et danseurs sur les hits de BTS, BLACKPINK, TWICE… Idéal pour une sortie entre fans dans la région lyonnaise.",
-   "url": "https://www.fnacspectacles.com/en/event/k-pop-forever-tournee-zenith-de-saint-etienne-21475047/"
-  },
-  {
-   "id": "v-20261206-7",
-   "city": "Tours",
-   "by": "AZ Prod",
-   "title": "K-Pop Forever ! à Tours",
-   "type": "live",
-   "date": "2027-03-09",
-   "time": "19:30",
-   "venue": "Parc des Expositions, avenue Camille Chautemps, Tours",
-   "desc": "Le show hommage à la K-pop arrive à Tours : chorégraphies et tubes des plus grands groupes, de 19h30 à 21h. Un bon plan pour une soirée entre fans.",
-   "url": "https://agenda-des-sorties.com/detail.php?id=337520"
-  },
   {
    "id": "v-20261208-1",
    "city": "Clermont-Ferrand",
@@ -491,6 +406,19 @@
    "price": "45 € à 390 € (selon formule)",
    "desc": "Un stage K-pop progressif pour apprendre des chorés de tes groupes préférés, du débutant au confirmé, de 11h à 17h45 dans un studio nantais. Idéal pour se lancer ou progresser entre fans !",
    "url": "https://www.44dansestudio.com/event/stage-progressif-k-pop-8/"
+  },
+  {
+   "id": "v-20261221-1",
+   "city": "Paris",
+   "by": "Koree Event",
+   "title": "Stray Kids Évent – journée fan à Paris",
+   "type": "conv",
+   "date": "2027-01-17",
+   "time": "11:00",
+   "venue": "43 rue Notre-Dame-de-Nazareth, Paris 3e",
+   "price": "29 € (formule Public, cocktail inclus)",
+   "desc": "Une journée 100 % Stray Kids pour les Stays : morceaux et clips en diffusion, sessions d'écoute, un moment Random Dance pour refaire les chorés, plus goodies et animations. De 11h à 20h, avec une formule VIP en option !",
+   "url": "https://shotgun.live/fr/festivals/stray-kids-corner"
   }
  ]
 }
