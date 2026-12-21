@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-20T16:46:25.906Z",
+ "updated": "2026-12-21T04:51:50.981Z",
  "poll": {
-  "q": "Quel concept K-pop t'attire le plus en cette fin d'année ? ❄️",
+  "q": "Quel titre de fin d'année tourne en boucle chez toi ? 🎧",
   "o": [
-   "Ballades d'hiver 🎄",
-   "Chorégraphies explosives 🔥",
-   "Titres pop sucrés 🍬",
-   "Hip-hop et rap 🎤"
+   "ILLIT · Pop (Holiday Ver.)",
+   "Stray Kids · Irreplaceable",
+   "BOYFRIEND · Our Winter",
+   "Wonho · Blinded By Yellow"
   ]
  },
  "events": [
@@ -557,6 +557,19 @@
    "url": "https://www.youtube.com/watch?v=jit2UPG844Y",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/191139/1797698369_.jpg"
+  },
+  {
+   "id": "v90",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "ILLIT",
+   "title": "ILLIT sort « Pop (Holiday Ver.) » avec des clochettes 🔔",
+   "at": "2026-12-18T14:00:00+09:00",
+   "c": "#f472b6",
+   "txt": "ILLIT publie la version de fêtes de « Pop », un titre du mini-album BREAK EVEN, avec des clochettes ajoutées sur son rythme baile funk. Non prévu comme titre promo, il s'est imposé grâce aux vidéos courtes et figure sur les classements Shorts de YouTube dans 19 pays ou régions.",
+   "url": "https://www.youtube.com/watch?v=gg9Sn9uKlEI",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/181042/1797608562-allkpop-header-photo.jpg"
   },
   {
    "id": "n266",
