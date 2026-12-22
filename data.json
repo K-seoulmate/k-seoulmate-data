@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:47:13.291Z",
+ "updated": "2026-12-22T16:47:07.125Z",
  "poll": {
   "q": "Ton plan K-pop pour les fêtes ? 🎄",
   "o": [
@@ -49,6 +49,16 @@
    "tbc": true,
    "url": "https://k-gen.fr/txt-en-concert-a-paris/",
    "src": "K-GEN"
+  },
+  {
+   "id": "e33",
+   "g": "straykids",
+   "type": "album",
+   "title": "Lee Know : débuts solo avec « KNOW »",
+   "at": "2027-01-19T14:00:00+09:00",
+   "tbc": false,
+   "url": "https://www.allkpop.com/video/2026/12/stray-kids-lee-know-unveils-know-solo-debut-trailer-featuring-special-guest",
+   "src": "allkpop"
   }
  ],
  "posts": [
@@ -198,32 +208,6 @@
    "src": "Fnac Spectacles"
   },
   {
-   "id": "v83",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "Solji (EXID)",
-   "title": "Solji sort « Child », un titre rock orchestral autobiographique 🎻",
-   "at": "2026-12-15T18:00:00+09:00",
-   "c": "#a78bfa",
-   "txt": "Solji dévoile « Child », une chanson rock orchestrale autobiographique, disponible sur les plateformes à 18 h heure de Séoul le 15 décembre.",
-   "url": "https://www.youtube.com/results?search_query=Solji+Child+MV",
-   "src": "Recherche YouTube",
-   "img": "https://www.starnewskorea.com/og-card/en/2026121510455891897/1-20261215112027.jpg"
-  },
-  {
-   "id": "v84",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "Super Junior-D&E",
-   "title": "Super Junior-D&E dévoile le MV de « FACE CHECK » 🎬",
-   "at": "2026-12-16T18:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "Le duo Donghae et Eunhyuk ouvre le chemin vers leur 2e album studio « THE 15/15 Part 1 » avec le MV de pré-sortie « FACE CHECK », dévoilé le 16 décembre. Le MV du titre principal suivra le 4 janvier.",
-   "url": "https://www.youtube.com/results?search_query=Super+Junior-D%26E+FACE+CHECK+MV",
-   "src": "Recherche YouTube",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/09020808/Super-Junior-DE.jpeg"
-  },
-  {
    "id": "v85",
    "kind": "video",
    "vtype": "Single",
@@ -235,19 +219,6 @@
    "url": "https://www.youtube.com/results?search_query=Stray+Kids+Irreplaceable+MV",
    "src": "Recherche YouTube",
    "img": "https://images.khan.co.kr/article/2026/12/17/news-p.v1.20261217.5a1464abebb24cc3958765265fdc155f_P1.jpg"
-  },
-  {
-   "id": "v86",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "VERIVERY · EVNNE",
-   "title": "VERIVERY et EVNNE sortent le titre de Noël « Night for Hope » 🎄",
-   "at": "2026-12-17T12:00:00+09:00",
-   "c": "#a78bfa",
-   "txt": "Les deux groupes de Jellyfish Entertainment s'unissent sur un chant de Noël dance-pop aux guitares acoustiques et aux cordes, dont les paroles ont été écrites par tous les membres. Sortie le 17 décembre à 12 h (heure de Séoul).",
-   "url": "https://www.youtube.com/results?search_query=VERIVERY+EVNNE+Night+for+Hope",
-   "src": "Recherche YouTube",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/161759/1797461955-hdr.jpg"
   },
   {
    "id": "a40",
@@ -419,32 +390,6 @@
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.fb831eb9e03d4a13874f38bfb424e32b_P1.jpg"
   },
   {
-   "id": "n274",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "YG Entertainment",
-   "title": "Tencent Music prend 4,3 % du capital de YG Entertainment 💼",
-   "at": "2026-12-21T12:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "Info business du jour : Tencent Music Entertainment entre au capital de YG Entertainment avec une participation de 4,3 %, selon le Korea JoongAng Daily. Le label des familles BLACKPINK, TREASURE ou BABYMONSTER voit donc arriver un nouvel actionnaire de poids du côté de la musique en Asie.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/tencent-music-acquires-43-stake-in-yg-entertainment/13032787",
-   "src": "Korea JoongAng Daily",
-   "img": "https://image.koreajoongangdaily.com/13011864.jpg?imageId=13011864&x=1.11&y=12.06&cropw=98.89&croph=64.82&panox=1.11&panoy=12.06&panow=98.89&panoh=64.82&width=1200&height=683"
-  },
-  {
-   "id": "n275",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ZEROBASEONE",
-   "title": "ZEROBASEONE revient avec son 7e EP « Fine Control » le 18 janvier 🎶",
-   "at": "2026-12-21T12:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "Les ZB1 confirment leur retour : leur 7e EP, « Fine Control », sortira le 18 janvier. Le groupe avait dévoilé cette date de comeback lors des MAMA 2026, et les fans peuvent déjà le noter dans leur agenda !",
-   "url": "https://www.koreajoongangdaily.com/entertainment/zerobaseone-to-return-with-7th-ep-fine-control-on-jan-18/13032577",
-   "src": "Korea JoongAng Daily",
-   "img": "https://image.koreajoongangdaily.com/13032591.jpg?imageId=13032591&x=0&y=0&cropw=100&croph=52.65&panox=0&panoy=0&panow=100&panoh=52.65&width=1200&height=683"
-  },
-  {
    "id": "a44",
    "kind": "soon",
    "vtype": "EP",
@@ -458,19 +403,6 @@
    "img": "https://image.koreajoongangdaily.com/13032591.jpg?imageId=13032591&x=0&y=0&cropw=100&croph=52.65&panox=0&panoy=0&panow=100&panoh=52.65&width=1200&height=683"
   },
   {
-   "id": "n276",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Hanroro",
-   "title": "Hanroro affiche complet pour ses 2 premiers concerts en salle géante 🎤",
-   "at": "2026-12-21T14:25:37+09:00",
-   "c": "#fb923c",
-   "txt": "La chanteuse Hanroro a vendu tous les billets de ses deux premiers concerts en arena, « Question Mark », prévus les 2 et 3 janvier à Incheon. Selon le Korea Herald, elle était la 3e artiste la plus écoutée sur Spotify en Corée en 2026, et ses écoutes mondiales ont bondi de 401 % sur un an. Elle avait donné son premier concert solo en 2023 dans une petite salle de Hongdae.",
-   "url": "https://www.koreaherald.com/article/10976074",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.f2841e98d6744c6c8479a24baf588569_P1.jpg"
-  },
-  {
    "id": "n277",
    "kind": "news",
    "vtype": "Coulisses",
@@ -482,58 +414,6 @@
    "url": "https://www.koreaherald.com/article/10975914",
    "src": "The Korea Herald",
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.de2d9106fc084008aca5ffc52e3d3cd4_P1.jpg"
-  },
-  {
-   "id": "n278",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ONF",
-   "title": "ONF dévoile le trailer de son 10e EP « Nocturne » 🌙",
-   "at": "2026-12-21T11:58:41+09:00",
-   "c": "#818cf8",
-   "txt": "ONF a publié un trailer mystérieux pour « Nocturne », son 10e EP : les six membres y avancent dans un décor aride, avec la phrase « If fate itself could be broken ». Le EP sortira en 2027, la date n'est pas encore annoncée. Les fans peuvent déjà noter les concerts « City of ONF: Day and Night » des 9 et 10 janvier à Séoul.",
-   "url": "https://www.koreaherald.com/article/10975915",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.853922540180428d94660801f28761e3_P1.jpg"
-  },
-  {
-   "id": "n279",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "82MAJOR",
-   "title": "82MAJOR termine sa 2e tournée américaine à guichets fermés 🇺🇸",
-   "at": "2026-12-20T21:51:33+09:00",
-   "c": "#34d399",
-   "txt": "82MAJOR a bouclé « 82Club: Out of Control », sa 2e tournée aux États-Unis, avec des salles complètes à Orlando, New York, Kansas City et Dallas. Au programme : « Like Fire », « Sign », « Trophy » et deux titres inédits, « Bees » et « Fresh & Clean ». Prochaine étape en Asie : Tokyo les 10 et 11 janvier, puis Macao le 16.",
-   "url": "https://www.koreaherald.com/article/10975280",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.3718339cac164723b50459e854424cde_P1.jpg"
-  },
-  {
-   "id": "n280",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Jung Kook (BTS)",
-   "title": "Jung Kook : 19 titres originaux dans le classement Billboard Global hors États-Unis 📈",
-   "at": "2026-12-21T11:10:52+09:00",
-   "c": "#a78bfa",
-   "txt": "Selon le Korea Herald, Jung Kook (BTS) compte 19 titres originaux dans le classement Billboard Global (hors États-Unis) et 18 entrées au Global 200, un record pour un soliste asiatique. Son titre « Love Is Blind » (avec Code Kunst) a débuté à la 134e place avant d'atteindre la 18e sur le classement daté du 19 décembre.",
-   "url": "https://www.koreaherald.com/article/10975798",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.5bd07639fd744e3799eb7ec7b2510228_P1.jpg"
-  },
-  {
-   "id": "n281",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "K-pop",
-   "title": "Bilan 2026 : les moments qui ont marqué la K-pop 🗓️",
-   "at": "2026-12-21T12:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "Le Korea Herald revient sur l'année K-pop : le retour de BTS avec « Arirang » le 20 mars, les 20 ans de Big Bang (Coachella en avril, tournée jusqu'en mars 2027), le lancement d'A2O Entertainment par Lee Soo-man en octobre, le départ de Heeseung d'ENHYPEN pour une carrière solo, et l'annonce d'un nouvel album de NewJeans en duo au premier semestre 2027.",
-   "url": "https://www.koreaherald.com/article/10976251",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261215.4f4b2d1829a847ce81c140fd3bc06da9_P1.png"
   },
   {
    "id": "n282",
@@ -653,17 +533,121 @@
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261221.23417623dc474b309c0c4f59193faa19_P1.jpg"
   },
   {
-   "id": "n293",
+   "id": "v93",
+   "kind": "video",
+   "vtype": "Teaser",
+   "artist": "Lee Know (Stray Kids)",
+   "title": "Lee Know dévoile le trailer de ses débuts solo « KNOW » 🐱",
+   "at": "2026-12-22T16:16:00+00:00",
+   "c": "#f472b6",
+   "txt": "Le membre de Stray Kids se prépare à sortir « KNOW », son premier projet solo chez JYP, le 19 janvier 2027. Le premier trailer, publié le 22 décembre, laisse deviner une ambiance surnaturelle et accueille l'actrice Han Ga In.",
+   "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221116/1797956175_.jpg"
+  },
+  {
+   "id": "v94",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "LNGSHOT",
+   "title": "LNGSHOT sort « Beep Beep (Carol Remix) » pour son premier Noël 🎄",
+   "at": "2026-12-22T12:00:00+00:00",
+   "c": "#fb923c",
+   "txt": "Pour remercier les fans à l'occasion de leur premier Noël en tant que groupe, LNGSHOT dévoile une version « carol » de « Beep Beep », tirée de l'EP « S.W.I.S.H. ». Le titre prend un son plus chaleureux, parfait pour les fêtes.",
+   "url": "https://www.youtube.com/results?search_query=LNGSHOT+Beep+Beep+Carol+Remix+MV",
+   "src": "Recherche YouTube",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/220235/1797924918-hdr.jpg"
+  },
+  {
+   "id": "a45",
+   "kind": "soon",
+   "vtype": "Solo",
+   "artist": "Lee Know (Stray Kids)",
+   "title": "Lee Know débute en solo le 19 janvier avec « KNOW » 🔥",
+   "at": "2027-01-19T14:00:00+09:00",
+   "c": "#a78bfa",
+   "txt": "JYP annonce les débuts solo de Lee Know de Stray Kids avec « KNOW », prévu le 19 janvier 2027 à 14 h (heure de Séoul). Un premier trailer est déjà disponible.",
+   "url": "https://www.allkpop.com/video/2026/12/stray-kids-lee-know-unveils-know-solo-debut-trailer-featuring-special-guest",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221116/1797956175_.jpg"
+  },
+  {
+   "id": "n294",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "aespa",
+   "title": "aespa rencontre Chris Evans et Chris Hemsworth sur la chaîne de John Park 🎬",
+   "at": "2026-12-22T14:20:00+00:00",
+   "c": "#38bdf8",
+   "txt": "Karina, Giselle, Winter et Ningning ont rejoint John Park sur sa chaîne YouTube, aux côtés de Chris Evans et Chris Hemsworth. Au programme : échanges complices avec les deux acteurs et une promesse de John Park de les réinviter.",
+   "url": "https://www.allkpop.com/article/2026/12/aespa-meet-chris-evans-and-chris-hemsworth-as-john-park-keeps-his-promise-to-karina",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/220738/1797943095-aespa-hdr.jpg"
+  },
+  {
+   "id": "n295",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ENHYPEN · Ni-Ki",
+   "title": "Ni-Ki (ENHYPEN) devient rédacteur invité de Vogue Korea 📸",
+   "at": "2026-12-22T13:20:00+00:00",
+   "c": "#f43f5e",
+   "txt": "Pour son premier shooting solo dans Vogue Korea, Ni-Ki a participé à la direction, au stylisme et au mannequinat. Un mélange de streetwear et de haute couture, avec plusieurs pièces issues de sa propre garde-robe.",
+   "url": "https://www.allkpop.com/article/2026/12/enhypens-ni-ki-turns-editor-for-vogue-korea-directing-and-styling-his-first-solo-pictorial",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/220545/1797936347-hdr.jpg"
+  },
+  {
+   "id": "n296",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "NewJeans · Minji",
+   "title": "Minji (NewJeans) cherche une agence pour ses projets d'actrice, tout en restant chez ADOR 🎭",
+   "at": "2026-12-22T14:00:00+00:00",
+   "c": "#22d3ee",
+   "txt": "Selon la presse coréenne, Minji souhaite confier sa carrière d'actrice à une agence spécialisée tout en restant artiste d'ADOR. De son côté, ADOR indique être en discussion avec plusieurs sociétés et n'avoir pris aucune décision finale.",
+   "url": "https://www.allkpop.com/article/2026/12/newjeans-minji-to-hand-her-acting-work-to-a-specialized-agency-while-staying-with-ador",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/220613/1797938029-minji-hdr.jpg"
+  },
+  {
+   "id": "n297",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "KickFlip",
+   "title": "KickFlip affiche complet pour ses 3 concerts à Séoul dès la prévente fan club 🎟️",
+   "at": "2026-12-22T05:20:00+00:00",
+   "c": "#facc15",
+   "txt": "Les trois dates de la première tournée de KickFlip, du 29 au 31 janvier 2027 au KBS Arena de Séoul, sont complètes dès la prévente réservée au fan club WeFlip, le 21 décembre.",
+   "url": "https://www.allkpop.com/article/2026/12/kickflip-sell-out-all-3-seoul-shows-of-first-tour-in-fan-club-presale-alone",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/212017/1797902262-hdr.jpg"
+  },
+  {
+   "id": "n298",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "YOUNITE",
+   "title": "YOUNITE annonce son premier concert solo au Japon le 21 février 🇯🇵",
+   "at": "2026-12-22T09:00:00+00:00",
+   "c": "#4ade80",
+   "txt": "Le groupe donnera « LODIENTA in JAPAN : RISING YOUNITE ~CONNECTING FLIGHT~ » le 21 février 2027 au Morino Hall 21 de Matsudo, avec deux shows à 14 h et 18 h. La billetterie japonaise démarre par un tirage au sort.",
+   "url": "https://www.allkpop.com/article/2026/12/younite-announce-first-solo-concert-in-japan-set-for-february-2027",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/212224/1797909871-hdr.jpg"
+  },
+  {
+   "id": "n299",
    "kind": "news",
    "vtype": "Actu",
    "artist": "K-pop",
-   "title": "2026 vue par le Korea Herald : débuts, comebacks et grosses révélations 🗞️",
-   "at": "2026-12-22T09:54:39+09:00",
-   "c": "#a78bfa",
-   "txt": "Pour clore l'année, le Korea Herald republie ses sujets marquants de 2026 sur la K-pop : comebacks annoncés en avant-première, débuts et parcours d'artistes qui ont marqué l'année, dont le succès mondial de Rosé avec « APT. ». Un bon moyen de rattraper les temps forts avant 2027.",
-   "url": "https://www.koreaherald.com/article/10976830",
+   "title": "Pourquoi les agences K-pop misent sur les groupes de musiciens 🎸",
+   "at": "2026-12-22T17:15:56+09:00",
+   "c": "#60a5fa",
+   "txt": "Les groupes de musiciens séduisent le grand public tout en construisant des fandoms façon K-pop. Hybe Japan, Kakao Entertainment et JYP investissent dans le genre, porté par un son accessible et des paroles qui parlent aux fans.",
+   "url": "https://www.koreaherald.com/article/10977621",
    "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261217.4d3b2861b0424335aa78780c9c622782_P1.jpg"
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261221.23417623dc474b309c0c4f59193faa19_P1.jpg"
   }
  ],
  "dramas": [
