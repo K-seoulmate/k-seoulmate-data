@@ -289,6 +289,31 @@
    "cle": "https://shotgun.live/fr/festivals/stray-kids-corner|Stray Kids Évent – journée fan à Paris (Koree Event)|2027-01-17",
    "statut": "propose",
    "vu": "2026-12-21"
+  },
+  {
+   "cle": "https://www.provenceguide.com/fetes-et-manifestations/avignon/k-pop-live/provence-8060710-1.html|K-Pop Live à Confluence Spectacles (Avignon)|2027-04-17",
+   "statut": "propose",
+   "vu": "2026-12-22"
+  },
+  {
+   "cle": "https://www.jds.fr/bordeaux/concerts/k-pop-live-1761320_A|K-Pop Live au Pin Galant (Mérignac) – hors fenêtre 4 mois|2027-05-06",
+   "statut": "refuse",
+   "vu": "2026-12-22"
+  },
+  {
+   "cle": "https://75.agendaculturel.fr/concert/kpop-night.html|Kpop Night au Dôme de Paris – hors fenêtre 4 mois|2027-05-05",
+   "statut": "refuse",
+   "vu": "2026-12-22"
+  },
+  {
+   "cle": "https://www.jds.fr/toulouse/concerts/k-pop-live-1761062_A|K-Pop Live à Muret – hors fenêtre 4 mois|2027-05-07",
+   "statut": "refuse",
+   "vu": "2026-12-22"
+  },
+  {
+   "cle": "https://www.visiterlyon.com/sortir/l-agenda/foires-et-salons/japan-touch-haru-geek-touch|Japan Touch Haru Lyon (culture japonaise uniquement, hors fenêtre)|2027-04-24",
+   "statut": "refuse",
+   "vu": "2026-12-22"
   }
  ],
  "candidats": [
@@ -419,6 +444,19 @@
    "price": "29 € (formule Public, cocktail inclus)",
    "desc": "Une journée 100 % Stray Kids pour les Stays : morceaux et clips en diffusion, sessions d'écoute, un moment Random Dance pour refaire les chorés, plus goodies et animations. De 11h à 20h, avec une formule VIP en option !",
    "url": "https://shotgun.live/fr/festivals/stray-kids-corner"
+  },
+  {
+   "id": "v-20261222-1",
+   "city": "Marseille",
+   "by": "Confluence Spectacles",
+   "title": "K-Pop Live – le show à Avignon",
+   "type": "live",
+   "date": "2027-04-17",
+   "time": "20:00",
+   "venue": "Confluence Spectacles, 2 place de l'Europe, Avignon",
+   "price": "36 à 45 €",
+   "desc": "Un show K-pop plein de lumières, d'effets spéciaux, d'écrans géants et de chorégraphies, avec des reprises de BTS, Blackpink, Twice, Stray Kids ou Katseye. Pour chanter et danser entre fans (spectacle de reprises, pas les artistes originaux).",
+   "url": "https://www.provenceguide.com/fetes-et-manifestations/avignon/k-pop-live/provence-8060710-1.html"
   }
  ]
 }
