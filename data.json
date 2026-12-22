@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:46:55.495Z",
+ "updated": "2026-12-22T09:47:13.291Z",
  "poll": {
   "q": "Ton plan K-pop pour les fêtes ? 🎄",
   "o": [
@@ -599,6 +599,71 @@
    "url": "https://www.youtube.com/watch?v=7wkliUgAvJ8",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/211413/1797880406_.jpg"
+  },
+  {
+   "id": "v92",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "MOON BYUL (MAMAMOO)",
+   "title": "MOON BYUL sort « Our Winter » avec son MV enneigé ❄️",
+   "at": "2026-12-22T18:00:00+09:00",
+   "c": "#60a5fa",
+   "txt": "Pour son anniversaire, MOON BYUL de MAMAMOO dévoile le single spécial « BDAY RECORD : 1222 », mené par la ballade « Our Winter » qu'elle a co-écrite et co-composée. Le MV la montre avec ses fans, les Byulddong, dans un décor de neige. Le single compte 4 titres, et elle retrouve ses fans le soir même pour un fan meeting à Séoul.",
+   "url": "https://www.youtube.com/results?search_query=MOON+BYUL+Our+Winter+MV",
+   "src": "Recherche YouTube",
+   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026122211123425911_1.jpg"
+  },
+  {
+   "id": "n290",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "idntt",
+   "title": "idntt : JuHo quitte le groupe, l'agence remercie les fans 💌",
+   "at": "2026-12-21T15:34:42+00:00",
+   "c": "#f472b6",
+   "txt": "L'agence Modhaus a annoncé le départ de JuHo du groupe idntt (24 membres). Elle explique que les deux parties avaient des directions différentes et ont décidé d'un commun accord de mettre fin à ses activités au sein du groupe. L'agence remercie les fans pour leur soutien et souhaite le meilleur à JuHo pour la suite.",
+   "url": "https://soompi.com/article/1899161wpp/idntt-announces-juhos-departure-from-group",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/22003417/juho.jpeg"
+  },
+  {
+   "id": "n291",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "i-dle",
+   "title": "i-dle : une année 2026 entre tournée mondiale, solos et cinéma 🌍",
+   "at": "2026-12-22T10:57:03+09:00",
+   "c": "#f59e0b",
+   "txt": "The Korea Times fait le bilan de l'année d'i-dle : tournée mondiale « Syncopation » (dont le Taipei Dome et le Kai Tak Stadium), passage au Lollapalooza de Chicago, titre solo de Soyeon en « all-kill » dans les classements coréens, et Yuqi devenue la première idole étrangère membre à part entière de l'association coréenne des droits d'auteur. Miyeon tiendra son premier fan concert solo à Séoul le 31 janvier.",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261222/i-dle-wraps-up-2026-with-world-tour-solo-albums-film-roles",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/22/6ff3c58b-2dd4-4cd3-8582-1dea28f8b1f9.jpg"
+  },
+  {
+   "id": "n292",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Hybe Japan",
+   "title": "Hybe Japan lance des auditions pour un groupe de musiciens 🎸",
+   "at": "2026-12-22T17:15:56+09:00",
+   "c": "#34d399",
+   "txt": "Hybe Japan recrute chanteurs, guitaristes, bassistes, claviéristes et batteurs pour un nouveau groupe basé au Japon, avec des auditions dans six villes de Corée et du Japon début 2027. Le Korea Herald note l'intérêt grandissant pour les groupes qui jouent leurs instruments : concerts de DAY6 à guichets fermés à Séoul, ventes record pour l'EP de QWER, débuts de Hrtz.wav chez Kakao.",
+   "url": "https://www.koreaherald.com/article/10977621",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261221.23417623dc474b309c0c4f59193faa19_P1.jpg"
+  },
+  {
+   "id": "n293",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "K-pop",
+   "title": "2026 vue par le Korea Herald : débuts, comebacks et grosses révélations 🗞️",
+   "at": "2026-12-22T09:54:39+09:00",
+   "c": "#a78bfa",
+   "txt": "Pour clore l'année, le Korea Herald republie ses sujets marquants de 2026 sur la K-pop : comebacks annoncés en avant-première, débuts et parcours d'artistes qui ont marqué l'année, dont le succès mondial de Rosé avec « APT. ». Un bon moyen de rattraper les temps forts avant 2027.",
+   "url": "https://www.koreaherald.com/article/10976830",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261217.4d3b2861b0424335aa78780c9c622782_P1.jpg"
   }
  ],
  "dramas": [
