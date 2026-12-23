@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T16:47:07.125Z",
+ "updated": "2026-12-23T04:46:53.912Z",
  "poll": {
-  "q": "Ton plan K-pop pour les fêtes ? 🎄",
+  "q": "Team danse ou team voix ? 🎤",
   "o": [
-   "Les shows de fin d'année à la TV 📺",
-   "Offrir un album ou un goodie 🎁",
-   "Danser sur des titres de Noël 💃",
-   "Une playlist cosy sous le plaid ☕"
+   "Team danse 💃",
+   "Team voix 🎤",
+   "Team rap 🔥",
+   "Team visuel ✨"
   ]
  },
  "events": [
@@ -648,6 +648,45 @@
    "url": "https://www.koreaherald.com/article/10977621",
    "src": "The Korea Herald",
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261221.23417623dc474b309c0c4f59193faa19_P1.jpg"
+  },
+  {
+   "id": "cl-20261223",
+   "kind": "news",
+   "vtype": "Classement",
+   "artist": "K-Seoulmate",
+   "title": "Classements de la semaine : BTS toujours présent au Billboard 📈",
+   "at": "2026-12-22T23:00:00Z",
+   "c": "#2dd4bf",
+   "txt": "• BTS · ARIRANG : n°81 au Billboard 200 (classement daté du 26 déc.), 39e semaine d'affilée\n• BTS · « SWIM » : n°65 au Billboard Global 200\n• CODE KUNST feat. Jung Kook · « Love is Blind » : n°53 au Billboard Global 200\n• « SWIM » : n°32 au Billboard Global Excl. US\n• « Love is Blind » : n°22 au Billboard Global Excl. US",
+   "url": "https://www.allkpop.com/article/2026/12/btss-arirang-hits-39-straight-weeks-on-billboard-200-after-no-1-debut",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221743/web_data/allkpop_1797979465_bts-arirang-hdr.jpg"
+  },
+  {
+   "id": "n300",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "K-drama",
+   "title": "Bilan K-drama 2026 : SBS en forme, Netflix moins dominant 📺",
+   "at": "2026-12-23T09:00:00+09:00",
+   "c": "#f472b6",
+   "txt": "Le Korea Herald fait le point sur l'année des K-dramas : la domination de Netflix a un peu reculé, tandis que SBS a signé une belle année avec « My Royal Nemesis » et « Agent Kim: Reactivated ». « The Remarried Empress » (Disney+), « The Affair Was Just the Beginning » (Coupang Play) et « Perfect Crown » (MBC) ont aussi séduit à l'international.",
+   "url": "https://www.koreaherald.com/article/10977469",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.b58194e152b3468ea3796d44aa914764_P1.png"
+  },
+  {
+   "id": "n301",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "K-pop",
+   "title": "2026 : ces moments de scène qui ont marqué l'année K-pop 🎤",
+   "at": "2026-12-22T09:54:59+09:00",
+   "c": "#60a5fa",
+   "txt": "Dans son bilan de fin d'année, le Korea Herald revient sur trois moments de scène : le court passage de danse de San (ATEEZ) dans « Bad », « That's a No No » d'ITZY, une face B vieille de six ans révélée par sa première version live, et la brève narration en anglais de Stella (Hearts2Hearts) dans « Rude! », devenue virale.",
+   "url": "https://www.koreaherald.com/article/10976832",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261215.632644dd4fe348b48ea10c835674dd20_P1.png"
   }
  ],
  "dramas": [
@@ -695,7 +734,7 @@
    "pf": "Disney+",
    "st": "airing",
    "at": "2026-11-16T22:00:00+09:00",
-   "sched": "Début le 16 nov. · lun. et mar.",
+   "sched": "Finale les 21 et 22 déc. · lun. et mar.",
    "cast": "Lee Min-ki, Kwak Sun-young",
    "txt": "La brigade des crimes routiers reprend la chasse aux chauffards, à l'échelle de tout le pays 🚗",
    "url": "https://www.koreaboo.com/lists/new-k-drama-release-dates-november-2026-netflix-disney-watch/",
@@ -820,6 +859,18 @@
    "txt": "La carrière d'un joueur de baseball s'arrête net après un échec. Il rencontre un ancien avocat devenu agent et tente de revenir sur le terrain ⚾",
    "url": "https://www.soompi.com/article/1892465wpp/11-new-k-dramas-to-check-out-in-december-2026",
    "src": "Soompi"
+  },
+  {
+   "id": "d30",
+   "title": "The Second Signal",
+   "pf": "Prime Video",
+   "st": "airing",
+   "at": "2026-12-21T21:00:00+09:00",
+   "sched": "Épisodes 6 et 7 les 21 et 22 déc.",
+   "cast": "Lee Je-hoon, Kim Hye-soo, Cho Jin-woong",
+   "txt": "Un thriller policier où des personnages communiquent grâce à un talkie-walkie mystérieux, entre passé et présent 📻",
+   "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-k-drama-ott-releases-this-week-dec-21-27-2026-on-your-ground-tantara-part-3-second-signal-viki-netflix-prime-video",
+   "src": "Esquire India"
   }
  ],
  "pevents": [
