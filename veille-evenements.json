@@ -314,35 +314,24 @@
    "cle": "https://www.visiterlyon.com/sortir/l-agenda/foires-et-salons/japan-touch-haru-geek-touch|Japan Touch Haru Lyon (culture japonaise uniquement, hors fenêtre)|2027-04-24",
    "statut": "refuse",
    "vu": "2026-12-22"
+  },
+  {
+   "cle": "https://www.jds.fr/artistes/k-pop-live-32683_N|K-Pop Live à Béziers (Zinga Zanga)|2027-04-18",
+   "statut": "propose",
+   "vu": "2026-12-23"
+  },
+  {
+   "cle": "https://www.jds.fr/artistes/k-pop-live-32683_N|K-Pop Live à Perpignan (Palais des Congrès)|2027-04-16",
+   "statut": "propose",
+   "vu": "2026-12-23"
+  },
+  {
+   "cle": "https://cultucoree.fr/event/les-aperos-coreens-de-noel-a-paris/|Apéros coréens de Noël (repas au restaurant, pas un événement fan)|2026-12-31",
+   "statut": "refuse",
+   "vu": "2026-12-23"
   }
  ],
  "candidats": [
-  {
-   "id": "v-20261208-1",
-   "city": "Clermont-Ferrand",
-   "by": "Indigo Productions (tournée K-Pop Forever / Sensations)",
-   "title": "K-Pop Sensations au Zénith d'Auvergne",
-   "type": "live",
-   "date": "2027-03-11",
-   "time": "19:30",
-   "venue": "Zénith d'Auvergne, Cournon-d'Auvergne",
-   "price": "54 à 74 €",
-   "desc": "Un show live qui reprend les gros hits de la K-pop avec chant, danse et lumières sur grande scène. Une soirée idéale pour chanter tes tubes préférés entre fans près de Clermont !",
-   "url": "https://billetterie-lesdernierscouches.tickandlive.com/reserver/k-pop-forever/153681"
-  },
-  {
-   "id": "v-20261208-2",
-   "city": "Paris",
-   "by": "Mod.1 & Envol Production",
-   "title": "JUSTB – K-POP Rave 2027 Europe Tour",
-   "type": "live",
-   "date": "2027-02-26",
-   "time": "19:30",
-   "venue": "Le Bataclan, Paris",
-   "price": "dès 45 €",
-   "desc": "Le groupe JUSTB débarque au Bataclan pour sa tournée européenne « K-POP Rave » : une soirée d'énergie et de show à ne pas manquer pour les fans !",
-   "url": "https://www.fnacspectacles.com/event/justb-k-pop-rave-2027-europe-tour-le-bataclan-22391402/"
-  },
   {
    "id": "v-20261210-1",
    "city": "Paris",
@@ -457,6 +446,32 @@
    "price": "36 à 45 €",
    "desc": "Un show K-pop plein de lumières, d'effets spéciaux, d'écrans géants et de chorégraphies, avec des reprises de BTS, Blackpink, Twice, Stray Kids ou Katseye. Pour chanter et danser entre fans (spectacle de reprises, pas les artistes originaux).",
    "url": "https://www.provenceguide.com/fetes-et-manifestations/avignon/k-pop-live/provence-8060710-1.html"
+  },
+  {
+   "city": "Montpellier",
+   "by": "non précisé",
+   "type": "live",
+   "time": "20:00",
+   "price": "39 € à 45 €",
+   "url": "https://www.jds.fr/artistes/k-pop-live-32683_N",
+   "id": "v-20261223-1",
+   "title": "K-Pop Live – le show à Béziers",
+   "date": "2027-04-18",
+   "venue": "Zinga Zanga, Béziers",
+   "desc": "Le show K-pop en tournée fait étape à Béziers : hits, chorégraphies et ambiance fans pour une soirée à chanter et danser sur tes titres préférés !"
+  },
+  {
+   "city": "Montpellier",
+   "by": "non précisé",
+   "type": "live",
+   "time": "20:00",
+   "price": "39 € à 45 €",
+   "url": "https://www.jds.fr/artistes/k-pop-live-32683_N",
+   "id": "v-20261223-2",
+   "title": "K-Pop Live – le show à Perpignan",
+   "date": "2027-04-16",
+   "venue": "Palais des Congrès, Perpignan",
+   "desc": "Le show K-pop en tournée s'arrête à Perpignan : une soirée de hits et de chorégraphies à partager entre fans, à deux pas de Montpellier."
   }
  ]
 }
