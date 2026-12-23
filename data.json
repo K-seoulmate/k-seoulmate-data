@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:46:53.210Z",
+ "updated": "2026-12-23T16:46:27.566Z",
  "poll": {
   "q": "Team danse ou team voix ? 🎤",
   "o": [
@@ -713,6 +713,58 @@
    "url": "https://www.allkpop.com/article/2026/12/onf-set-january-11-return-with-10th-mini-album-nocturne-after-two-day-seoul-concert",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/211917/1797898645-hdr.jpg"
+  },
+  {
+   "id": "a47",
+   "kind": "soon",
+   "vtype": "Comeback",
+   "artist": "UNB",
+   "title": "UNB revient le 13 janvier après 8 ans d'absence 💫",
+   "at": "2027-01-13T12:00:00+09:00",
+   "c": "#f472b6",
+   "txt": "Le groupe issu de l'émission « The Unit » annonce sa première sortie depuis janvier 2019 : une sortie numérique prévue le 13 janvier 2027 à 12 h (heure de Séoul). Un teaser accompagne l'annonce, faite à minuit le 23 décembre.",
+   "url": "https://www.soompi.com/article/1899513wpp/unb-announces-comeback-date-and-details-for-first-return-in-8-years",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/23060342/UNB.jpg"
+  },
+  {
+   "id": "n306",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "BESTie",
+   "title": "BESTie prépare un retour pour le printemps 2027 🌸",
+   "at": "2026-12-23T14:37:48Z",
+   "c": "#a78bfa",
+   "txt": "Après le succès de « Love Options » et leur première victoire dans une émission musicale, le groupe confirme viser un nouvel album au premier semestre 2027, plutôt en mars ou avril. Pas encore de titre phare choisi. Avant ça : une rencontre fans à Macao le 27 décembre et un passage à « Knowing Bros » en janvier.",
+   "url": "https://www.soompi.com/article/1899947wpp/bestie-confirms-comeback-plans-reportedly-returning-in-march",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/23233418/BESTie.jpg"
+  },
+  {
+   "id": "n307",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "EXchange 5",
+   "title": "« EXchange 5 » : la saison revient le 27 janvier avec un teaser 💘",
+   "at": "2026-12-23T00:19:28Z",
+   "c": "#fb7185",
+   "txt": "La télé-réalité de rencontres dévoile la date de la saison 5 : ce sera le 27 janvier 2027, annoncé par TVING avec un nouveau teaser.",
+   "url": "https://www.soompi.com/article/1899561wpp/watch-hit-dating-show-exchange-announces-season-5-premiere-date-with-new-teaser",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/23091844/EXchange-5.jpg"
+  },
+  {
+   "id": "n308",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "MBC Music Festival",
+   "title": "MBC Music Festival : premières collabs entre Hyunjin, Karina, Soyeon et d'autres 🎆",
+   "at": "2026-12-22T03:04:53Z",
+   "c": "#38bdf8",
+   "txt": "Sous le thème « SHOUT OUT », le show du 31 décembre (20 h 50, heure de Séoul) annonce ses premiers duos : Hyunjin (Stray Kids) x Shotaro (RIIZE), Wooyoung (ATEEZ) x Bailey, An Yu Jin (IVE) x Woochan, Soyeon ((i-dle)) x Lee Sang Mi… Minho, Karina et Dohoon animent la soirée, avec le compte à rebours en direct.",
+   "url": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/22115950/2026-mbc.jpeg"
   }
  ],
  "dramas": [
