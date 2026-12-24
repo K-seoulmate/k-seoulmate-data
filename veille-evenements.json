@@ -329,6 +329,16 @@
    "cle": "https://cultucoree.fr/event/les-aperos-coreens-de-noel-a-paris/|Apéros coréens de Noël (repas au restaurant, pas un événement fan)|2026-12-31",
    "statut": "refuse",
    "vu": "2026-12-23"
+  },
+  {
+   "cle": "https://www.nice.fr/noel-a-nice/?paged=2|Animations K-Pop – Play Azur au Village de Noël de Nice|2026-12-30",
+   "statut": "propose",
+   "vu": "2026-12-24"
+  },
+  {
+   "cle": "https://75.agendaculturel.fr/concert/concert-les-chasseresses-de-la-k-pop.html|Les Chasseresses de la K-POP – Théâtre de la Tour Eiffel|2027-01-30",
+   "statut": "propose",
+   "vu": "2026-12-24"
   }
  ],
  "candidats": [
@@ -472,6 +482,32 @@
    "date": "2027-04-16",
    "venue": "Palais des Congrès, Perpignan",
    "desc": "Le show K-pop en tournée s'arrête à Perpignan : une soirée de hits et de chorégraphies à partager entre fans, à deux pas de Montpellier."
+  },
+  {
+   "id": "v-20261224-1",
+   "city": "Nice",
+   "by": "Play Azur (Ville de Nice)",
+   "title": "Animations K-Pop au Village de Noël de Nice",
+   "type": "dance",
+   "date": "2026-12-30",
+   "time": "15:00",
+   "venue": "Village de Noël, Jardin Albert 1er, Nice",
+   "price": "Gratuit",
+   "desc": "Un mercredi après-midi 100 % K-pop sous les illuminations de Noël ! Atelier d'initiation à la choré à 15h, puis random play dance vers 16h : tu suis les chorés de tes groupes préférés avec les autres fans. Gratuit et ouvert à tous, viens avec tes potes !",
+   "url": "https://www.nice.fr/noel-a-nice/?paged=2"
+  },
+  {
+   "id": "v-20261224-2",
+   "city": "Paris",
+   "by": "Space Whale Production (d'après Oazis)",
+   "title": "Les Chasseresses de la K-POP – concert de reprises",
+   "type": "live",
+   "date": "2027-01-30",
+   "time": "15:00",
+   "venue": "Théâtre de la Tour Eiffel, 4 square Rapp, Paris 7e",
+   "price": "dès 25 €",
+   "desc": "Une heure de reprises K-pop façon KPop Demon Hunters : trio vocal, danse, jeux de lumière et piano live. Spectacle familial dès 3 ans, parfait pour y aller avec les petits frères et sœurs ! Deuxième séance le dimanche 31 janvier à 15h. Non affilié au film ni à Netflix.",
+   "url": "https://75.agendaculturel.fr/concert/concert-les-chasseresses-de-la-k-pop.html"
   }
  ]
 }
