@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T16:46:27.566Z",
+ "updated": "2026-12-24T04:51:52.525Z",
  "poll": {
-  "q": "Team danse ou team voix ? 🎤",
+  "q": "Ton cadeau K-pop de Noël idéal ? 🎄",
   "o": [
-   "Team danse 💃",
-   "Team voix 🎤",
-   "Team rap 🔥",
-   "Team visuel ✨"
+   "Un album signé 💿",
+   "Une place de concert 🎟️",
+   "Un lightstick qui brille ✨",
+   "Des photocards 🃏"
   ]
  },
  "events": [
@@ -260,32 +260,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/171113/1797523983_.jpg"
   },
   {
-   "id": "cl-20261218",
-   "kind": "news",
-   "vtype": "Classement",
-   "artist": "K-Seoulmate",
-   "title": "Classements de la semaine : BTS et Jung Kook au Billboard 📈",
-   "at": "2026-12-15T23:40:00+00:00",
-   "c": "#2dd4bf",
-   "txt": "• BTS · « ARIRANG » : n° 72 au Billboard 200 (classement du 19 décembre), contre n° 55 la semaine précédente\n• BTS · « SWIM » : n° 53 au Billboard Global 200\n• Jung Kook · « Love Is Blind » (avec CODE KUNST) : n° 1 au Digital Song Sales et n° 34 au Billboard Global 200 pour son entrée",
-   "url": "https://www.allkpop.com/article/2026/12/btss-arirang-hits-38-weeks-on-billboard-200-as-jung-kook-tops-digital-song-sales",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/151821/1797376865-bts-arirang-38wk-hdr.jpg"
-  },
-  {
-   "id": "n257",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "Kim Jae Joong",
-   "title": "Kim Jae Joong de retour au KBS Song Festival après 20 ans 🎤",
-   "at": "2026-12-19T08:24:00+00:00",
-   "c": "#fb923c",
-   "txt": "Le 18 décembre, Kim Jae Joong est monté sur la scène du « KBS Song Festival Global Festival » à la KBS Arena, sa première apparition à ce festival depuis 2006, selon son agence iNKODE Entertainment. Il a interprété de nouvelles versions de « Mine » et « Tonight ». Il sera en concert à Séoul les 23 et 24 janvier 2027.",
-   "url": "https://www.allkpop.com/article/2026/12/kim-jae-joong-returns-to-kbs-song-festival-for-the-first-time-in-20-years",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/190219/1797664747-screenshot-2026-12-19-at-4.png"
-  },
-  {
    "id": "a43",
    "kind": "soon",
    "vtype": "Single album",
@@ -338,19 +312,6 @@
    "img": "https://image.koreajoongangdaily.com/13028507.jpg?imageId=13028507&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
   },
   {
-   "id": "n272",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "BESTIE",
-   "title": "« Love Options » de BESTIE : comment un titre de 2013 est redevenu viral 💃",
-   "at": "2026-12-20T10:55:50Z",
-   "c": "#f472b6",
-   "txt": "Après son premier trophée d'émission musicale, BESTIE voit « Love Options » revenir sur le devant de la scène. Selon le Korea Herald, tout est parti d'une vidéo de danse réalisée par une fan, puis un défi sur les réseaux a été repris par plusieurs idoles, dont TWS lors d'une reprise au Japon. Un critique cité par le journal y voit l'effet d'un refrain très accrocheur et du manque de tubes dansés viraux ces derniers temps.",
-   "url": "https://www.koreaherald.com/article/10975245",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/20/news-p.v1.20261220.fb831eb9e03d4a13874f38bfb424e32b_P1.jpg"
-  },
-  {
    "id": "a44",
    "kind": "soon",
    "vtype": "EP",
@@ -362,71 +323,6 @@
    "url": "https://www.koreajoongangdaily.com/entertainment/zerobaseone-to-return-with-7th-ep-fine-control-on-jan-18/13032577",
    "src": "Korea JoongAng Daily",
    "img": "https://image.koreajoongangdaily.com/13032591.jpg?imageId=13032591&x=0&y=0&cropw=100&croph=52.65&panox=0&panoy=0&panow=100&panoh=52.65&width=1200&height=683"
-  },
-  {
-   "id": "n277",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "RESCENE · Woni",
-   "title": "Woni (RESCENE) met sa chaîne YouTube en pause 💛",
-   "at": "2026-12-21T11:52:03+09:00",
-   "c": "#f472b6",
-   "txt": "Dans une vidéo publiée dimanche, Woni, leader de RESCENE, a annoncé mettre sa chaîne YouTube en pause : avec le retour en force du groupe, elle manque de temps pour tourner des vidéos. Selon le Korea Herald, les réactions des fans sont partagées : certains comprennent, d'autres regrettent car la chaîne avait contribué à la popularité du groupe. Elle compte environ 2,49 millions d'abonnés.",
-   "url": "https://www.koreaherald.com/article/10975914",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/21/news-p.v1.20261221.de2d9106fc084008aca5ffc52e3d3cd4_P1.jpg"
-  },
-  {
-   "id": "n282",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ILLIT",
-   "title": "ILLIT : « It's Me » entre au classement annuel de la TV japonaise 🇯🇵",
-   "at": "2026-12-22T11:05:39+09:00",
-   "c": "#f472b6",
-   "txt": "« It's Me », titre phare du 4e EP d'ILLIT, se place n°6 du Top 100 annuel de TBS au Japon, la meilleure place pour un artiste étranger cette année. Le titre atteint aussi le n°4 du Hot 100 annuel de Billboard Japan et le n°16 du classement annuel de YouTube, là encore les meilleurs rangs pour un artiste international. Le groupe enchaîne avec quatre soirées à Yokohama cette semaine pour sa tournée Press Start.",
-   "url": "https://www.koreaherald.com/article/10977005",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.d1be8003daf34a7a90b6befd4969daf9_P1.jpg"
-  },
-  {
-   "id": "n283",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "SEVENTEEN · THE8",
-   "title": "THE8 (SEVENTEEN) préparerait de la musique en solo pour 2027 🎶",
-   "at": "2026-12-22T10:43:05+09:00",
-   "c": "#38bdf8",
-   "txt": "Selon la presse locale citée par le Korea Herald, THE8 de SEVENTEEN sortirait de la musique en solo au premier semestre 2027. Il a déjà publié plusieurs titres numériques et l'EP « Stardust » en 2024. En juin, il a formé le duo V8 avec Vernon, dont l'EP est entré au Billboard 200 (n°128). Info rapportée par des médias, pas encore confirmée dans le détail.",
-   "url": "https://www.koreaherald.com/article/10976965",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.411e41d6e03b4826b8fa0b4af18dff74_P1.jpg"
-  },
-  {
-   "id": "n284",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "THE BOYZ · Sangyeon",
-   "title": "Sangyeon (THE BOYZ) signe avec l'agence MUMW pour ses activités solo ✍️",
-   "at": "2026-12-22T12:02:18+09:00",
-   "c": "#a78bfa",
-   "txt": "Sangyeon, leader de THE BOYZ, a signé un contrat exclusif avec l'agence MUMW pour ses activités en solo, annoncé mardi. Le groupe se produira à Séoul du 24 au 27 décembre à neuf membres, après avoir trouvé une nouvelle agence de gestion, rapporte le Korea Herald.",
-   "url": "https://www.koreaherald.com/article/10977177",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.6b5a6db8c5fc4ded932a23e5ab4fe4a2_P1.jpg"
-  },
-  {
-   "id": "n285",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "MAMAMOO · Moonbyul",
-   "title": "Moonbyul fête son anniversaire avec un single et une rencontre fans 🎂",
-   "at": "2026-12-22T11:28:02+09:00",
-   "c": "#f472b6",
-   "txt": "Selon son agence RBW, Moonbyul (MAMAMOO) retrouve ses fans à Séoul mardi pour son anniversaire, le jour de la sortie de son single spécial de quatre titres, dont une ballade qu'elle a co-écrite. Une rencontre fans suivra à Hong Kong le 16 janvier, et MAMAMOO donnera deux concerts bonus de sa tournée « 4Ward » à Séoul les 2 et 3 janvier.",
-   "url": "https://www.koreaherald.com/article/10977111",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.82493a2ad22a4dc6ad51ac11b0c1058a_P1.jpg"
   },
   {
    "id": "v91",
@@ -453,45 +349,6 @@
    "url": "https://www.youtube.com/results?search_query=MOON+BYUL+Our+Winter+MV",
    "src": "Recherche YouTube",
    "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026122211123425911_1.jpg"
-  },
-  {
-   "id": "n290",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "idntt",
-   "title": "idntt : JuHo quitte le groupe, l'agence remercie les fans 💌",
-   "at": "2026-12-21T15:34:42+00:00",
-   "c": "#f472b6",
-   "txt": "L'agence Modhaus a annoncé le départ de JuHo du groupe idntt (24 membres). Elle explique que les deux parties avaient des directions différentes et ont décidé d'un commun accord de mettre fin à ses activités au sein du groupe. L'agence remercie les fans pour leur soutien et souhaite le meilleur à JuHo pour la suite.",
-   "url": "https://soompi.com/article/1899161wpp/idntt-announces-juhos-departure-from-group",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/22003417/juho.jpeg"
-  },
-  {
-   "id": "n291",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "i-dle",
-   "title": "i-dle : une année 2026 entre tournée mondiale, solos et cinéma 🌍",
-   "at": "2026-12-22T10:57:03+09:00",
-   "c": "#f59e0b",
-   "txt": "The Korea Times fait le bilan de l'année d'i-dle : tournée mondiale « Syncopation » (dont le Taipei Dome et le Kai Tak Stadium), passage au Lollapalooza de Chicago, titre solo de Soyeon en « all-kill » dans les classements coréens, et Yuqi devenue la première idole étrangère membre à part entière de l'association coréenne des droits d'auteur. Miyeon tiendra son premier fan concert solo à Séoul le 31 janvier.",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261222/i-dle-wraps-up-2026-with-world-tour-solo-albums-film-roles",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/12/22/6ff3c58b-2dd4-4cd3-8582-1dea28f8b1f9.jpg"
-  },
-  {
-   "id": "n292",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Hybe Japan",
-   "title": "Hybe Japan lance des auditions pour un groupe de musiciens 🎸",
-   "at": "2026-12-22T17:15:56+09:00",
-   "c": "#34d399",
-   "txt": "Hybe Japan recrute chanteurs, guitaristes, bassistes, claviéristes et batteurs pour un nouveau groupe basé au Japon, avec des auditions dans six villes de Corée et du Japon début 2027. Le Korea Herald note l'intérêt grandissant pour les groupes qui jouent leurs instruments : concerts de DAY6 à guichets fermés à Séoul, ventes record pour l'EP de QWER, débuts de Hrtz.wav chez Kakao.",
-   "url": "https://www.koreaherald.com/article/10977621",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261221.23417623dc474b309c0c4f59193faa19_P1.jpg"
   },
   {
    "id": "v93",
@@ -533,84 +390,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221116/1797956175_.jpg"
   },
   {
-   "id": "n294",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "aespa",
-   "title": "aespa rencontre Chris Evans et Chris Hemsworth sur la chaîne de John Park 🎬",
-   "at": "2026-12-22T14:20:00+00:00",
-   "c": "#38bdf8",
-   "txt": "Karina, Giselle, Winter et Ningning ont rejoint John Park sur sa chaîne YouTube, aux côtés de Chris Evans et Chris Hemsworth. Au programme : échanges complices avec les deux acteurs et une promesse de John Park de les réinviter.",
-   "url": "https://www.allkpop.com/article/2026/12/aespa-meet-chris-evans-and-chris-hemsworth-as-john-park-keeps-his-promise-to-karina",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/220738/1797943095-aespa-hdr.jpg"
-  },
-  {
-   "id": "n295",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ENHYPEN · Ni-Ki",
-   "title": "Ni-Ki (ENHYPEN) devient rédacteur invité de Vogue Korea 📸",
-   "at": "2026-12-22T13:20:00+00:00",
-   "c": "#f43f5e",
-   "txt": "Pour son premier shooting solo dans Vogue Korea, Ni-Ki a participé à la direction, au stylisme et au mannequinat. Un mélange de streetwear et de haute couture, avec plusieurs pièces issues de sa propre garde-robe.",
-   "url": "https://www.allkpop.com/article/2026/12/enhypens-ni-ki-turns-editor-for-vogue-korea-directing-and-styling-his-first-solo-pictorial",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/220545/1797936347-hdr.jpg"
-  },
-  {
-   "id": "n296",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "NewJeans · Minji",
-   "title": "Minji (NewJeans) cherche une agence pour ses projets d'actrice, tout en restant chez ADOR 🎭",
-   "at": "2026-12-22T14:00:00+00:00",
-   "c": "#22d3ee",
-   "txt": "Selon la presse coréenne, Minji souhaite confier sa carrière d'actrice à une agence spécialisée tout en restant artiste d'ADOR. De son côté, ADOR indique être en discussion avec plusieurs sociétés et n'avoir pris aucune décision finale.",
-   "url": "https://www.allkpop.com/article/2026/12/newjeans-minji-to-hand-her-acting-work-to-a-specialized-agency-while-staying-with-ador",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/220613/1797938029-minji-hdr.jpg"
-  },
-  {
-   "id": "n297",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "KickFlip",
-   "title": "KickFlip affiche complet pour ses 3 concerts à Séoul dès la prévente fan club 🎟️",
-   "at": "2026-12-22T05:20:00+00:00",
-   "c": "#facc15",
-   "txt": "Les trois dates de la première tournée de KickFlip, du 29 au 31 janvier 2027 au KBS Arena de Séoul, sont complètes dès la prévente réservée au fan club WeFlip, le 21 décembre.",
-   "url": "https://www.allkpop.com/article/2026/12/kickflip-sell-out-all-3-seoul-shows-of-first-tour-in-fan-club-presale-alone",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/212017/1797902262-hdr.jpg"
-  },
-  {
-   "id": "n298",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "YOUNITE",
-   "title": "YOUNITE annonce son premier concert solo au Japon le 21 février 🇯🇵",
-   "at": "2026-12-22T09:00:00+00:00",
-   "c": "#4ade80",
-   "txt": "Le groupe donnera « LODIENTA in JAPAN : RISING YOUNITE ~CONNECTING FLIGHT~ » le 21 février 2027 au Morino Hall 21 de Matsudo, avec deux shows à 14 h et 18 h. La billetterie japonaise démarre par un tirage au sort.",
-   "url": "https://www.allkpop.com/article/2026/12/younite-announce-first-solo-concert-in-japan-set-for-february-2027",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/212224/1797909871-hdr.jpg"
-  },
-  {
-   "id": "n299",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "K-pop",
-   "title": "Pourquoi les agences K-pop misent sur les groupes de musiciens 🎸",
-   "at": "2026-12-22T17:15:56+09:00",
-   "c": "#60a5fa",
-   "txt": "Les groupes de musiciens séduisent le grand public tout en construisant des fandoms façon K-pop. Hybe Japan, Kakao Entertainment et JYP investissent dans le genre, porté par un son accessible et des paroles qui parlent aux fans.",
-   "url": "https://www.koreaherald.com/article/10977621",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261221.23417623dc474b309c0c4f59193faa19_P1.jpg"
-  },
-  {
    "id": "cl-20261223",
    "kind": "news",
    "vtype": "Classement",
@@ -635,19 +414,6 @@
    "url": "https://www.koreaherald.com/article/10977469",
    "src": "The Korea Herald",
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.b58194e152b3468ea3796d44aa914764_P1.png"
-  },
-  {
-   "id": "n301",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "K-pop",
-   "title": "2026 : ces moments de scène qui ont marqué l'année K-pop 🎤",
-   "at": "2026-12-22T09:54:59+09:00",
-   "c": "#60a5fa",
-   "txt": "Dans son bilan de fin d'année, le Korea Herald revient sur trois moments de scène : le court passage de danse de San (ATEEZ) dans « Bad », « That's a No No » d'ITZY, une face B vieille de six ans révélée par sa première version live, et la brève narration en anglais de Stella (Hearts2Hearts) dans « Rude! », devenue virale.",
-   "url": "https://www.koreaherald.com/article/10976832",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261215.632644dd4fe348b48ea10c835674dd20_P1.png"
   },
   {
    "id": "n302",
@@ -754,17 +520,56 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/23091844/EXchange-5.jpg"
   },
   {
-   "id": "n308",
+   "id": "n309",
    "kind": "news",
    "vtype": "Actu",
-   "artist": "MBC Music Festival",
-   "title": "MBC Music Festival : premières collabs entre Hyunjin, Karina, Soyeon et d'autres 🎆",
-   "at": "2026-12-22T03:04:53Z",
+   "artist": "ENHYPEN",
+   "title": "ENHYPEN clôture 2026 avec un premier n°1 au Billboard 200 🎉",
+   "at": "2026-12-24T04:00:00Z",
+   "c": "#fb7185",
+   "txt": "« THE SIN : BLISS » débute à la première place du Billboard 200, une première pour ENHYPEN. Leurs deux mini-albums de l'année ont dépassé les 2 millions d'exemplaires chacun, et la tournée « BLOOD SAGA » a grandi jusqu'à 38 concerts dans 23 villes, la plus grande de leur carrière.",
+   "url": "https://www.allkpop.com/article/2026/12/enhypen-wrap-up-2026-with-a-billboard-200-no-1-and-their-biggest-tour-yet",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/232214/1798082099-enhypen-2026-hdr.jpg"
+  },
+  {
+   "id": "n310",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "SBS Gayo Daejeon",
+   "title": "SBS Gayo Daejeon : le 30e show de fin d'année démarre aujourd'hui 🎄",
+   "at": "2026-12-24T08:48:00+09:00",
+   "c": "#f59e0b",
+   "txt": "Le 30e SBS Gayo Daejeon s'ouvre le 24 décembre au KINTEX d'Ilsan et se poursuit le 25 décembre. 44 artistes sont à l'affiche, dont BoA, U-KNOW, SHINee, CL, Stray Kids, IVE et TOMORROW X TOGETHER.",
+   "url": "https://global.topstarnews.net/en/articleView.html?idxno=16308323",
+   "src": "Topstar News",
+   "img": "https://cdn.topstarnews.net/news/photo/202612/16308323_2126341_4553_crop.jpg"
+  },
+  {
+   "id": "n311",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "KISS OF LIFE",
+   "title": "KISS OF LIFE annonce 3 fan concerts au Japon en mars 2027 💋",
+   "at": "2026-12-23T04:20:00Z",
+   "c": "#f472b6",
+   "txt": "Pour leur « FANCON TOUR 'WHAT!' IN JAPAN », KISS OF LIFE jouera à Osaka (Zepp Namba, 4 mars), à Fukuoka (Zepp Fukuoka, 6 mars) et à Yokohama (KT Zepp Yokohama, 18 mars). Les billets sont annoncés entre 9 000 et 26 000 yens.",
+   "url": "https://www.allkpop.com/article/2026/12/kiss-of-life-announce-three-city-japan-fan-concert-tour-what-for-march-2027",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/222002/web_data/allkpop_1797987772_kiss-of-life-what-japan-fancon-hdr.jpg"
+  },
+  {
+   "id": "n312",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "izna",
+   "title": "« METRONOME » d'izna n°4 du classement NME des meilleurs titres K-pop 2026 🏅",
+   "at": "2026-12-23T01:00:00Z",
    "c": "#38bdf8",
-   "txt": "Sous le thème « SHOUT OUT », le show du 31 décembre (20 h 50, heure de Séoul) annonce ses premiers duos : Hyunjin (Stray Kids) x Shotaro (RIIZE), Wooyoung (ATEEZ) x Bailey, An Yu Jin (IVE) x Woochan, Soyeon ((i-dle)) x Lee Sang Mi… Minho, Karina et Dohoon animent la soirée, avec le compte à rebours en direct.",
-   "url": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/22115950/2026-mbc.jpeg"
+   "txt": "NME place « METRONOME », titre principal du 3e mini-album « SET THE TEMPO » d'izna, à la 4e place de sa liste des 25 meilleures chansons K-pop de 2026. Le groupe figure pour la 2e année de suite dans ce bilan, et le titre apparaît aussi chez Billboard, The Hollywood Reporter et Teen Vogue.",
+   "url": "https://www.allkpop.com/article/2026/12/iznas-metronome-ranks-no-4-on-nmes-25-best-k-pop-songs-of-2026",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221756/web_data/allkpop_1797980188_izna-metronome-nme-hdr.jpg"
   }
  ],
  "dramas": [
