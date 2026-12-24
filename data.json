@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T04:51:52.525Z",
+ "updated": "2026-12-24T09:57:03.451Z",
  "poll": {
   "q": "Ton cadeau K-pop de Noël idéal ? 🎄",
   "o": [
@@ -232,19 +232,6 @@
    "url": "https://www.allkpop.com/article/2026/12/the-wind-confirm-january-5-comeback-with-fifth-mini-album-five-months-after-last-release",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/161903/1797465787-hdr.jpg"
-  },
-  {
-   "id": "v87",
-   "kind": "video",
-   "vtype": "Teaser",
-   "artist": "IU",
-   "title": "IU dévoile le teaser du MV de « Reels Tennis » 🎾",
-   "at": "2026-12-18T00:00:00+09:00",
-   "c": "#f472b6",
-   "txt": "À minuit (heure de Séoul) le 18 décembre, IU a publié un teaser du MV de « Reels Tennis ». Son 6e album studio sort le 4 janvier 2027 à 18 h (heure de Séoul), son premier depuis « LILAC » en mars 2021.",
-   "url": "https://www.youtube.com/watch?v=hcCr0dR5h74",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/171113/1797523983_.jpg"
   },
   {
    "id": "a42",
@@ -507,19 +494,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/23233418/BESTie.jpg"
   },
   {
-   "id": "n307",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "EXchange 5",
-   "title": "« EXchange 5 » : la saison revient le 27 janvier avec un teaser 💘",
-   "at": "2026-12-23T00:19:28Z",
-   "c": "#fb7185",
-   "txt": "La télé-réalité de rencontres dévoile la date de la saison 5 : ce sera le 27 janvier 2027, annoncé par TVING avec un nouveau teaser.",
-   "url": "https://www.soompi.com/article/1899561wpp/watch-hit-dating-show-exchange-announces-season-5-premiere-date-with-new-teaser",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/23091844/EXchange-5.jpg"
-  },
-  {
    "id": "n309",
    "kind": "news",
    "vtype": "Actu",
@@ -559,17 +533,69 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/222002/web_data/allkpop_1797987772_kiss-of-life-what-japan-fancon-hdr.jpg"
   },
   {
-   "id": "n312",
+   "id": "v95",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "ALL(H)OURS",
+   "title": "ALL(H)OURS dévoile le MV « White Christmas » (version Street) 🎄",
+   "at": "2026-12-24T17:18:00+09:00",
+   "c": "#ef4444",
+   "txt": "Cadeau de Noël pour les fans : ALL(H)OURS a publié le 24 décembre la version « Street » du MV de sa chanson de fêtes « White Christmas ». Le groupe l'aurait tourné dans un lieu décoré pendant ses activités au Japon, en tenues décontractées. Le groupe prépare aussi sa tournée nord-américaine « RISE UP » en janvier 2027.",
+   "url": "https://www.youtube.com/results?search_query=ALL(H)OURS+White+Christmas+Street+MV",
+   "src": "Recherche YouTube",
+   "img": "https://images.khan.co.kr/article/2026/12/24/news-p.v1.20261224.2e2e9a96e2ef4d6eaa22623b9d5d25f5_P1.jpg"
+  },
+  {
+   "id": "n313",
    "kind": "news",
    "vtype": "Actu",
-   "artist": "izna",
-   "title": "« METRONOME » d'izna n°4 du classement NME des meilleurs titres K-pop 2026 🏅",
-   "at": "2026-12-23T01:00:00Z",
-   "c": "#38bdf8",
-   "txt": "NME place « METRONOME », titre principal du 3e mini-album « SET THE TEMPO » d'izna, à la 4e place de sa liste des 25 meilleures chansons K-pop de 2026. Le groupe figure pour la 2e année de suite dans ce bilan, et le titre apparaît aussi chez Billboard, The Hollywood Reporter et Teen Vogue.",
-   "url": "https://www.allkpop.com/article/2026/12/iznas-metronome-ranks-no-4-on-nmes-25-best-k-pop-songs-of-2026",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221756/web_data/allkpop_1797980188_izna-metronome-nme-hdr.jpg"
+   "artist": "IVE",
+   "title": "IVE jouera au MUFG Stadium de Tokyo les 3 et 4 juillet 2027 🏟️",
+   "at": "2026-12-24T02:20:08Z",
+   "c": "#f472b6",
+   "txt": "IVE donnera deux concerts au MUFG Stadium (Stade national) de Tokyo, qui peut accueillir environ 67 000 personnes. Selon son agence Starship, c'est le groupe étranger le plus rapide à y parvenir après ses débuts : cinq ans et sept mois après décembre 2021.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/ive-to-perform-in-japans-mufg-stadium-in-july-next-year/13038980",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/12556517.jpg?imageId=12556517&x=0&y=0.83&cropw=100&croph=71.67&panox=0&panoy=0.83&panow=100&panoh=71.67&width=1200&height=683"
+  },
+  {
+   "id": "n314",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ATEEZ · BTS",
+   "title": "Bilan Melon 2026 : ATEEZ triple son nombre d'auditeurs, BTS en tête 📊",
+   "at": "2026-12-24T04:03:37Z",
+   "c": "#60a5fa",
+   "txt": "Le bilan annuel de Melon indique que le nombre d'auditeurs d'ATEEZ a triplé en un an. Son titre « BAD » compte 1,49 million d'auditeurs pour plus de 30 millions d'écoutes. « Arirang » de BTS, sorti le 20 mars, domine le classement principal, et Rescene reçoit 2,69 millions de « likes » pour « Love Attack ».",
+   "url": "https://www.koreajoongangdaily.com/entertainment/thats-a-wrap-ateez-triples-its-listeners-bts-and-big-bang-race-to-no-1-in-melons-yearend-review/13038997",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13039034.jpg?imageId=13039034&x=0&y=26.11&cropw=100&croph=47.78&panox=0&panoy=26.11&panow=100&panoh=47.78&width=1200&height=683"
+  },
+  {
+   "id": "n315",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Stray Kids",
+   "title": "Stray Kids : le concert de Séoul du 2 janvier en direct dans le monde entier 🎥",
+   "at": "2026-12-23T05:17:23Z",
+   "c": "#fbbf24",
+   "txt": "Mnet Plus diffusera en direct le concert de Stray Kids du 2 janvier 2027 au Gocheok Sky Dome, dans le cadre de la tournée « Run It », pour les fans hors de Corée. Pass « live » seul ou « live + replay » (revoir jusqu'au 20 février 2027), avec sous-titres en anglais, japonais et chinois.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/mnet-plus-to-exclusively-stream-stray-kids-special-seoul-concert-live-for-fans-worldwide-jan-2/13037135",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13037142.jpg?imageId=13037142&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+  },
+  {
+   "id": "n316",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Stray Kids",
+   "title": "Stray Kids chantera sur CNN pour le passage à 2027 🎆",
+   "at": "2026-12-23T22:15:00Z",
+   "c": "#34d399",
+   "txt": "Stray Kids se produira dans l'émission « New Year's Eve Live: Around the World » de CNN, diffusée le 31 décembre à 7 h (heure de Corée). Le groupe enchaîne ensuite avec ses concerts au Gocheok Sky Dome les 1er et 2 janvier 2027, et Lee Know sort son album solo « KNOW » le 19 janvier.",
+   "url": "https://sports.khan.co.kr/en/article/202612240715007/",
+   "src": "Sports Kyunghyang",
+   "img": "https://images.khan.co.kr/article/2026/12/24/news-p.v1.20261224.d1bb55858739483d8e6866cb110c0869_P1.png"
   }
  ],
  "dramas": [
