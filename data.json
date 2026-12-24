@@ -596,6 +596,18 @@
    "url": "https://sports.khan.co.kr/en/article/202612240715007/",
    "src": "Sports Kyunghyang",
    "img": "https://images.khan.co.kr/article/2026/12/24/news-p.v1.20261224.d1bb55858739483d8e6866cb110c0869_P1.png"
+  },
+  {
+   "id": "m-live-oceanfromtheblue-paris",
+   "kind": "live",
+   "vtype": "Concert",
+   "artist": "oceanfromtheblue",
+   "title": "Paris, 14 mars 2027",
+   "at": "2027-03-14T18:30:00+01:00",
+   "c": "#3a3a5e",
+   "txt": "🌊 Le chanteur-compositeur coréen oceanfromtheblue passe par Paris le 14 mars 2027 pour sa tournée BACK TO BLUE Europe Tour 2027, à partir de 18h30. Salle à confirmer, les sources ne sont pas d’accord entre elles.",
+   "url": "https://www.eventbrite.co.uk/e/oceanfromtheblue-back-to-blue-europe-tour-2027-paris-tickets-1999948061489",
+   "src": "Eventbrite · Korean London"
   }
  ],
  "dramas": [
