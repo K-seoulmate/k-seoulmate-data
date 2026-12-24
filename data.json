@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:57:03.451Z",
+ "updated": "2026-12-24T16:51:36.370Z",
  "poll": {
   "q": "Ton cadeau K-pop de Noël idéal ? 🎄",
   "o": [
@@ -608,6 +608,32 @@
    "txt": "🌊 Le chanteur-compositeur coréen oceanfromtheblue passe par Paris le 14 mars 2027 pour sa tournée BACK TO BLUE Europe Tour 2027, à partir de 18h30. Salle à confirmer, les sources ne sont pas d’accord entre elles.",
    "url": "https://www.eventbrite.co.uk/e/oceanfromtheblue-back-to-blue-europe-tour-2027-paris-tickets-1999948061489",
    "src": "Eventbrite · Korean London"
+  },
+  {
+   "id": "n317",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "KOMCA",
+   "title": "Chansons créées avec l'IA : la KOMCA rouvre l'enregistrement, règle en vigueur le 4 janvier 🎼",
+   "at": "2026-12-22T17:54:54+09:00",
+   "c": "#38bdf8",
+   "txt": "La KOMCA, l'association coréenne des droits d'auteur musicaux, a validé le 22 décembre de nouvelles règles : une chanson réalisée avec l'IA pourra être enregistrée uniquement pour les parties créées par des humains (paroles, composition, arrangement). Les créateurs devront indiquer quels outils d'IA ils ont utilisés et ce qu'ils ont fait eux-mêmes. Les nouvelles règles s'appliquent à partir du 4 janvier.",
+   "url": "https://view.asiae.co.kr/en/article/2026122216562850301",
+   "src": "Asia Economy",
+   "img": "https://cphoto.asiae.co.kr/listimglink/1/2026121510031746340_1797296597.jpg"
+  },
+  {
+   "id": "n318",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Sung Si Kyung",
+   "title": "Sung Si Kyung sort une ballade d'hiver pour la veille de Noël 🎄",
+   "at": "2026-12-23T12:20:00+09:00",
+   "c": "#f472b6",
+   "txt": "Sung Si Kyung dévoile le 24 décembre à 18 h (heure de Séoul) « Love is closer than it appears », une ballade d'hiver composée avec le chanteur-compositeur Jukjae, annoncée par son agence le 23 décembre. Son concert de fin d'année se tiendra du 31 décembre au 3 janvier 2027 au KSPO DOME, avec les quatre dates complètes.",
+   "url": "https://www.allkpop.com/article/2026/12/sung-si-kyung-to-drop-christmas-ballad-co-composed-by-jukjae-on-christmas-eve",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221844/web_data/allkpop_1797983098_sung-si-kyung-love-closer-hdr.jpg"
   }
  ],
  "dramas": [
