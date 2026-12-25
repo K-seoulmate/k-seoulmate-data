@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T16:51:36.370Z",
+ "updated": "2026-12-25T04:51:47.581Z",
  "poll": {
-  "q": "Ton cadeau K-pop de Noël idéal ? 🎄",
+  "q": "Quelle sortie de fin d'année tu mets en boucle ? 🎧",
   "o": [
-   "Un album signé 💿",
-   "Une place de concert 🎟️",
-   "Un lightstick qui brille ✨",
-   "Des photocards 🃏"
+   "Bae Jin Young & Nayoung · Deja Vu 💫",
+   "MOON BYUL · Our Winter ❄️",
+   "ALL(H)OURS · White Christmas 🎄",
+   "ILLIT · Pop (Holiday Ver.) 🔔"
   ]
  },
  "events": [
@@ -98,18 +98,6 @@
    "txt": "La tournée « BLOOD SAGA » passe par Paris La Défense Arena, à Nanterre 🦇 Heure à confirmer.",
    "url": "https://www.parisladefense.com/en/news/events/enhyphen-concert-paris-defense-arena-saturday-february-27-2027",
    "src": "Paris La Défense"
-  },
-  {
-   "id": "c10",
-   "kind": "live",
-   "vtype": "En direct",
-   "artist": "SBS Gayo Daejeon",
-   "title": "SBS Gayo Daejeon 2026 : le grand show de fin d'année 🎄",
-   "at": "2026-12-24T18:00:00+09:00",
-   "c": "#e0457b",
-   "txt": "Le grand show K-pop de Noël de SBS est prévu les 24 et 25 décembre 2026 en Corée. Diffusion et lineup à confirmer, dates et lieu à vérifier auprès de SBS 📺",
-   "url": "https://www.soompi.com/article/1882479wpp/guide-to-2026-year-end-shows-and-upcoming-awards-shows-schedules-lineups-nominees-and-more",
-   "src": "Soompi"
   },
   {
    "id": "m-live-ateez-lyon",
@@ -206,19 +194,6 @@
    "txt": "JUSTB débarque au Bataclan avec la « K-Pop Rave 2027 Europe Tour » ! 💥 Billets dès 45 €.",
    "url": "https://www.fnacspectacles.com/artist/justb/",
    "src": "Fnac Spectacles"
-  },
-  {
-   "id": "v85",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "Stray Kids",
-   "title": "Stray Kids sort « Irreplaceable » avec son MV 🎬",
-   "at": "2026-12-17T14:00:00+09:00",
-   "c": "#f87171",
-   "txt": "Le 17 décembre à 14 h (heure de Séoul), Stray Kids dévoile l'album numérique « SKZ-REPLAY 2026 Pt. 2 » (21 titres) avec le nouveau titre « Irreplaceable », coécrit par Bang Chan, Changbin et Hyunjin. Un MV sort en même temps.",
-   "url": "https://www.youtube.com/results?search_query=Stray+Kids+Irreplaceable+MV",
-   "src": "Recherche YouTube",
-   "img": "https://images.khan.co.kr/article/2026/12/17/news-p.v1.20261217.5a1464abebb24cc3958765265fdc155f_P1.jpg"
   },
   {
    "id": "a40",
@@ -507,19 +482,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/232214/1798082099-enhypen-2026-hdr.jpg"
   },
   {
-   "id": "n310",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "SBS Gayo Daejeon",
-   "title": "SBS Gayo Daejeon : le 30e show de fin d'année démarre aujourd'hui 🎄",
-   "at": "2026-12-24T08:48:00+09:00",
-   "c": "#f59e0b",
-   "txt": "Le 30e SBS Gayo Daejeon s'ouvre le 24 décembre au KINTEX d'Ilsan et se poursuit le 25 décembre. 44 artistes sont à l'affiche, dont BoA, U-KNOW, SHINee, CL, Stray Kids, IVE et TOMORROW X TOGETHER.",
-   "url": "https://global.topstarnews.net/en/articleView.html?idxno=16308323",
-   "src": "Topstar News",
-   "img": "https://cdn.topstarnews.net/news/photo/202612/16308323_2126341_4553_crop.jpg"
-  },
-  {
    "id": "n311",
    "kind": "news",
    "vtype": "Actu",
@@ -610,30 +572,56 @@
    "src": "Eventbrite · Korean London"
   },
   {
-   "id": "n317",
+   "id": "n319",
    "kind": "news",
    "vtype": "Actu",
-   "artist": "KOMCA",
-   "title": "Chansons créées avec l'IA : la KOMCA rouvre l'enregistrement, règle en vigueur le 4 janvier 🎼",
-   "at": "2026-12-22T17:54:54+09:00",
+   "artist": "Bae Jin Young · Nayoung",
+   "title": "Bae Jin Young sort « Deja Vu » en duo avec Nayoung 💫",
+   "at": "2026-12-24T09:26:00+09:00",
    "c": "#38bdf8",
-   "txt": "La KOMCA, l'association coréenne des droits d'auteur musicaux, a validé le 22 décembre de nouvelles règles : une chanson réalisée avec l'IA pourra être enregistrée uniquement pour les parties créées par des humains (paroles, composition, arrangement). Les créateurs devront indiquer quels outils d'IA ils ont utilisés et ce qu'ils ont fait eux-mêmes. Les nouvelles règles s'appliquent à partir du 4 janvier.",
-   "url": "https://view.asiae.co.kr/en/article/2026122216562850301",
-   "src": "Asia Economy",
-   "img": "https://cphoto.asiae.co.kr/listimglink/1/2026121510031746340_1797296597.jpg"
+   "txt": "Le single de pré-sortie « Deja Vu » est disponible depuis le 23 décembre à 18 h (heure de Séoul) : un duo pop minimaliste et rêveur avec Nayoung, gagnante de l'émission « Girls on Fire ». Il fait partie du projet « 26 », dont le single « 26 » arrive le 29 décembre.",
+   "url": "https://www.starnewskorea.com/en/music/2026/12/24/2026122408470350454",
+   "src": "Star News",
+   "img": "https://image.starnewskorea.com/cdn-cgi/image/trim=(bottom=0.67),width=1200,height=675,fit=cover,gravity=face,quality=high,sharpen=1,format=jpeg/21/2026/12/2026122408470350454_1.jpg"
   },
   {
-   "id": "n318",
+   "id": "v96",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "Bae Jin Young & Nayoung",
+   "title": "« Deja Vu » de Bae Jin Young et Nayoung, à regarder 🎬",
+   "at": "2026-12-23T18:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "Le duo pop « Deja Vu » est sorti le 23 décembre à 18 h (heure de Séoul), en avant-première du single « 26 » de Bae Jin Young prévu le 29 décembre.",
+   "url": "https://www.youtube.com/watch?v=pWU59MgLjII",
+   "src": "YouTube",
+   "img": "https://image.starnewskorea.com/cdn-cgi/image/trim=(bottom=0.67),width=1200,height=675,fit=cover,gravity=face,quality=high,sharpen=1,format=jpeg/21/2026/12/2026122408470350454_1.jpg"
+  },
+  {
+   "id": "n320",
    "kind": "news",
-   "vtype": "Actu",
-   "artist": "Sung Si Kyung",
-   "title": "Sung Si Kyung sort une ballade d'hiver pour la veille de Noël 🎄",
-   "at": "2026-12-23T12:20:00+09:00",
+   "vtype": "Coulisses",
+   "artist": "IVE · Wonyoung",
+   "title": "Wonyoung (IVE) : un Noël de repos, une première 🎄",
+   "at": "2026-12-24T20:49:20Z",
    "c": "#f472b6",
-   "txt": "Sung Si Kyung dévoile le 24 décembre à 18 h (heure de Séoul) « Love is closer than it appears », une ballade d'hiver composée avec le chanteur-compositeur Jukjae, annoncée par son agence le 23 décembre. Son concert de fin d'année se tiendra du 31 décembre au 3 janvier 2027 au KSPO DOME, avec les quatre dates complètes.",
-   "url": "https://www.allkpop.com/article/2026/12/sung-si-kyung-to-drop-christmas-ballad-co-composed-by-jukjae-on-christmas-eve",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221844/web_data/allkpop_1797983098_sung-si-kyung-love-closer-hdr.jpg"
+   "txt": "Lors d'un live sur Berriz le 24 décembre, Jang Wonyoung a expliqué n'avoir aucun programme le jour de Noël : « C'est la première fois que je me repose à Noël ». IVE a participé au SBS Gayo Daejeon la veille au soir, et le week-end s'étire jusqu'au 27 décembre.",
+   "url": "https://k-popit.com/articles/2026122516962",
+   "src": "K-Popit",
+   "img": "https://imagedelivery.net/l1Bzo8LRyoaogf5OFVsfnA/bc0e4e7d-3e09-418c-33e4-ba31de316900/news16x9"
+  },
+  {
+   "id": "n321",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "Stray Kids · Felix",
+   "title": "Felix (Stray Kids) se repose après un diagnostic de grippe 💛",
+   "at": "2026-12-22T14:30:45Z",
+   "c": "#facc15",
+   "txt": "JYP Entertainment indique que Felix s'est rendu à l'hôpital après une toux soudaine et des courbatures : le diagnostic est une grippe de type A. Il a manqué l'enregistrement de « The Seasons : Sung Si Kyung's Ear Candy » et se repose. L'agence promet d'annoncer tout changement de planning plus tard. Bon rétablissement, Felix !",
+   "url": "https://www.soompi.com/article/1899483wpp/stray-kids-felix-sits-out-schedule-after-being-diagnosed-with-type-a-influenza",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/22232827/Felix.jpg"
   }
  ],
  "dramas": [
