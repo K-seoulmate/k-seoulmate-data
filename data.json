@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:51:47.581Z",
+ "updated": "2026-12-25T09:51:53.974Z",
  "poll": {
   "q": "Quelle sortie de fin d'année tu mets en boucle ? 🎧",
   "o": [
@@ -248,19 +248,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/191139/1797698369_.jpg"
   },
   {
-   "id": "v90",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "ILLIT",
-   "title": "ILLIT sort « Pop (Holiday Ver.) » avec des clochettes 🔔",
-   "at": "2026-12-18T14:00:00+09:00",
-   "c": "#f472b6",
-   "txt": "ILLIT publie la version de fêtes de « Pop », un titre du mini-album BREAK EVEN, avec des clochettes ajoutées sur son rythme baile funk. Non prévu comme titre promo, il s'est imposé grâce aux vidéos courtes et figure sur les classements Shorts de YouTube dans 19 pays ou régions.",
-   "url": "https://www.youtube.com/watch?v=gg9Sn9uKlEI",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/181042/1797608562-allkpop-header-photo.jpg"
-  },
-  {
    "id": "rc-20261220",
    "kind": "news",
    "vtype": "Récap",
@@ -365,32 +352,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221743/web_data/allkpop_1797979465_bts-arirang-hdr.jpg"
   },
   {
-   "id": "n300",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "K-drama",
-   "title": "Bilan K-drama 2026 : SBS en forme, Netflix moins dominant 📺",
-   "at": "2026-12-23T09:00:00+09:00",
-   "c": "#f472b6",
-   "txt": "Le Korea Herald fait le point sur l'année des K-dramas : la domination de Netflix a un peu reculé, tandis que SBS a signé une belle année avec « My Royal Nemesis » et « Agent Kim: Reactivated ». « The Remarried Empress » (Disney+), « The Affair Was Just the Beginning » (Coupang Play) et « Perfect Crown » (MBC) ont aussi séduit à l'international.",
-   "url": "https://www.koreaherald.com/article/10977469",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/22/news-p.v1.20261222.b58194e152b3468ea3796d44aa914764_P1.png"
-  },
-  {
-   "id": "n302",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS · Jimin",
-   "title": "« Like Crazy » de Jimin dépasse 1,5 milliard d'écoutes sur Spotify 💜",
-   "at": "2026-12-23T05:40:00Z",
-   "c": "#f472b6",
-   "txt": "Le titre solo « Like Crazy » de Jimin (BTS) franchit les 1,5 milliard d'écoutes sur Spotify. C'est le deuxième morceau solo du chanteur à atteindre ce cap, après « Who ». Le cap du milliard avait été passé en avril 2024.",
-   "url": "https://www.allkpop.com/article/2026/12/bts-jimins-like-crazy-tops-15-billion-spotify-streams-his-second-song-to-do-so",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/222129/web_data/allkpop_1797992981_jimin-like-crazy-1-5-billion-spotify-hdr.jpg"
-  },
-  {
    "id": "n303",
    "kind": "news",
    "vtype": "Coulisses",
@@ -415,19 +376,6 @@
    "url": "https://www.allkpop.com/article/2026/12/tws-love-options-cover-video-passes-10-million-views-in-just-8-days",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/222200/web_data/allkpop_1797994855_tws-love-options-10-million-hdr.jpg"
-  },
-  {
-   "id": "n305",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "SHINee",
-   "title": "« Atmos » de SHINee dans les bilans de fin d'année de Billboard, Complex et NME ✨",
-   "at": "2026-12-23T05:20:00Z",
-   "c": "#34d399",
-   "txt": "Le mini-album « Atmos » de SHINee apparaît dans 5 listes de fin d'année, dont celles de Billboard, Complex et NME, et sa chanson-titre figure dans trois classements de morceaux.",
-   "url": "https://www.allkpop.com/article/2026/12/shinees-atmos-lands-on-5-year-end-best-lists-from-billboard-complex-and-nme",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/222046/web_data/allkpop_1797990419_shinee-atmos-2026-year-end-lists-hdr.jpg"
   },
   {
    "id": "a46",
@@ -482,19 +430,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/232214/1798082099-enhypen-2026-hdr.jpg"
   },
   {
-   "id": "n311",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "KISS OF LIFE",
-   "title": "KISS OF LIFE annonce 3 fan concerts au Japon en mars 2027 💋",
-   "at": "2026-12-23T04:20:00Z",
-   "c": "#f472b6",
-   "txt": "Pour leur « FANCON TOUR 'WHAT!' IN JAPAN », KISS OF LIFE jouera à Osaka (Zepp Namba, 4 mars), à Fukuoka (Zepp Fukuoka, 6 mars) et à Yokohama (KT Zepp Yokohama, 18 mars). Les billets sont annoncés entre 9 000 et 26 000 yens.",
-   "url": "https://www.allkpop.com/article/2026/12/kiss-of-life-announce-three-city-japan-fan-concert-tour-what-for-march-2027",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/222002/web_data/allkpop_1797987772_kiss-of-life-what-japan-fancon-hdr.jpg"
-  },
-  {
    "id": "v95",
    "kind": "video",
    "vtype": "MV",
@@ -532,19 +467,6 @@
    "url": "https://www.koreajoongangdaily.com/entertainment/thats-a-wrap-ateez-triples-its-listeners-bts-and-big-bang-race-to-no-1-in-melons-yearend-review/13038997",
    "src": "Korea JoongAng Daily",
    "img": "https://image.koreajoongangdaily.com/13039034.jpg?imageId=13039034&x=0&y=26.11&cropw=100&croph=47.78&panox=0&panoy=26.11&panow=100&panoh=47.78&width=1200&height=683"
-  },
-  {
-   "id": "n315",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Stray Kids",
-   "title": "Stray Kids : le concert de Séoul du 2 janvier en direct dans le monde entier 🎥",
-   "at": "2026-12-23T05:17:23Z",
-   "c": "#fbbf24",
-   "txt": "Mnet Plus diffusera en direct le concert de Stray Kids du 2 janvier 2027 au Gocheok Sky Dome, dans le cadre de la tournée « Run It », pour les fans hors de Corée. Pass « live » seul ou « live + replay » (revoir jusqu'au 20 février 2027), avec sous-titres en anglais, japonais et chinois.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/mnet-plus-to-exclusively-stream-stray-kids-special-seoul-concert-live-for-fans-worldwide-jan-2/13037135",
-   "src": "Korea JoongAng Daily",
-   "img": "https://image.koreajoongangdaily.com/13037142.jpg?imageId=13037142&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
   },
   {
    "id": "n316",
@@ -611,17 +533,56 @@
    "img": "https://imagedelivery.net/l1Bzo8LRyoaogf5OFVsfnA/bc0e4e7d-3e09-418c-33e4-ba31de316900/news16x9"
   },
   {
-   "id": "n321",
+   "id": "v97",
+   "kind": "video",
+   "vtype": "MV",
+   "artist": "Hoshi (SEVENTEEN)",
+   "title": "Hoshi (SEVENTEEN) offre un MV de Noël pour « TTEOKBOKKI » 🌶️",
+   "at": "2026-12-25T18:00:00+09:00",
+   "c": "#f97316",
+   "txt": "Surprise du 25 décembre : Hoshi de SEVENTEEN dévoile « TTEOKBOKKI » et son MV. Le titre utilise le tteokbokki, plat sucré-épicé coréen, comme image du moment où l'on tombe peu à peu amoureux. Selon l'agence PLEDIS, il l'a enregistré en août de l'an dernier et a co-écrit et co-composé la chanson avant de la partager avec les fans.",
+   "url": "https://www.youtube.com/watch?v=GxnKvB1MRms",
+   "src": "YouTube",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/25182412/hoshi-tteokbokki.jpg"
+  },
+  {
+   "id": "n330",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "SBS Gayo Daejeon",
+   "title": "SBS Gayo Daejeon, jour 2 : les stars en tapis rouge de Noël 🎄",
+   "at": "2026-12-25T08:51:17Z",
+   "c": "#ec4899",
+   "txt": "Le 25 décembre au KINTEX d'Ilsan, la 2e soirée du SBS Gayo Daejeon 2026 a démarré avec les looks des artistes sur le tapis rouge. Shinyu (TWS), Jisoo (BLACKPINK) et Woonhak (BOYNEXTDOOR) animent la soirée, avec notamment Stray Kids, ATEEZ et ITZY parmi les artistes présents.",
+   "url": "https://www.soompi.com/article/1900423wpp/stars-celebrate-christmas-on-the-red-carpet-at-2026-sbs-gayo-daejeon-day-2",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/25175105/2026-SBS-Gayo-Daejeon-2-01.jpg"
+  },
+  {
+   "id": "n331",
    "kind": "news",
    "vtype": "Coulisses",
-   "artist": "Stray Kids · Felix",
-   "title": "Felix (Stray Kids) se repose après un diagnostic de grippe 💛",
-   "at": "2026-12-22T14:30:45Z",
-   "c": "#facc15",
-   "txt": "JYP Entertainment indique que Felix s'est rendu à l'hôpital après une toux soudaine et des courbatures : le diagnostic est une grippe de type A. Il a manqué l'enregistrement de « The Seasons : Sung Si Kyung's Ear Candy » et se repose. L'agence promet d'annoncer tout changement de planning plus tard. Bon rétablissement, Felix !",
-   "url": "https://www.soompi.com/article/1899483wpp/stray-kids-felix-sits-out-schedule-after-being-diagnosed-with-type-a-influenza",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/22232827/Felix.jpg"
+   "artist": "Classements de Noël",
+   "title": "Noël en Corée : les vieux tubes dominent les classements 🎅",
+   "at": "2026-12-25T16:08:04+09:00",
+   "c": "#22c55e",
+   "txt": "Sur le Top 200 de Genie Music le 25 décembre à 15 h, aucun des 48 titres de Noël n'est sorti cette année. Mariah Carey est n°2 avec « All I Want for Christmas Is You », et « The First Snow » d'EXO est n°11, premier titre coréen. « Merry Christmas in Advance » d'IU est n°17.",
+   "url": "https://www.koreaherald.com/article/10980379",
+   "src": "The Korea Herald",
+   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/25/news-p.v1.20261225.279f7dc784f74d69ab085d2d546b0d27_P1.png"
+  },
+  {
+   "id": "n332",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Brown Eyed Girls",
+   "title": "Brown Eyed Girls ressortent « Abracadabra » en version 2026 💃",
+   "at": "2026-12-23T18:20:00+09:00",
+   "c": "#a855f7",
+   "txt": "17 ans après, Brown Eyed Girls annoncent « Abracadabra 2026 » avec un teaser publié le 23 décembre. On y voit Gain, Narsha et leurs looks d'origine. La version complète est annoncée en première sur YouTube le 25 décembre, avec la chorégraphe d'origine Bae Yoon-jung au casting.",
+   "url": "https://sports.khan.co.kr/en/article/202612231820007/",
+   "src": "Sports Kyunghyang",
+   "img": "https://images.khan.co.kr/article/2026/12/23/news-p.v1.20261223.13b80fa14e004877a730b19c89500e53_P1.png"
   }
  ],
  "dramas": [
