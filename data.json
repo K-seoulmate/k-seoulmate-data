@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:51:53.974Z",
+ "updated": "2026-12-25T16:46:09.157Z",
  "poll": {
   "q": "Quelle sortie de fin d'année tu mets en boucle ? 🎧",
   "o": [
@@ -583,6 +583,32 @@
    "url": "https://sports.khan.co.kr/en/article/202612231820007/",
    "src": "Sports Kyunghyang",
    "img": "https://images.khan.co.kr/article/2026/12/23/news-p.v1.20261223.13b80fa14e004877a730b19c89500e53_P1.png"
+  },
+  {
+   "id": "n340",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "CRAVITY",
+   "title": "CRAVITY : les 9 membres prolongent leur contrat avec STARSHIP 💎",
+   "at": "2026-12-25T15:28:34Z",
+   "c": "#38bdf8",
+   "txt": "Cadeau de Noël pour les LUVITY : lors de leur fan party « Wish Upon A Star » du 25 décembre, les neuf membres de CRAVITY ont annoncé avoir renouvelé leur contrat avec STARSHIP Entertainment. L’agence explique avoir eu des discussions détaillées avec le groupe sur son avenir, et les membres ont choisi de continuer à grandir ensemble. STARSHIP promet de soutenir le groupe tout en laissant chacun briller dans ses talents individuels.",
+   "url": "https://www.soompi.com/article/1900499wpp/all-9-cravity-members-renew-contracts-with-starship-entertainment",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/26002913/cravity.jpeg"
+  },
+  {
+   "id": "n341",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "CORTIS",
+   "title": "CORTIS : Seonghyeon se ménage, il chantera sans chorégraphie au SBS Gayo Daejeon 🎤",
+   "at": "2026-12-22T07:25:44Z",
+   "c": "#f472b6",
+   "txt": "BIGHIT MUSIC a indiqué que Seonghyeon s’est blessé au genou en répétant une chorégraphie : un examen à l’hôpital a révélé une légère atteinte des ligaments près du genou gauche. Les médecins lui conseillent d’éviter les efforts intenses pendant un moment, donc l’agence adapte son planning en plaçant sa santé en priorité. Il se produira sans chorégraphie au SBS Gayo Daejeon du 25 décembre, et ses autres apparitions de fin d’année pourraient être modifiées. Bon rétablissement à lui ! 💙",
+   "url": "https://www.soompi.com/article/1899373wpp/cortis-seonghyeon-injures-knee-to-adjust-participation-in-year-end-activities",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/22162300/seonghyeon-cortis.jpeg"
   }
  ],
  "dramas": [
