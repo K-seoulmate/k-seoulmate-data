@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:41:27.694Z",
+ "updated": "2026-12-26T16:46:51.455Z",
  "poll": {
   "q": "Ton réveillon K-pop idéal pour passer en 2027 ? 🎆",
   "o": [
@@ -674,6 +674,45 @@
    "url": "https://www.allkpop.com/article/2026/12/kiiikiii-delivers-festive-medley-at-2026-sbs-gayo-daejeon",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/251824/1798241064-146c616c-43ba-41fc-95c7-e79cdf9047ea.jpeg"
+  },
+  {
+   "id": "n370",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "CORTIS",
+   "title": "CORTIS décroche sa 13e victoire en émission musicale avec « REDRED » 🏆",
+   "at": "2026-12-25T23:45:00Z",
+   "c": "#f472b6",
+   "txt": "CORTIS remporte une 13e victoire dans une émission musicale grâce à « REDRED », n°1 du K-Chart pour la 4e semaine de décembre. Le groupe était aussi sur scène au SBS Gayo Daejeon le 25 décembre, avec une reprise de Rain (2002) aux couleurs de Noël. Son EP « GREENGREEN » est n°177 au Billboard 200 (édition du 26 décembre), sa 22e semaine dans le classement.",
+   "url": "https://sports.khan.co.kr/en/article/202612260845007/",
+   "src": "Sports Kyunghyang",
+   "img": "https://images.khan.co.kr/article/2026/12/26/news-p.v1.20261226.0d1f974f93724379a797e2de1c645d38_P1.jpg"
+  },
+  {
+   "id": "n371",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "K-pop · Industrie",
+   "title": "Quand une chanson IA bat des stars : le bilan musical 2026 en Corée 🎧",
+   "at": "2026-12-25T00:00:00+09:00",
+   "c": "#60a5fa",
+   "txt": "Selon The Korea Times, « The Adult I Dreamed of », chanson générée par IA du duo Meomuru, a pris la 1re place de « Inkigayo » (SBS) le 29 novembre, devant des titres de TOMORROW X TOGETHER et ILLIT : une première pour une chanson IA sur une chaîne hertzienne. RESCENE, d'une petite agence, est l'artiste le plus vu de l'année sur le classement YouTube coréen hebdomadaire (277,04 millions de vues cumulées).",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261225/ai-hits-underdogs-challenge-koreas-music-industry-playbook",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/25/b33caf7f-b827-4220-bd87-4b3046ab29ea.jpg"
+  },
+  {
+   "id": "n372",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "LAVIN",
+   "title": "LAVIN sort « Holiday », un single d'hiver tout en douceur ❄️",
+   "at": "2026-12-26T12:00:00+09:00",
+   "c": "#38bdf8",
+   "txt": "LAVIN publie aujourd'hui à midi (heure de Séoul) son single numérique « Holiday » sur les plateformes musicales, après deux séries de photos de concept dévoilées les 23 et 25 décembre.",
+   "url": "https://sports.khan.co.kr/en/article/202612211835007/",
+   "src": "Sports Kyunghyang",
+   "img": "https://images.khan.co.kr/article/2026/12/21/news-p.v1.20261221.a59d9380f262450585a6681cc2d0d39f_P1.jpg"
   }
  ],
  "dramas": [
