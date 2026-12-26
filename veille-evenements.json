@@ -339,48 +339,34 @@
    "cle": "https://75.agendaculturel.fr/concert/concert-les-chasseresses-de-la-k-pop.html|Les Chasseresses de la K-POP – Théâtre de la Tour Eiffel|2027-01-30",
    "statut": "propose",
    "vu": "2026-12-24"
+  },
+  {
+   "cle": "https://www.geeklife.fr/lemans/concours-kpop/|K-Life · concours de danse K-pop au Mans (Geek Life)|2027-01-16",
+   "statut": "propose",
+   "vu": "2026-12-26"
+  },
+  {
+   "cle": "https://www.geeklife.fr/rouen/concours-kpop/|K-Life · concours de danse K-pop à Rouen (Geek Life)|2027-02-13",
+   "statut": "propose",
+   "vu": "2026-12-26"
+  },
+  {
+   "cle": "https://www.geeklife.fr/brest/concours-kpop/|K-Life · concours de danse K-pop à Brest (Geek Life)|2027-03-20",
+   "statut": "propose",
+   "vu": "2026-12-26"
+  },
+  {
+   "cle": "https://www.festivalkoreazur.wixsite.com/festivalkoreazur|Festival KoreAzur 2027 Aix-en-Provence (dates non fixées)|2027",
+   "statut": "refuse",
+   "vu": "2026-12-26"
+  },
+  {
+   "cle": "https://www.jds.fr/marseille/foires-et-salons/foires/japan-expo-sud-marseille-170837_A|Japan Expo Sud Marseille 2027 (dates et K-pop non confirmés)|2027-02",
+   "statut": "refuse",
+   "vu": "2026-12-26"
   }
  ],
  "candidats": [
-  {
-   "id": "v-20261210-1",
-   "city": "Paris",
-   "by": "Centre Paris Anim' Oudiné",
-   "title": "Cours de danse K-pop au Centre Paris Anim' Oudiné",
-   "type": "cours",
-   "date": "2026-12-16",
-   "time": "18:30",
-   "venue": "Centre Paris Anim' Eugène Oudiné, 5 rue Eugène Oudiné, Paris 13e",
-   "price": "Selon quotient familial",
-   "desc": "Envie d'apprendre les chorés de tes groupes préférés ? Chaque mercredi (18h30-20h pour les 15 ans et plus, 17h-18h30 pour les 11-14 ans), un cours K-pop ouvert aux débutants comme aux initiés pour bosser rythme, mémoire et énergie. Séances jusqu'au 14 juin 2027, hors vacances scolaires.",
-   "url": "https://www.paris.fr/activites/k-pop-123396"
-  },
-  {
-   "id": "v-20261211-1",
-   "city": "Paris",
-   "by": "Non précisé (spectacle K-Pop Sensations, Zénith de Paris)",
-   "title": "K-Pop Sensations au Zénith de Paris La Villette",
-   "type": "live",
-   "date": "2027-03-14",
-   "time": "17:00",
-   "venue": "Zénith de Paris – La Villette, Paris 19e",
-   "price": "dès 59 €",
-   "desc": "Un show K-pop 100 % immersif : chanteurs, danseurs, chorés millimétrées, écrans LED et lumières, avec des hits de BTS, BLACKPINK et des groupes de la nouvelle génération. Parfait pour chanter à fond entre fans !",
-   "url": "https://75.agendaculturel.fr/concert/k-pop-sensations.html"
-  },
-  {
-   "id": "v-20261211-2",
-   "city": "Lille",
-   "by": "Les Rideaux du Fort",
-   "title": "K-Pop Superstars au Zénith d'Amiens",
-   "type": "live",
-   "date": "2027-03-21",
-   "time": "18:00",
-   "venue": "Zénith Amiens Métropole, Amiens",
-   "price": "35 € à 59 €",
-   "desc": "Un show K-pop avec chants et chorégraphies sur les plus gros tubes de la scène coréenne, à Amiens, pour les fans des Hauts-de-France qui veulent vivre l'ambiance d'un concert.",
-   "url": "https://www.jds.fr/artistes/k-pop-superstars-32505_N"
-  },
   {
    "id": "v-20261212-1",
    "city": "Bordeaux",
@@ -508,6 +494,45 @@
    "price": "dès 25 €",
    "desc": "Une heure de reprises K-pop façon KPop Demon Hunters : trio vocal, danse, jeux de lumière et piano live. Spectacle familial dès 3 ans, parfait pour y aller avec les petits frères et sœurs ! Deuxième séance le dimanche 31 janvier à 15h. Non affilié au film ni à Netflix.",
    "url": "https://75.agendaculturel.fr/concert/concert-les-chasseresses-de-la-k-pop.html"
+  },
+  {
+   "id": "v-20261226-1",
+   "city": "Nantes",
+   "by": "JCK Production (Geek Life)",
+   "title": "K-Life · concours de danse K-pop – étape Le Mans (Geek Life)",
+   "type": "dance",
+   "date": "2027-01-16",
+   "time": "14:00",
+   "venue": "Centre des Expositions, 1 avenue du Parc des Expositions, Le Mans",
+   "price": "Entrée salon : non précisé",
+   "desc": "Ton crew rêve de grande scène ? Le Mans accueille une étape du concours K-Life pendant le festival Geek Life : groupes de 2 à 7 danseurs, jury de pros, 500 € à gagner et ticket pour la finale nationale à Caen. Passages dès 14h, résultats à 16h. Inscriptions gratuites jusqu'au 9 janvier, sur dossier avec vidéo. Et si tu viens juste kiffer, c'est le spectacle !",
+   "url": "https://www.geeklife.fr/lemans/concours-kpop/"
+  },
+  {
+   "id": "v-20261226-2",
+   "city": "Rouen",
+   "by": "JCK Production (Geek Life)",
+   "title": "K-Life · concours de danse K-pop – étape Rouen (Geek Life)",
+   "type": "dance",
+   "date": "2027-02-13",
+   "time": "14:00",
+   "venue": "Parc Expo Rouen Normandie, 46 avenue des Canadiens, Le Grand-Quevilly",
+   "price": "Entrée salon : non précisé",
+   "desc": "Le concours de danse K-pop K-Life pose ses enceintes sur la grande scène de Geek Life Rouen ! Groupes de 2 à 7 danseurs, jury de pros (technique, tenues, présence scénique), 500 € pour le podium et une place en finale nationale à Caen. Passages dès 14h, résultats à 16h. Inscriptions gratuites jusqu'au 6 février.",
+   "url": "https://www.geeklife.fr/rouen/concours-kpop/"
+  },
+  {
+   "id": "v-20261226-3",
+   "city": "Rennes",
+   "by": "JCK Production (Geek Life)",
+   "title": "K-Life · concours de danse K-pop – étape Brest (Geek Life)",
+   "type": "dance",
+   "date": "2027-03-20",
+   "time": "14:00",
+   "venue": "Brest Expo, Parc des Expositions de Penfeld, Guilers (près de Brest)",
+   "price": "Entrée salon dès 14 €",
+   "desc": "Bretagne, à vos chorés ! Le concours K-Life fait étape à Brest pendant Geek Life : groupes de 2 à 7 danseurs, jury de pros, 500 € pour le podium et ticket pour la finale nationale à Caen. Passages dès 14h, résultats à 16h. Inscriptions gratuites jusqu'au 13 mars.",
+   "url": "https://www.geeklife.fr/brest/concours-kpop/"
   }
  ]
 }
