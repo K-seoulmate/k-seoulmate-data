@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:46:48.880Z",
+ "updated": "2026-12-26T09:41:27.694Z",
  "poll": {
   "q": "Ton réveillon K-pop idéal pour passer en 2027 ? 🎆",
   "o": [
@@ -635,6 +635,45 @@
    "txt": "tripleS a sorti le single digital « Lit Pop » le 25 décembre à 14 h (heure de Séoul). Un cadeau de Noël à écouter et à regarder sur la chaîne officielle.",
    "url": "https://www.youtube.com/watch?v=twH-miruUPY",
    "src": "YouTube"
+  },
+  {
+   "id": "n360",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Jisoo (BLACKPINK)",
+   "title": "Jisoo annonce « blur », son premier album studio, pour le 2 avril 2027 🖤",
+   "at": "2026-12-25T09:40:00+09:00",
+   "c": "#f472b6",
+   "txt": "La veille de Noël, Jisoo a dévoilé le titre et la date de son premier album studio complet : « blur » sortira le 2 avril 2027. Une première image teaser accompagne l'annonce, et les fans ont maintenant trois mois pour deviner la suite. 💿",
+   "url": "https://www.soompi.com/article/1900321wpp/blackpinks-jisoo-drops-teaser-for-first-studio-album-blur",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/25094050/Jisoo.jpeg"
+  },
+  {
+   "id": "n361",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BABYMONSTER",
+   "title": "BABYMONSTER enflamme le Gayo Daejeon avec « CHOOM » et « SUGAR HONEY ICE TEA » 🔥",
+   "at": "2026-12-26T07:47:00Z",
+   "c": "#fb7185",
+   "txt": "Au 30e SBS Gayo Daejeon, organisé le 25 décembre au KINTEX d'Ilsan, BABYMONSTER a enchaîné « CHOOM », plus intense, puis « SUGAR HONEY ICE TEA », plus joyeux et détendu. Selon OSEN, la vidéo live du groupe a dépassé 1,48 million de vues en 12 heures. 🎤",
+   "url": "https://www.allkpop.com/article/2026/12/babymonster-showcases-choom-and-sugar-honey-ice-tea-at-sbs-gayo-daejeon",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/260247/1798271244-screenshot-2026-12-26-at-4.png"
+  },
+  {
+   "id": "n362",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "KiiiKiii",
+   "title": "KiiiKiii : un medley de Noël très applaudi au Gayo Daejeon ❄️",
+   "at": "2026-12-25T23:24:00Z",
+   "c": "#38bdf8",
+   "txt": "Pour le 30e anniversaire du SBS Gayo Daejeon, qui se tenait pour la première fois sur deux jours, KiiiKiii a présenté un medley festif mêlant passages dansés et instrumentaux. Sur le tapis rouge, les membres portaient des tenues blanches coordonnées, et des fans ont salué la chorégraphie et les voix. ✨",
+   "url": "https://www.allkpop.com/article/2026/12/kiiikiii-delivers-festive-medley-at-2026-sbs-gayo-daejeon",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/251824/1798241064-146c616c-43ba-41fc-95c7-e79cdf9047ea.jpeg"
   }
  ],
  "dramas": [
