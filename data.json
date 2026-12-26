@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25T16:46:09.157Z",
+ "updated": "2026-12-26T04:46:48.880Z",
  "poll": {
-  "q": "Quelle sortie de fin d'année tu mets en boucle ? 🎧",
+  "q": "Ton réveillon K-pop idéal pour passer en 2027 ? 🎆",
   "o": [
-   "Bae Jin Young & Nayoung · Deja Vu 💫",
-   "MOON BYUL · Our Winter ❄️",
-   "ALL(H)OURS · White Christmas 🎄",
-   "ILLIT · Pop (Holiday Ver.) 🔔"
+   "Les shows TV de fin d'année 📺",
+   "Une soirée karaoké K-pop 🎤",
+   "Apprendre une chorégraphie 💃",
+   "Un marathon de K-dramas 🍿"
   ]
  },
  "events": [
@@ -148,18 +148,6 @@
    "src": "Sortiraparis"
   },
   {
-   "id": "m-live-newbeat-paris",
-   "kind": "live",
-   "vtype": "Concert",
-   "artist": "NEWBEAT",
-   "title": "Paris, 15 décembre 2026",
-   "at": "2026-12-15T19:30:00+01:00",
-   "c": "#3a3a5e",
-   "txt": "NEWBEAT débarque au Café de la Danse avec BREAK THE SOUND ! 🎶 Concert à 19h30.",
-   "url": "https://shotgun.live/events/newbeat-break-the-sound-paris",
-   "src": "Shotgun"
-  },
-  {
    "id": "m-live-evnne-paris",
    "kind": "live",
    "vtype": "Concert",
@@ -233,19 +221,6 @@
    "url": "https://soompi.com/article/1898058wpp/bae-jin-young-announces-1st-ever-solo-comeback-with-teaser-for-26",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/17125528/Bae-Jin-Young.jpg"
-  },
-  {
-   "id": "v89",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "Wonho",
-   "title": "Wonho dévoile le MV de « Blinded By Yellow » 🍊",
-   "at": "2026-12-19T16:39:00+00:00",
-   "c": "#fbbf24",
-   "txt": "Après la sortie du single anglophone le 18 décembre, Wonho publie son MV officiel : un titre nostalgique aux couleurs de l'hiver, avec des clémentines et des polaroïds, qui parle de souvenirs et d'un doux regret du passé.",
-   "url": "https://www.youtube.com/watch?v=jit2UPG844Y",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/191139/1797698369_.jpg"
   },
   {
    "id": "rc-20261220",
@@ -609,6 +584,57 @@
    "url": "https://www.soompi.com/article/1899373wpp/cortis-seonghyeon-injures-knee-to-adjust-participation-in-year-end-activities",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/22162300/seonghyeon-cortis.jpeg"
+  },
+  {
+   "id": "n350",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "Stray Kids",
+   "title": "Stray Kids au Gayo Daejeon à huit : Bang Chan reprend la partie de Felix 💙",
+   "at": "2026-12-26T01:31:00Z",
+   "c": "#f472b6",
+   "txt": "Felix étant absent, Stray Kids est monté sur la scène du SBS Gayo Daejeon (30e édition) à huit membres. Le groupe a interprété quatre titres : « This & That », « Double Knot », « RUN IT » et « Winter Falls », et Bang Chan a repris le rap de Felix dans « RUN IT ». JYP Entertainment avait indiqué que Felix, atteint de la grippe A, se repose et se soigne. Bon rétablissement à lui ! 🫶",
+   "url": "https://www.allkpop.com/article/2026/12/stray-kids-deliver-four-song-performance-at-2026-sbs-gayo-daejeon-without-felix",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/251826/1798241195-aae2a128-2658-49bc-8f26-906a63ca1e21.jpeg"
+  },
+  {
+   "id": "n351",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Seola (WJSN)",
+   "title": "Seola (WJSN) sort « Blind Spot », un album solo tout en douceur 🕊️",
+   "at": "2026-12-26T04:30:00Z",
+   "c": "#38bdf8",
+   "txt": "L'album solo « Blind Spot » de Seola sort ce 26 décembre à 18 h (heure de Séoul) sur les plateformes de streaming. Il revient sur des émotions et des souvenirs qu'on oublie souvent, et se veut un message de réconfort. Elle retrouvera ses fans pour un fan meeting à Séoul le 27 décembre.",
+   "url": "https://www.allkpop.com/article/2026/12/wjsns-seola-to-release-solo-album-blind-spot-filled-with-warm-messages-of-comfort",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/252044/1798249463-8fb3c21b-881c-4faa-9900-f77f0d6a8d7a.jpeg"
+  },
+  {
+   "id": "n352",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "SBS Gayo Daejeon",
+   "title": "Gayo Daejeon jour 2 : CORTIS, ATEEZ, SHINee et les autres sur scène 🎄",
+   "at": "2026-12-25T12:55:24Z",
+   "c": "#fb7185",
+   "txt": "Soompi publie les performances de la deuxième soirée du SBS Gayo Daejeon 2026, présentée par Jisoo, Shinyu et Woonhak. Au programme : CORTIS, BABYMONSTER, TREASURE, ZEROBASEONE, BOYNEXTDOOR, Stray Kids, ATEEZ, ITZY, MEOVV, T-ARA ou encore SHINee. De quoi rattraper le show en replay !",
+   "url": "https://www.soompi.com/article/1900481wpp/watch-performances-from-2026-sbs-gayo-daejeon-day-2",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/25215344/2026-sbs-gayo-daejeon-day-6-perf.jpg"
+  },
+  {
+   "id": "v98",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "tripleS",
+   "title": "tripleS dévoile « Lit Pop » 🪩",
+   "at": "2026-12-25T14:00:00+09:00",
+   "c": "#f97316",
+   "txt": "tripleS a sorti le single digital « Lit Pop » le 25 décembre à 14 h (heure de Séoul). Un cadeau de Noël à écouter et à regarder sur la chaîne officielle.",
+   "url": "https://www.youtube.com/watch?v=twH-miruUPY",
+   "src": "YouTube"
   }
  ],
  "dramas": [
@@ -762,7 +788,7 @@
    "id": "d28",
    "title": "Family Matters 2",
    "pf": "Viki",
-   "st": "new",
+   "st": "airing",
    "at": "2026-12-18T20:00:00+09:00",
    "sched": "Nouveaux épisodes le vendredi",
    "cast": "Bae Doona, Park Byung Eun, Baek Yoon Sik, Lomon, Lee Su Hyun",
@@ -774,7 +800,7 @@
    "id": "d29",
    "title": "On Your Ground",
    "pf": "Viki",
-   "st": "soon",
+   "st": "new",
    "at": "2026-12-25T21:50:00+09:00",
    "sched": "Début le 25 déc. · vendredis et samedis",
    "cast": "Han Hyo-joo, Gong Myoung, Sung Joon, Kim Shin-rock",
