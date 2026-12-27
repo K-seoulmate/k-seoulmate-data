@@ -364,33 +364,24 @@
    "cle": "https://www.jds.fr/marseille/foires-et-salons/foires/japan-expo-sud-marseille-170837_A|Japan Expo Sud Marseille 2027 (dates et K-pop non confirmés)|2027-02",
    "statut": "refuse",
    "vu": "2026-12-26"
+  },
+  {
+   "cle": "https://www.eventbrite.fr/e/festival-terres-dasie-2027-edition-coree-entree-gratuite-tickets-2005628195924|Festival Terres d'Asie 2027 – Édition Corée (Saint-Brice-sous-Forêt)|2027-02-13",
+   "statut": "propose",
+   "vu": "2026-12-27"
+  },
+  {
+   "cle": "https://www.nice.fr/agenda/k-pop-mudae/|K-Pop Mudae Nice (passé, 14/11/2026)|2026-11-14",
+   "statut": "refuse",
+   "vu": "2026-12-27"
+  },
+  {
+   "cle": "https://www.lillegrandpalais.com/evenement/festival-123-seollal/|123 Seollal Lille (page = édition 2025, 2027 non confirmé)|2027-01",
+   "statut": "refuse",
+   "vu": "2026-12-27"
   }
  ],
  "candidats": [
-  {
-   "id": "v-20261212-1",
-   "city": "Bordeaux",
-   "by": "Mairie de Cenon / Office Culturel et d'Animation de Cenon",
-   "title": "Stage de danse K-pop – Mois de la danse 2027 (Cenon)",
-   "type": "cours",
-   "date": "2027-01-16",
-   "time": "14:00",
-   "venue": "Studio de danse Annie Cazou, complexe sportif de la Morlette, Cenon",
-   "price": "20–22 € (ateliers K-pop)",
-   "desc": "Un week-end pour apprendre des chorés K-pop en vrai studio, avec aussi des initiations shuffle et house le dimanche (gratuites). Ateliers dès 7 ans, ados et adultes : inscris-toi sur HelloAsso avec tes potes !",
-   "url": "https://www.cenon.fr/a-la-une/agenda/stage-de-urban-dance-kpop-house-shuflfe-mois-de-la-danse-2027"
-  },
-  {
-   "id": "v-20261212-2",
-   "city": "Lyon",
-   "by": "KQ Entertainment (d'après la presse)",
-   "title": "ATEEZ – World Tour 2027 « ZERO TO ALL » à la LDLC Arena",
-   "type": "live",
-   "date": "2027-04-04",
-   "venue": "LDLC Arena, Décines-Charpieu (Lyon)",
-   "desc": "ATEEZ revient en France avec sa tournée mondiale ZERO TO ALL : date unique à Lyon le dimanche 4 avril 2027. La vente générale a ouvert le 11 décembre, à toi de jouer pour les ATINY !",
-   "url": "https://www.visiterlyon.com/sortir/l-agenda/musique-concerts/ateez"
-  },
   {
    "id": "v-20261215-1",
    "city": "Paris",
@@ -533,6 +524,19 @@
    "price": "Entrée salon dès 14 €",
    "desc": "Bretagne, à vos chorés ! Le concours K-Life fait étape à Brest pendant Geek Life : groupes de 2 à 7 danseurs, jury de pros, 500 € pour le podium et ticket pour la finale nationale à Caen. Passages dès 14h, résultats à 16h. Inscriptions gratuites jusqu'au 13 mars.",
    "url": "https://www.geeklife.fr/brest/concours-kpop/"
+  },
+  {
+   "id": "v-20261227-1",
+   "city": "Paris",
+   "by": "Blender Magazine",
+   "title": "Festival Terres d'Asie 2027 · Édition Corée",
+   "type": "conv",
+   "date": "2027-02-13",
+   "time": "12:00",
+   "venue": "Gymnase Intercommunal Lionel Terray, Saint-Brice-sous-Forêt (95)",
+   "price": "Gratuit (réservation obligatoire)",
+   "desc": "Un week-end (13 et 14 février) 100 % Corée et K-pop : showcases d'artistes et dédicaces, random dance, quiz K-pop, scène dance cover, DJ sets, stands de créateurs et street food asiatique. Entrée gratuite, mais pense à réserver ton billet sur Eventbrite !",
+   "url": "https://www.eventbrite.fr/e/festival-terres-dasie-2027-edition-coree-entree-gratuite-tickets-2005628195924"
   }
  ]
 }
