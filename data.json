@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:42:15.052Z",
+ "updated": "2026-12-27T09:41:48.358Z",
  "poll": {
   "q": "Quelle scène de Noël t’a le plus marqué(e) au Gayo Daejeon ? 🎄",
   "o": [
@@ -353,19 +353,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/23060342/UNB.jpg"
   },
   {
-   "id": "n309",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ENHYPEN",
-   "title": "ENHYPEN clôture 2026 avec un premier n°1 au Billboard 200 🎉",
-   "at": "2026-12-24T04:00:00Z",
-   "c": "#fb7185",
-   "txt": "« THE SIN : BLISS » débute à la première place du Billboard 200, une première pour ENHYPEN. Leurs deux mini-albums de l'année ont dépassé les 2 millions d'exemplaires chacun, et la tournée « BLOOD SAGA » a grandi jusqu'à 38 concerts dans 23 villes, la plus grande de leur carrière.",
-   "url": "https://www.allkpop.com/article/2026/12/enhypen-wrap-up-2026-with-a-billboard-200-no-1-and-their-biggest-tour-yet",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/232214/1798082099-enhypen-2026-hdr.jpg"
-  },
-  {
    "id": "v95",
    "kind": "video",
    "vtype": "MV",
@@ -377,32 +364,6 @@
    "url": "https://www.youtube.com/results?search_query=ALL(H)OURS+White+Christmas+Street+MV",
    "src": "Recherche YouTube",
    "img": "https://images.khan.co.kr/article/2026/12/24/news-p.v1.20261224.2e2e9a96e2ef4d6eaa22623b9d5d25f5_P1.jpg"
-  },
-  {
-   "id": "n313",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "IVE",
-   "title": "IVE jouera au MUFG Stadium de Tokyo les 3 et 4 juillet 2027 🏟️",
-   "at": "2026-12-24T02:20:08Z",
-   "c": "#f472b6",
-   "txt": "IVE donnera deux concerts au MUFG Stadium (Stade national) de Tokyo, qui peut accueillir environ 67 000 personnes. Selon son agence Starship, c'est le groupe étranger le plus rapide à y parvenir après ses débuts : cinq ans et sept mois après décembre 2021.",
-   "url": "https://www.koreajoongangdaily.com/entertainment/ive-to-perform-in-japans-mufg-stadium-in-july-next-year/13038980",
-   "src": "Korea JoongAng Daily",
-   "img": "https://image.koreajoongangdaily.com/12556517.jpg?imageId=12556517&x=0&y=0.83&cropw=100&croph=71.67&panox=0&panoy=0.83&panow=100&panoh=71.67&width=1200&height=683"
-  },
-  {
-   "id": "n316",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Stray Kids",
-   "title": "Stray Kids chantera sur CNN pour le passage à 2027 🎆",
-   "at": "2026-12-23T22:15:00Z",
-   "c": "#34d399",
-   "txt": "Stray Kids se produira dans l'émission « New Year's Eve Live: Around the World » de CNN, diffusée le 31 décembre à 7 h (heure de Corée). Le groupe enchaîne ensuite avec ses concerts au Gocheok Sky Dome les 1er et 2 janvier 2027, et Lee Know sort son album solo « KNOW » le 19 janvier.",
-   "url": "https://sports.khan.co.kr/en/article/202612240715007/",
-   "src": "Sports Kyunghyang",
-   "img": "https://images.khan.co.kr/article/2026/12/24/news-p.v1.20261224.d1bb55858739483d8e6866cb110c0869_P1.png"
   },
   {
    "id": "m-live-oceanfromtheblue-paris",
@@ -443,19 +404,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/25182412/hoshi-tteokbokki.jpg"
   },
   {
-   "id": "n330",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "SBS Gayo Daejeon",
-   "title": "SBS Gayo Daejeon, jour 2 : les stars en tapis rouge de Noël 🎄",
-   "at": "2026-12-25T08:51:17Z",
-   "c": "#ec4899",
-   "txt": "Le 25 décembre au KINTEX d'Ilsan, la 2e soirée du SBS Gayo Daejeon 2026 a démarré avec les looks des artistes sur le tapis rouge. Shinyu (TWS), Jisoo (BLACKPINK) et Woonhak (BOYNEXTDOOR) animent la soirée, avec notamment Stray Kids, ATEEZ et ITZY parmi les artistes présents.",
-   "url": "https://www.soompi.com/article/1900423wpp/stars-celebrate-christmas-on-the-red-carpet-at-2026-sbs-gayo-daejeon-day-2",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/25175105/2026-SBS-Gayo-Daejeon-2-01.jpg"
-  },
-  {
    "id": "n331",
    "kind": "news",
    "vtype": "Coulisses",
@@ -467,19 +415,6 @@
    "url": "https://www.koreaherald.com/article/10980379",
    "src": "The Korea Herald",
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/25/news-p.v1.20261225.279f7dc784f74d69ab085d2d546b0d27_P1.png"
-  },
-  {
-   "id": "n340",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "CRAVITY",
-   "title": "CRAVITY : les 9 membres prolongent leur contrat avec STARSHIP 💎",
-   "at": "2026-12-25T15:28:34Z",
-   "c": "#38bdf8",
-   "txt": "Cadeau de Noël pour les LUVITY : lors de leur fan party « Wish Upon A Star » du 25 décembre, les neuf membres de CRAVITY ont annoncé avoir renouvelé leur contrat avec STARSHIP Entertainment. L’agence explique avoir eu des discussions détaillées avec le groupe sur son avenir, et les membres ont choisi de continuer à grandir ensemble. STARSHIP promet de soutenir le groupe tout en laissant chacun briller dans ses talents individuels.",
-   "url": "https://www.soompi.com/article/1900499wpp/all-9-cravity-members-renew-contracts-with-starship-entertainment",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/26002913/cravity.jpeg"
   },
   {
    "id": "n350",
@@ -506,19 +441,6 @@
    "url": "https://www.allkpop.com/article/2026/12/wjsns-seola-to-release-solo-album-blind-spot-filled-with-warm-messages-of-comfort",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/252044/1798249463-8fb3c21b-881c-4faa-9900-f77f0d6a8d7a.jpeg"
-  },
-  {
-   "id": "n352",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "SBS Gayo Daejeon",
-   "title": "Gayo Daejeon jour 2 : CORTIS, ATEEZ, SHINee et les autres sur scène 🎄",
-   "at": "2026-12-25T12:55:24Z",
-   "c": "#fb7185",
-   "txt": "Soompi publie les performances de la deuxième soirée du SBS Gayo Daejeon 2026, présentée par Jisoo, Shinyu et Woonhak. Au programme : CORTIS, BABYMONSTER, TREASURE, ZEROBASEONE, BOYNEXTDOOR, Stray Kids, ATEEZ, ITZY, MEOVV, T-ARA ou encore SHINee. De quoi rattraper le show en replay !",
-   "url": "https://www.soompi.com/article/1900481wpp/watch-performances-from-2026-sbs-gayo-daejeon-day-2",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/25215344/2026-sbs-gayo-daejeon-day-6-perf.jpg"
   },
   {
    "id": "v98",
@@ -585,19 +507,6 @@
    "img": "https://images.khan.co.kr/article/2026/12/26/news-p.v1.20261226.0d1f974f93724379a797e2de1c645d38_P1.jpg"
   },
   {
-   "id": "n371",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "K-pop · Industrie",
-   "title": "Quand une chanson IA bat des stars : le bilan musical 2026 en Corée 🎧",
-   "at": "2026-12-25T00:00:00+09:00",
-   "c": "#60a5fa",
-   "txt": "Selon The Korea Times, « The Adult I Dreamed of », chanson générée par IA du duo Meomuru, a pris la 1re place de « Inkigayo » (SBS) le 29 novembre, devant des titres de TOMORROW X TOGETHER et ILLIT : une première pour une chanson IA sur une chaîne hertzienne. RESCENE, d'une petite agence, est l'artiste le plus vu de l'année sur le classement YouTube coréen hebdomadaire (277,04 millions de vues cumulées).",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261225/ai-hits-underdogs-challenge-koreas-music-industry-playbook",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/12/25/b33caf7f-b827-4220-bd87-4b3046ab29ea.jpg"
-  },
-  {
    "id": "n372",
    "kind": "news",
    "vtype": "Actu",
@@ -635,6 +544,19 @@
    "url": "https://www.allkpop.com/article/2026/12/t-aras-sbs-gayo-daejeon-reunion-performance-surpasses-2-million-views",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/262022/1798334541-allkpop-2026-12-26t192206.png"
+  },
+  {
+   "id": "n383",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Miyeon ((G)I-DLE)",
+   "title": "Miyeon part en première tournée solo de fan-con « this is MY scene » 🎤",
+   "at": "2026-12-27T06:50:00Z",
+   "c": "#a78bfa",
+   "txt": "Cube Entertainment a dévoilé l’affiche de la tournée « 2027 MIYEON FAN-CON TOUR [this is MY scene] ». Le rendez-vous de Séoul, prévu le 31 janvier 2027 au YES24 Live Hall, s’étend à Tokyo (Toyosu PIT, 11 février) et Macao (Broadway Theatre, 20 février). Une belle première tournée solo pour les fans de Miyeon ! 💜",
+   "url": "https://www.allkpop.com/article/2026/12/i-dles-miyeon-expands-seoul-fan-con-into-first-solo-tour-this-is-my-scene-across-asia",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/270149/1798354171-allkpop-2026-12-27t004916.png"
   },
   {
    "id": "n382",
