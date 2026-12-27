@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26T16:46:51.455Z",
+ "updated": "2026-12-27T04:42:15.052Z",
  "poll": {
-  "q": "Ton réveillon K-pop idéal pour passer en 2027 ? 🎆",
+  "q": "Quelle scène de Noël t’a le plus marqué(e) au Gayo Daejeon ? 🎄",
   "o": [
-   "Les shows TV de fin d'année 📺",
-   "Une soirée karaoké K-pop 🎤",
-   "Apprendre une chorégraphie 💃",
-   "Un marathon de K-dramas 🍿"
+   "T-ara · retrouvailles « Roly-Poly » 💎",
+   "KiiiKiii · medley de Noël ❄️",
+   "BABYMONSTER · « CHOOM » 🔥",
+   "Stray Kids · le set à huit 🐺"
   ]
  },
  "events": [
@@ -327,32 +327,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221743/web_data/allkpop_1797979465_bts-arirang-hdr.jpg"
   },
   {
-   "id": "n303",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "AtHeart · Aurora",
-   "title": "Aurora quitte AtHeart, le groupe continue à six 💌",
-   "at": "2026-12-23T07:00:00Z",
-   "c": "#a78bfa",
-   "txt": "L'agence Titan Content annonce qu'Aurora quitte officiellement AtHeart après plusieurs pauses liées à sa santé. Le groupe poursuit à six membres et sortira son deuxième mini-album « Dear. Eve » le 18 janvier 2027.",
-   "url": "https://www.allkpop.com/article/2026/12/athearts-aurora-officially-leaves-the-group-after-repeated-health-breaks-group-to-continue-as-six",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/230029/web_data/allkpop_1798003843_atheart-aurora-leaves-hdr.jpg"
-  },
-  {
-   "id": "n304",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "TWS",
-   "title": "TWS : sa reprise de « Love Options » passe les 10 millions de vues 🔥",
-   "at": "2026-12-23T08:00:00Z",
-   "c": "#38bdf8",
-   "txt": "La reprise de « Love Options » par TWS, interprétée au Music Bank Global Festival in Japan le 12 décembre, dépasse 10 millions de vues en 8 jours sur la chaîne YouTube de KBS Kpop, selon PLEDIS Entertainment.",
-   "url": "https://www.allkpop.com/article/2026/12/tws-love-options-cover-video-passes-10-million-views-in-just-8-days",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/222200/web_data/allkpop_1797994855_tws-love-options-10-million-hdr.jpg"
-  },
-  {
    "id": "a46",
    "kind": "soon",
    "vtype": "Mini-album",
@@ -377,19 +351,6 @@
    "url": "https://www.soompi.com/article/1899513wpp/unb-announces-comeback-date-and-details-for-first-return-in-8-years",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/23060342/UNB.jpg"
-  },
-  {
-   "id": "n306",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "BESTie",
-   "title": "BESTie prépare un retour pour le printemps 2027 🌸",
-   "at": "2026-12-23T14:37:48Z",
-   "c": "#a78bfa",
-   "txt": "Après le succès de « Love Options » et leur première victoire dans une émission musicale, le groupe confirme viser un nouvel album au premier semestre 2027, plutôt en mars ou avril. Pas encore de titre phare choisi. Avant ça : une rencontre fans à Macao le 27 décembre et un passage à « Knowing Bros » en janvier.",
-   "url": "https://www.soompi.com/article/1899947wpp/bestie-confirms-comeback-plans-reportedly-returning-in-march",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/23233418/BESTie.jpg"
   },
   {
    "id": "n309",
@@ -431,19 +392,6 @@
    "img": "https://image.koreajoongangdaily.com/12556517.jpg?imageId=12556517&x=0&y=0.83&cropw=100&croph=71.67&panox=0&panoy=0.83&panow=100&panoh=71.67&width=1200&height=683"
   },
   {
-   "id": "n314",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ATEEZ · BTS",
-   "title": "Bilan Melon 2026 : ATEEZ triple son nombre d'auditeurs, BTS en tête 📊",
-   "at": "2026-12-24T04:03:37Z",
-   "c": "#60a5fa",
-   "txt": "Le bilan annuel de Melon indique que le nombre d'auditeurs d'ATEEZ a triplé en un an. Son titre « BAD » compte 1,49 million d'auditeurs pour plus de 30 millions d'écoutes. « Arirang » de BTS, sorti le 20 mars, domine le classement principal, et Rescene reçoit 2,69 millions de « likes » pour « Love Attack ».",
-   "url": "https://www.koreajoongangdaily.com/entertainment/thats-a-wrap-ateez-triples-its-listeners-bts-and-big-bang-race-to-no-1-in-melons-yearend-review/13038997",
-   "src": "Korea JoongAng Daily",
-   "img": "https://image.koreajoongangdaily.com/13039034.jpg?imageId=13039034&x=0&y=26.11&cropw=100&croph=47.78&panox=0&panoy=26.11&panow=100&panoh=47.78&width=1200&height=683"
-  },
-  {
    "id": "n316",
    "kind": "news",
    "vtype": "Actu",
@@ -469,19 +417,6 @@
    "src": "Eventbrite · Korean London"
   },
   {
-   "id": "n319",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Bae Jin Young · Nayoung",
-   "title": "Bae Jin Young sort « Deja Vu » en duo avec Nayoung 💫",
-   "at": "2026-12-24T09:26:00+09:00",
-   "c": "#38bdf8",
-   "txt": "Le single de pré-sortie « Deja Vu » est disponible depuis le 23 décembre à 18 h (heure de Séoul) : un duo pop minimaliste et rêveur avec Nayoung, gagnante de l'émission « Girls on Fire ». Il fait partie du projet « 26 », dont le single « 26 » arrive le 29 décembre.",
-   "url": "https://www.starnewskorea.com/en/music/2026/12/24/2026122408470350454",
-   "src": "Star News",
-   "img": "https://image.starnewskorea.com/cdn-cgi/image/trim=(bottom=0.67),width=1200,height=675,fit=cover,gravity=face,quality=high,sharpen=1,format=jpeg/21/2026/12/2026122408470350454_1.jpg"
-  },
-  {
    "id": "v96",
    "kind": "video",
    "vtype": "Single",
@@ -493,19 +428,6 @@
    "url": "https://www.youtube.com/watch?v=pWU59MgLjII",
    "src": "YouTube",
    "img": "https://image.starnewskorea.com/cdn-cgi/image/trim=(bottom=0.67),width=1200,height=675,fit=cover,gravity=face,quality=high,sharpen=1,format=jpeg/21/2026/12/2026122408470350454_1.jpg"
-  },
-  {
-   "id": "n320",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "IVE · Wonyoung",
-   "title": "Wonyoung (IVE) : un Noël de repos, une première 🎄",
-   "at": "2026-12-24T20:49:20Z",
-   "c": "#f472b6",
-   "txt": "Lors d'un live sur Berriz le 24 décembre, Jang Wonyoung a expliqué n'avoir aucun programme le jour de Noël : « C'est la première fois que je me repose à Noël ». IVE a participé au SBS Gayo Daejeon la veille au soir, et le week-end s'étire jusqu'au 27 décembre.",
-   "url": "https://k-popit.com/articles/2026122516962",
-   "src": "K-Popit",
-   "img": "https://imagedelivery.net/l1Bzo8LRyoaogf5OFVsfnA/bc0e4e7d-3e09-418c-33e4-ba31de316900/news16x9"
   },
   {
    "id": "v97",
@@ -547,19 +469,6 @@
    "img": "https://wimg.heraldcorp.com/news/cms/2026/12/25/news-p.v1.20261225.279f7dc784f74d69ab085d2d546b0d27_P1.png"
   },
   {
-   "id": "n332",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Brown Eyed Girls",
-   "title": "Brown Eyed Girls ressortent « Abracadabra » en version 2026 💃",
-   "at": "2026-12-23T18:20:00+09:00",
-   "c": "#a855f7",
-   "txt": "17 ans après, Brown Eyed Girls annoncent « Abracadabra 2026 » avec un teaser publié le 23 décembre. On y voit Gain, Narsha et leurs looks d'origine. La version complète est annoncée en première sur YouTube le 25 décembre, avec la chorégraphe d'origine Bae Yoon-jung au casting.",
-   "url": "https://sports.khan.co.kr/en/article/202612231820007/",
-   "src": "Sports Kyunghyang",
-   "img": "https://images.khan.co.kr/article/2026/12/23/news-p.v1.20261223.13b80fa14e004877a730b19c89500e53_P1.png"
-  },
-  {
    "id": "n340",
    "kind": "news",
    "vtype": "Actu",
@@ -571,19 +480,6 @@
    "url": "https://www.soompi.com/article/1900499wpp/all-9-cravity-members-renew-contracts-with-starship-entertainment",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/26002913/cravity.jpeg"
-  },
-  {
-   "id": "n341",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "CORTIS",
-   "title": "CORTIS : Seonghyeon se ménage, il chantera sans chorégraphie au SBS Gayo Daejeon 🎤",
-   "at": "2026-12-22T07:25:44Z",
-   "c": "#f472b6",
-   "txt": "BIGHIT MUSIC a indiqué que Seonghyeon s’est blessé au genou en répétant une chorégraphie : un examen à l’hôpital a révélé une légère atteinte des ligaments près du genou gauche. Les médecins lui conseillent d’éviter les efforts intenses pendant un moment, donc l’agence adapte son planning en plaçant sa santé en priorité. Il se produira sans chorégraphie au SBS Gayo Daejeon du 25 décembre, et ses autres apparitions de fin d’année pourraient être modifiées. Bon rétablissement à lui ! 💙",
-   "url": "https://www.soompi.com/article/1899373wpp/cortis-seonghyeon-injures-knee-to-adjust-participation-in-year-end-activities",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/22162300/seonghyeon-cortis.jpeg"
   },
   {
    "id": "n350",
@@ -713,6 +609,45 @@
    "url": "https://sports.khan.co.kr/en/article/202612211835007/",
    "src": "Sports Kyunghyang",
    "img": "https://images.khan.co.kr/article/2026/12/21/news-p.v1.20261221.a59d9380f262450585a6681cc2d0d39f_P1.jpg"
+  },
+  {
+   "id": "n380",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "MBC Gayo Daejejeon",
+   "title": "MBC Gayo Daejejeon : les collaborations du 31 décembre dévoilées 🎤",
+   "at": "2026-12-27T01:06:00Z",
+   "c": "#f472b6",
+   "txt": "La chaîne MBC a levé le voile sur les scènes spéciales de son Gayo Daejejeon, diffusé le 31 décembre à 20 h 50 (heure de Séoul). Au programme : Sungho (BOYNEXTDOOR), Dohoon (TWS), Sangwon (ALPHA DRIVE ONE) et Kim Gyubin (AND2BLE) réunis pour une scène commune, IShowSpeed avec LNGSHOT, Soobin (TXT) avec Choi Yu-ree, et des scènes vocales de Song Hayoung (fromis_9), Lily (NMIXX) et Yuha et Stella (Hearts2Hearts). BESTie rejoint aussi la programmation. Minho, Karina et Dohoon présentent la soirée.",
+   "url": "https://global.topstarnews.net/en/articleView.html?idxno=16310944",
+   "src": "Top Star News",
+   "img": "https://cdn.topstarnews.net/news/photo/202612/16310944_2128715_558_crop.jpg"
+  },
+  {
+   "id": "n381",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "T-ara",
+   "title": "T-ara : leurs retrouvailles au Gayo Daejeon dépassent 2 millions de vues 💎",
+   "at": "2026-12-27T01:23:00Z",
+   "c": "#a78bfa",
+   "txt": "Le 25 décembre, Jiyeon, Hyomin, Eunjung et Qri ont réuni T-ara sur la scène du SBS Gayo Daejeon pour « You Drive Me Crazy » et « Roly-Poly ». La vidéo de la prestation, publiée sur la chaîne YouTube SBS Entertainment, a franchi les 2 millions de vues en une journée. Certains internautes auraient aimé que le groupe ait plus de deux titres à chanter.",
+   "url": "https://www.allkpop.com/article/2026/12/t-aras-sbs-gayo-daejeon-reunion-performance-surpasses-2-million-views",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/262022/1798334541-allkpop-2026-12-26t192206.png"
+  },
+  {
+   "id": "n382",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "ATEEZ · Jongho",
+   "title": "Jongho (ATEEZ) se repose et renonce au Gayo Daejeon 🤍",
+   "at": "2026-12-24T20:05:00Z",
+   "c": "#38bdf8",
+   "txt": "KQ Entertainment explique que Jongho s’est rendu à l’hôpital le 22 décembre et que le médecin a diagnostiqué la grippe. Sur avis médical, il se repose et se retire du SBS Gayo Daejeon, et certains plannings sont reportés. L’agence dit vouloir lui laisser le temps de récupérer complètement. Bon rétablissement, Jongho ! 💙",
+   "url": "https://www.allkpop.com/article/2026/12/ateezs-jongho-diagnosed-with-influenza-withdraws-from-sbs-gayo-daejeon-and-postpones-schedules",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/241434/1798140850-allkpop-header-photo.jpg"
   }
  ],
  "dramas": [
@@ -824,18 +759,6 @@
    "cast": "Song Hye-kyo, Gong Yoo, Kim Seol-hyun, Cha Seung-won",
    "txt": "Entre les années 1960 et 1980, une jeune fille pauvre et son ami d’enfance se lancent dans le monde de la musique 🎶",
    "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/5-upcoming-k-drama-ott-releases-november-december-2026-remarried-empress-one-of-a-kind-romance-gift-sacred-jewel-tantara",
-   "src": "Esquire India"
-  },
-  {
-   "id": "d24",
-   "title": "kiDnap GAME",
-   "pf": "Disney+",
-   "st": "airing",
-   "at": "2026-11-17T12:00:00+09:00",
-   "sched": "En cours · ép. 7 le 17 nov.",
-   "cast": "Lee Joon-gi, Sakaguchi Kentaro",
-   "txt": "Un thriller en cours de diffusion, où un jeu de kidnapping tourne au duel 🎲",
-   "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-k-drama-ott-releases-this-week-nov-16-22-the-blue-road-good-partner-crash-season-2-on-netflix-disney-and-more",
    "src": "Esquire India"
   },
   {
