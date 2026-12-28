@@ -379,6 +379,16 @@
    "cle": "https://www.lillegrandpalais.com/evenement/festival-123-seollal/|123 Seollal Lille (page = édition 2025, 2027 non confirmé)|2027-01",
    "statut": "refuse",
    "vu": "2026-12-27"
+  },
+  {
+   "cle": "https://www.jds.fr/lyon/concerts/k-pop-live-1763639_A|K-Pop Live Lyon Bourse du Travail (date 19/12/2027, hors fenêtre)|2027-12-19",
+   "statut": "refuse",
+   "vu": "2026-12-28"
+  },
+  {
+   "cle": "https://www.kpopisforcoolkids.com/evenements/concert-fanmeeting-kpop-paris|1VERSE Europe Tour Paris (lieu non précisé)|2027-01-28",
+   "statut": "refuse",
+   "vu": "2026-12-28"
   }
  ],
  "candidats": [
