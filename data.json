@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T16:47:08.139Z",
+ "updated": "2026-12-28T04:47:08.573Z",
  "poll": {
-  "q": "Quelle scène de Noël t’a le plus marqué(e) au Gayo Daejeon ? 🎄",
+  "q": "Quel solo de janvier attends-tu le plus ? 🎤",
   "o": [
-   "T-ara · retrouvailles « Roly-Poly » 💎",
-   "KiiiKiii · medley de Noël ❄️",
-   "BABYMONSTER · « CHOOM » 🔥",
-   "Stray Kids · le set à huit 🐺"
+   "IU · son 6e album 💜",
+   "Lee Know · « KNOW » 🐱",
+   "ZEROBASEONE · « Fine Control » ⚡",
+   "Eric · « THE ENERGY PART.1 » 🔥"
   ]
  },
  "events": [
@@ -236,32 +236,6 @@
    "img": "https://image.koreajoongangdaily.com/13032591.jpg?imageId=13032591&x=0&y=0&cropw=100&croph=52.65&panox=0&panoy=0&panow=100&panoh=52.65&width=1200&height=683"
   },
   {
-   "id": "v92",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "MOON BYUL (MAMAMOO)",
-   "title": "MOON BYUL sort « Our Winter » avec son MV enneigé ❄️",
-   "at": "2026-12-22T18:00:00+09:00",
-   "c": "#60a5fa",
-   "txt": "Pour son anniversaire, MOON BYUL de MAMAMOO dévoile le single spécial « BDAY RECORD : 1222 », mené par la ballade « Our Winter » qu'elle a co-écrite et co-composée. Le MV la montre avec ses fans, les Byulddong, dans un décor de neige. Le single compte 4 titres, et elle retrouve ses fans le soir même pour un fan meeting à Séoul.",
-   "url": "https://www.youtube.com/results?search_query=MOON+BYUL+Our+Winter+MV",
-   "src": "Recherche YouTube",
-   "img": "https://image.starnewskorea.com/i/og169/21/2026/12/2026122211123425911_1.jpg"
-  },
-  {
-   "id": "v93",
-   "kind": "video",
-   "vtype": "Teaser",
-   "artist": "Lee Know (Stray Kids)",
-   "title": "Lee Know dévoile le trailer de ses débuts solo « KNOW » 🐱",
-   "at": "2026-12-22T16:16:00+00:00",
-   "c": "#f472b6",
-   "txt": "Le membre de Stray Kids se prépare à sortir « KNOW », son premier projet solo chez JYP, le 19 janvier 2027. Le premier trailer, publié le 22 décembre, laisse deviner une ambiance surnaturelle et accueille l'actrice Han Ga In.",
-   "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221116/1797956175_.jpg"
-  },
-  {
    "id": "a45",
    "kind": "soon",
    "vtype": "Solo",
@@ -337,19 +311,6 @@
    "txt": "🌊 Le chanteur-compositeur coréen oceanfromtheblue passe par Paris le 14 mars 2027 pour sa tournée BACK TO BLUE Europe Tour 2027, à partir de 18h30. Salle à confirmer, les sources ne sont pas d’accord entre elles.",
    "url": "https://www.eventbrite.co.uk/e/oceanfromtheblue-back-to-blue-europe-tour-2027-paris-tickets-1999948061489",
    "src": "Eventbrite · Korean London"
-  },
-  {
-   "id": "v96",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "Bae Jin Young & Nayoung",
-   "title": "« Deja Vu » de Bae Jin Young et Nayoung, à regarder 🎬",
-   "at": "2026-12-23T18:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "Le duo pop « Deja Vu » est sorti le 23 décembre à 18 h (heure de Séoul), en avant-première du single « 26 » de Bae Jin Young prévu le 29 décembre.",
-   "url": "https://www.youtube.com/watch?v=pWU59MgLjII",
-   "src": "YouTube",
-   "img": "https://image.starnewskorea.com/cdn-cgi/image/trim=(bottom=0.67),width=1200,height=675,fit=cover,gravity=face,quality=high,sharpen=1,format=jpeg/21/2026/12/2026122408470350454_1.jpg"
   },
   {
    "id": "v97",
@@ -494,19 +455,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/270149/1798354171-allkpop-2026-12-27t004916.png"
   },
   {
-   "id": "n382",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "ATEEZ · Jongho",
-   "title": "Jongho (ATEEZ) se repose et renonce au Gayo Daejeon 🤍",
-   "at": "2026-12-24T20:05:00Z",
-   "c": "#38bdf8",
-   "txt": "KQ Entertainment explique que Jongho s’est rendu à l’hôpital le 22 décembre et que le médecin a diagnostiqué la grippe. Sur avis médical, il se repose et se retire du SBS Gayo Daejeon, et certains plannings sont reportés. L’agence dit vouloir lui laisser le temps de récupérer complètement. Bon rétablissement, Jongho ! 💙",
-   "url": "https://www.allkpop.com/article/2026/12/ateezs-jongho-diagnosed-with-influenza-withdraws-from-sbs-gayo-daejeon-and-postpones-schedules",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/241434/1798140850-allkpop-header-photo.jpg"
-  },
-  {
    "id": "v99",
    "kind": "video",
    "vtype": "Teaser",
@@ -570,6 +518,58 @@
    "url": "https://www.soompi.com/article/1899265wpp/2026-mbc-music-festival-announces-collaboration-lineup",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/22115950/2026-mbc.jpeg"
+  },
+  {
+   "id": "n390",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Eric (THE BOYZ)",
+   "title": "Eric (THE BOYZ) annonce ses débuts solo avec « THE ENERGY PART.1 » ⚡",
+   "at": "2026-12-28T00:08:00Z",
+   "c": "#facc15",
+   "txt": "Eric, membre de THE BOYZ, prépare son premier EP solo « THE ENERGY PART.1 », attendu le 21 janvier 2027 à 18 h (heure de Séoul). Son agence GRID Entertainment a dévoilé le 28 décembre un trailer vidéo et des affiches-titres pour l'annonce.",
+   "url": "https://www.soompi.com/article/1900704wpp/watch-the-boyzs-eric-announces-solo-debut-date-with-trailer-and-teasers-for-the-energy-part-1",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/28090619/Eric.jpeg"
+  },
+  {
+   "id": "n391",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "NMIXX",
+   "title": "NMIXX : Sullyoon absente du concert K-WONDER à Taipei, JYP donne des nouvelles 🤍",
+   "at": "2026-12-27T19:00:16Z",
+   "c": "#a78bfa",
+   "txt": "Le 27 décembre, NMIXX a donné son concert K-WONDER à Taipei à cinq membres : Lily, Haewon, Bae, Jiwoo et Kyujin. JYP Entertainment a expliqué que Sullyoon ne se sentait pas bien et n'a pas pu monter sur scène. L'agence s'est excusée auprès des fans et lui souhaite de pouvoir se concentrer sur sa récupération.",
+   "url": "https://www.soompi.com/article/1900682wpp/nmixxs-sullyoon-sits-out-2026-k-wonder-concert-due-to-health",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/28035927/Sullyoon.jpeg"
+  },
+  {
+   "id": "n392",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Billboard World Albums",
+   "title": "Billboard World Albums : Stray Kids reste n°1, CORTIS et TXT sur le podium 🏆",
+   "at": "2026-12-27T19:46:00Z",
+   "c": "#2dd4bf",
+   "txt": "Dans le classement Billboard World Albums de la semaine se terminant le 26 décembre, Stray Kids tient la tête avec « THIS & THAT ». CORTIS (« GREENGREEN ») est n°2, TXT (« PERFECT STORM ») n°3, puis ATEEZ (« GOLDEN HOUR : Part.6 ») n°4 et ILLIT (« BREAK EVEN ») n°5.",
+   "url": "https://www.soompi.com/article/1900685wpp/stray-kids-cortis-txt-ateez-illit-enhypen-p1harmony-newjeans-and-more-sweep-top-spots-on-billboard-world-albums-chart",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/28043757/Stray-Kids-CORTIS-TXT-ATEEZ.jpg"
+  },
+  {
+   "id": "n393",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "K-dramas",
+   "title": "« Tantara » et Song Hye Kyo en tête des buzz K-drama de la semaine 📺",
+   "at": "2026-12-27T20:20:16Z",
+   "c": "#f472b6",
+   "txt": "Dans le classement hebdomadaire de Good Data Corporation, « Tantara » (Netflix) est le drame le plus commenté, devant « Good Partner 2 » et « GIFT ». Côté acteurs, Song Hye Kyo est n°1, suivie de Gong Yoo et de Jang Nara.",
+   "url": "https://www.soompi.com/article/1900688wpp/tantara-and-song-hye-kyo-top-most-buzzworthy-drama-and-actor-rankings",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/28051715/Tantara_e7f1d3.jpg"
   }
  ],
  "dramas": [
