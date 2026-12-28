@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:47:08.573Z",
+ "updated": "2026-12-28T09:51:26.945Z",
  "poll": {
   "q": "Quel solo de janvier attends-tu le plus ? 🎤",
   "o": [
@@ -364,19 +364,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/25094050/Jisoo.jpeg"
   },
   {
-   "id": "n361",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BABYMONSTER",
-   "title": "BABYMONSTER enflamme le Gayo Daejeon avec « CHOOM » et « SUGAR HONEY ICE TEA » 🔥",
-   "at": "2026-12-26T07:47:00Z",
-   "c": "#fb7185",
-   "txt": "Au 30e SBS Gayo Daejeon, organisé le 25 décembre au KINTEX d'Ilsan, BABYMONSTER a enchaîné « CHOOM », plus intense, puis « SUGAR HONEY ICE TEA », plus joyeux et détendu. Selon OSEN, la vidéo live du groupe a dépassé 1,48 million de vues en 12 heures. 🎤",
-   "url": "https://www.allkpop.com/article/2026/12/babymonster-showcases-choom-and-sugar-honey-ice-tea-at-sbs-gayo-daejeon",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/260247/1798271244-screenshot-2026-12-26-at-4.png"
-  },
-  {
    "id": "n362",
    "kind": "news",
    "vtype": "Coulisses",
@@ -388,32 +375,6 @@
    "url": "https://www.allkpop.com/article/2026/12/kiiikiii-delivers-festive-medley-at-2026-sbs-gayo-daejeon",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/251824/1798241064-146c616c-43ba-41fc-95c7-e79cdf9047ea.jpeg"
-  },
-  {
-   "id": "n370",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "CORTIS",
-   "title": "CORTIS décroche sa 13e victoire en émission musicale avec « REDRED » 🏆",
-   "at": "2026-12-25T23:45:00Z",
-   "c": "#f472b6",
-   "txt": "CORTIS remporte une 13e victoire dans une émission musicale grâce à « REDRED », n°1 du K-Chart pour la 4e semaine de décembre. Le groupe était aussi sur scène au SBS Gayo Daejeon le 25 décembre, avec une reprise de Rain (2002) aux couleurs de Noël. Son EP « GREENGREEN » est n°177 au Billboard 200 (édition du 26 décembre), sa 22e semaine dans le classement.",
-   "url": "https://sports.khan.co.kr/en/article/202612260845007/",
-   "src": "Sports Kyunghyang",
-   "img": "https://images.khan.co.kr/article/2026/12/26/news-p.v1.20261226.0d1f974f93724379a797e2de1c645d38_P1.jpg"
-  },
-  {
-   "id": "n372",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "LAVIN",
-   "title": "LAVIN sort « Holiday », un single d'hiver tout en douceur ❄️",
-   "at": "2026-12-26T12:00:00+09:00",
-   "c": "#38bdf8",
-   "txt": "LAVIN publie aujourd'hui à midi (heure de Séoul) son single numérique « Holiday » sur les plateformes musicales, après deux séries de photos de concept dévoilées les 23 et 25 décembre.",
-   "url": "https://sports.khan.co.kr/en/article/202612211835007/",
-   "src": "Sports Kyunghyang",
-   "img": "https://images.khan.co.kr/article/2026/12/21/news-p.v1.20261221.a59d9380f262450585a6681cc2d0d39f_P1.jpg"
   },
   {
    "id": "n380",
@@ -570,6 +531,45 @@
    "url": "https://www.soompi.com/article/1900688wpp/tantara-and-song-hye-kyo-top-most-buzzworthy-drama-and-actor-rankings",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/28051715/Tantara_e7f1d3.jpg"
+  },
+  {
+   "id": "n394",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Jeongmin (Boyfriend)",
+   "title": "Jeongmin (Boyfriend) sort « Silent Blue », son premier album solo, le 2 janvier 💙",
+   "at": "2026-12-28T03:20:00Z",
+   "c": "#60a5fa",
+   "txt": "15 ans après ses débuts, Jeongmin de Boyfriend dévoile son premier album solo complet, « Silent Blue », le 2 janvier 2027 à 18 h (heure de Séoul). Il compte 14 titres, produits avec la participation de l'artiste, et deux titres phares : « Thank You for Showing Me the World » et « I Will Be on Your Side No Matter What the World Says ». Avant cela, Boyfriend retrouve ses fans pour un concert à Séoul le 31 décembre.",
+   "url": "https://allkpop.com/article/2026/12/boyfriends-jeongmin-to-release-first-solo-full-album-silent-blue-15-years-after-debut",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/272123/1798424622-jungmin-silent-blue-hdr.jpg"
+  },
+  {
+   "id": "n395",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "IU & Crush",
+   "title": "IU surprend Crush sur scène pour « seesaw » à son dernier concert de fin d'année 💜",
+   "at": "2026-12-28T02:00:00Z",
+   "c": "#a78bfa",
+   "txt": "Le 27 décembre à Séoul, IU a rejoint Crush par surprise pour interpréter « seesaw » lors de la dernière date de ses concerts de fin d'année. Les deux artistes ont formé des cœurs avec leurs mains, clin d'œil au titre coréen du morceau. Sorti le 21 octobre, « seesaw » avait vu son MV arriver n°1 des tendances YouTube en Corée. Les trois concerts étaient complets, et Wendy (Red Velvet) était venue sur scène le 25 décembre.",
+   "url": "https://www.allkpop.com/article/2026/12/iu-joins-crush-for-surprise-seesaw-duet-at-his-final-year-end-concert",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/272047/1798422428-iu-crush-seesaw-hdr.jpg"
+  },
+  {
+   "id": "n396",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Cravity",
+   "title": "Les neuf membres de Cravity renouvellent leur contrat avec Starship 🎉",
+   "at": "2026-12-27T09:11:00Z",
+   "c": "#f472b6",
+   "txt": "Bonne nouvelle pour les fans : les neuf membres de Cravity ont renouvelé leur contrat avec Starship Entertainment. L'agence explique qu'ils veulent grandir et relever de nouveaux défis, et promet de soutenir de plus grandes scènes ainsi que les projets individuels. Le groupe poursuit sa tournée asiatique « Sonorous » avec une date à Taipei en janvier.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/cravity-renews-contracts-as-full-ninemember-group/13041557",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13041561.jpg?imageId=13041561&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
   }
  ],
  "dramas": [
