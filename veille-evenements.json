@@ -389,6 +389,26 @@
    "cle": "https://www.kpopisforcoolkids.com/evenements/concert-fanmeeting-kpop-paris|1VERSE Europe Tour Paris (lieu non précisé)|2027-01-28",
    "statut": "refuse",
    "vu": "2026-12-28"
+  },
+  {
+   "cle": "https://www.printempscoreen.com/|Festival Printemps Coréen Nantes (mai 2027, dates non annoncées, hors fenêtre)|2027-05",
+   "statut": "refuse",
+   "vu": "2026-12-29"
+  },
+  {
+   "cle": "https://www.kpopdemonhunterstoureurope.com|KPop Demon Hunters Golden World Tour Paris (5 oct. 2027, hors fenêtre)|2027-10-05",
+   "statut": "refuse",
+   "vu": "2026-12-29"
+  },
+  {
+   "cle": "https://www.strasbourg.eu/evenement/-/entity/id/624363779/club-in-europe-2027|CLUB'IN EUROPE 2027 Strasbourg (house/hip-hop, pas K-pop)|2027-01-28",
+   "statut": "refuse",
+   "vu": "2026-12-29"
+  },
+  {
+   "cle": "https://www.jds.fr/artistes/k-pop-live-32683_N|K-Pop Live Bar-le-Duc (hors pôles)|2027-04-24",
+   "statut": "refuse",
+   "vu": "2026-12-29"
   }
  ],
  "candidats": [
