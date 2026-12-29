@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T16:51:50.324Z",
+ "updated": "2026-12-29T04:41:41.579Z",
  "poll": {
-  "q": "Quel solo de janvier attends-tu le plus ? 🎤",
+  "q": "Ton week-end K-pop idéal ? 🎧",
   "o": [
-   "IU · son 6e album 💜",
-   "Lee Know · « KNOW » 🐱",
-   "ZEROBASEONE · « Fine Control » ⚡",
-   "Eric · « THE ENERGY PART.1 » 🔥"
+   "Marathon de MV et de lives 📺",
+   "Binge de K-dramas sous la couette 🍿",
+   "Cours de dance cover entre potes 💃",
+   "Playlist K-pop + road trip 🚗"
   ]
  },
  "events": [
@@ -584,19 +584,6 @@
    "src": "Soompi"
   },
   {
-   "id": "n397",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Stray Kids · (G)I-DLE · TREASURE",
-   "title": "Stray Kids et (G)I-DLE sur CNN pour la soirée du Nouvel An, avec TREASURE en direct 🎆",
-   "at": "2026-12-24T11:35:10+09:00",
-   "c": "#f472b6",
-   "txt": "La chaîne américaine CNN propose « New Year's Eve Live: Around the World », un programme de cinq heures et demie sur les célébrations de l'Asie-Pacifique. Stray Kids et (G)I-DLE y feront une performance, tandis que TREASURE rejoindra l'émission en direct pour une interview depuis Bangkok. Le spécial est diffusé du 31 décembre à 21 h au 1er janvier à 2 h 30, heure de Corée. 🎉",
-   "url": "https://www.koreaherald.com/article/10979629",
-   "src": "Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/24/news-p.v1.20261224.db690aeaf6cd44ed804be2e5e0e87022_P1.jpg"
-  },
-  {
    "id": "n398",
    "kind": "news",
    "vtype": "Actu",
@@ -608,6 +595,84 @@
    "url": "https://www.allkpop.com/article/2026/12/lightsum-announces-japanese-comeback-with-second-mini-album-new-days-set-for-march-17",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/252051/1798249861-30ff9e58-40e3-458e-8ef0-49ff71dbed7a.jpeg"
+  },
+  {
+   "id": "n400",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Bae Jin Young",
+   "title": "Bae Jin Young sort « 26 », son premier single, ce 29 décembre 💚",
+   "txt": "Un an après son premier mini-album solo, Bae Jin Young revient avec le single « 26 », dont le titre-phare parle de profiter de l’instant à 26 ans. Un duo « Deja vu » avec Nayoung est aussi au programme. Sortie ce 29 décembre à 18 h à Séoul (10 h à Paris).",
+   "c": "#34d399",
+   "at": "2026-12-29T03:40:00Z",
+   "url": "https://www.allkpop.com/article/2026/12/bae-jin-young-captures-life-at-26-in-first-single-26-out-today",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/282107/web_data/allkpop_1798510050_bae-26-hdr.jpg"
+  },
+  {
+   "id": "n401",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "CORTIS",
+   "title": "CORTIS en tête des classements Hanteo pour la 2e semaine d’affilée 🏆",
+   "txt": "Du 21 au 27 décembre, CORTIS reste n°1 du classement mondial Hanteo devant Stray Kids et ATEEZ, et domine aussi le classement des albums avec « GREENGREEN_playextended ». Autre bonne nouvelle : le MV de « REDRED » a passé les 100 millions de vues sur YouTube le 25 décembre.",
+   "c": "#f59e0b",
+   "at": "2026-12-29T02:00:00Z",
+   "url": "https://www.allkpop.com/article/2026/12/cortis-sweep-hanteos-weekly-world-and-album-charts-for-a-second-straight-week",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/282035/web_data/allkpop_1798508368_cortis-hanteo-hdr.jpg"
+  },
+  {
+   "id": "n402",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "THE BOYZ",
+   "title": "THE BOYZ dévoilent « Gravity », un single d’hiver tout doux ❄️",
+   "txt": "Après quatre concerts « ZENERATION III » au KSPO Dome, THE BOYZ sortent « Gravity », une ballade d’hiver, le 28 décembre. Sangyeon a participé à la production et Eric à l’écriture des paroles.",
+   "c": "#60a5fa",
+   "at": "2026-12-28T15:28:22Z",
+   "url": "https://www.kpopstarz.com/articles/323713/20261228/boyz-gravity-winter-single-seoul-concerts.htm",
+   "src": "KpopStarz",
+   "img": "https://d.kpopstarz.com/en/full/661811/boyz.jpg"
+  },
+  {
+   "id": "n403",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "DAY6 · A2O LITE · BEBE",
+   "title": "SBS Drama Awards 2026 : Young K, A2O LITE et BEBE sur scène le 31 décembre 🎭",
+   "txt": "La cérémonie, diffusée en direct le 31 décembre à 20 h 50 (heure de Séoul), sera ouverte par BEBE. Young K de DAY6 chantera « Season of Us » et deux titres du groupe, et A2O LITE, qui a débuté en octobre, se produira aussi.",
+   "c": "#a78bfa",
+   "at": "2026-12-28T09:46:21Z",
+   "url": "https://www.soompi.com/article/1900886wpp/day6s-young-k-a2o-lite-and-bebe-to-perform-at-2026-sbs-drama-awards",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/28184600/young-k-a2o-lite-bebe.jpg"
+  },
+  {
+   "id": "n404",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "SBS Entertainment Awards",
+   "title": "SBS Entertainment Awards : les six « Variety Stars » de l’année dévoilés 📺",
+   "txt": "Yu Jae Seok, Lee Seo Jin, Shin Dong Yup, Kim Gura, Jun Hyun Moo et Ji Suk Jin recevront le titre de « Variety Star de l’année ». L’un d’eux repartira aussi avec le Grand Prix, lors de la cérémonie diffusée en direct le 30 décembre.",
+   "c": "#fb7185",
+   "at": "2026-12-28T06:55:03Z",
+   "url": "https://www.soompi.com/article/1900832wpp/2026-sbs-entertainment-awards-announces-daesang-nominees",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/28155452/2026-sbs-entertainment-awards-daesang-1.jpg"
+  },
+  {
+   "id": "n405",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "HYBE",
+   "title": "HYBE fait le point sur ses actions en justice contre les contenus malveillants ⚖️",
+   "txt": "Le 28 décembre, les labels de HYBE ont publié sur Weverse un bilan de leurs démarches juridiques contre les publications malveillantes, le harcèlement et les fausses rumeurs visant leurs artistes. Ils invitent les fans à signaler les abus via le site dédié.",
+   "c": "#38bdf8",
+   "at": "2026-12-28T05:51:50Z",
+   "url": "https://www.soompi.com/article/1900800wpp/hybe-shares-updates-on-legal-action-for-malicious-acts-against-their-artists-2",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/28144154/HYBE-2.jpeg"
   }
  ],
  "dramas": [
