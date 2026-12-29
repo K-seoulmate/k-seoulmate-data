@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T04:41:41.579Z",
+  "updated": "2026-12-29T09:41:34.483Z",
   "poll": {
     "q": "Ton week-end K-pop idéal ? 🎧",
     "o": [
@@ -208,19 +208,6 @@
       "url": "https://www.allkpop.com/video/2026/12/iu-rolls-out-reels-tennis-mv-teaser-ahead-of-her-6th-full-length-album-release",
       "src": "allkpop",
       "img": "https://www.allkpop.com/og-image/upload/2026/12/content/171113/1797523983_.jpg"
-    },
-    {
-      "id": "a43",
-      "kind": "soon",
-      "vtype": "Single album",
-      "artist": "Bae Jin Young",
-      "title": "Bae Jin Young revient en solo le 29 décembre avec le single album « 26 » 💙",
-      "at": "2026-12-29T18:00:00+09:00",
-      "c": "#60a5fa",
-      "txt": "Un an après ses débuts solo d'octobre 2025, Bae Jin Young (ex-Wanna One, CIX) annonce son premier comeback en solo : le single album « 26 » sort le 29 décembre à 18 h (heure de Séoul), avec un premier teaser déjà en ligne. 🎬",
-      "url": "https://soompi.com/article/1898058wpp/bae-jin-young-announces-1st-ever-solo-comeback-with-teaser-for-26",
-      "src": "Soompi",
-      "img": "https://0.soompi.io/wp-content/uploads/2026/12/17125528/Bae-Jin-Young.jpg"
     },
     {
       "id": "a44",
@@ -673,6 +660,58 @@
       "url": "https://www.soompi.com/article/1900800wpp/hybe-shares-updates-on-legal-action-for-malicious-acts-against-their-artists-2",
       "src": "Soompi",
       "img": "https://0.soompi.io/wp-content/uploads/2026/12/28144154/HYBE-2.jpeg"
+    },
+    {
+      "id": "v101",
+      "kind": "video",
+      "vtype": "Single",
+      "artist": "Bae Jin Young",
+      "title": "Bae Jin Young dévoile son single album « 26 » 🎶",
+      "at": "2026-12-29T18:00:00+09:00",
+      "c": "#34d399",
+      "txt": "Le single album « 26 » est sorti le 29 décembre à 18 h à Séoul (10 h à Paris). Un teaser du titre-phare avait été publié dès le 27 décembre sur la chaîne YouTube de l’artiste.",
+      "url": "https://www.youtube.com/results?search_query=Bae+Jin+Young+26+MV",
+      "src": "Recherche YouTube",
+      "img": "https://www.allkpop.com/og-image/upload/2026/12/content/282107/web_data/allkpop_1798510050_bae-26-hdr.jpg"
+    },
+    {
+      "id": "v102",
+      "kind": "video",
+      "vtype": "Single",
+      "artist": "THE BOYZ",
+      "title": "THE BOYZ sortent « Gravity », leur single d’hiver ❄️",
+      "at": "2026-12-28T18:00:00+09:00",
+      "c": "#60a5fa",
+      "txt": "Après leurs concerts « ZENERATION III », THE BOYZ ont dévoilé « Gravity » le 28 décembre à 18 h (heure de Séoul), une ballade d’hiver pensée pour les fans.",
+      "url": "https://www.youtube.com/results?search_query=THE+BOYZ+Gravity+MV",
+      "src": "Recherche YouTube",
+      "img": "https://d.kpopstarz.com/en/full/661811/boyz.jpg"
+    },
+    {
+      "id": "n410",
+      "kind": "news",
+      "vtype": "Coulisses",
+      "artist": "Fin.K.L",
+      "title": "Fin.K.L : Lee Hyori se confie avant le grand retour du groupe 💗",
+      "at": "2026-12-29T08:00:00Z",
+      "c": "#f472b6",
+      "txt": "Lee Hyori a partagé un long message sur le compte du studio de yoga qu’elle dirige, remerciant ses élèves pour leur soutien. Côté Fin.K.L, le show de retrouvailles « NOW FIN.K.L » aura lieu le 21 janvier à l’Arena de Jangchung, à Séoul : leur première rencontre sur scène avec les fans en 22 ans. La série « Fin.K.L Company » démarre le 15 janvier sur KBS2.",
+      "url": "https://www.allkpop.com/article/2026/12/lee-hyori-admits-she-has-been-physically-struggling-ahead-of-finkls-long-awaited-comeback",
+      "src": "allkpop",
+      "img": "https://www.allkpop.com/og-image/upload/2026/12/content/290045/web_data/allkpop_1798523173_lee-hyori-finkl-comeback-hdr.jpg"
+    },
+    {
+      "id": "n411",
+      "kind": "news",
+      "vtype": "Actu",
+      "artist": "BESTie · RESCENE",
+      "title": "SBS Entertainment Awards : BESTie et RESCENE sur scène le 30 décembre 🎤",
+      "at": "2026-12-29T07:00:00Z",
+      "c": "#a78bfa",
+      "txt": "BESTie, dont « Love Condition » remonte les classements 13 ans après sa sortie, et RESCENE, qui reprendra « Pretty Girl » de KARA, se produiront aux SBS Entertainment Awards, en direct le 30 décembre à 20 h 50 (heure de Séoul). Jung Seung Hwan chantera aussi en duo avec Kim So Yeon.",
+      "url": "https://www.allkpop.com/article/2026/12/chart-climbing-bestie-and-rescene-to-perform-at-2026-sbs-entertainment-awards",
+      "src": "allkpop",
+      "img": "https://www.allkpop.com/og-image/upload/2026/12/content/290020/web_data/allkpop_1798521615_rescene-bestie-sbs-awards-hdr.jpg"
     }
   ],
   "dramas": [
