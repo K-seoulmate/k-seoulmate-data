@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:46:38.969Z",
+ "updated": "2026-12-30T16:46:33.358Z",
  "poll": {
   "q": "Quelle sortie de janvier t'attire le plus ? 🎶",
   "o": [
@@ -275,19 +275,6 @@
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/23060342/UNB.jpg"
   },
   {
-   "id": "v95",
-   "kind": "video",
-   "vtype": "MV",
-   "artist": "ALL(H)OURS",
-   "title": "ALL(H)OURS dévoile le MV « White Christmas » (version Street) 🎄",
-   "at": "2026-12-24T17:18:00+09:00",
-   "c": "#ef4444",
-   "txt": "Cadeau de Noël pour les fans : ALL(H)OURS a publié le 24 décembre la version « Street » du MV de sa chanson de fêtes « White Christmas ». Le groupe l'aurait tourné dans un lieu décoré pendant ses activités au Japon, en tenues décontractées. Le groupe prépare aussi sa tournée nord-américaine « RISE UP » en janvier 2027.",
-   "url": "https://www.youtube.com/results?search_query=ALL(H)OURS+White+Christmas+Street+MV",
-   "src": "Recherche YouTube",
-   "img": "https://images.khan.co.kr/article/2026/12/24/news-p.v1.20261224.2e2e9a96e2ef4d6eaa22623b9d5d25f5_P1.jpg"
-  },
-  {
    "id": "m-live-oceanfromtheblue-paris",
    "kind": "live",
    "vtype": "Concert",
@@ -311,18 +298,6 @@
    "url": "https://www.youtube.com/watch?v=GxnKvB1MRms",
    "src": "YouTube",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/25182412/hoshi-tteokbokki.jpg"
-  },
-  {
-   "id": "v98",
-   "kind": "video",
-   "vtype": "Single",
-   "artist": "tripleS",
-   "title": "tripleS dévoile « Lit Pop » 🪩",
-   "at": "2026-12-25T14:00:00+09:00",
-   "c": "#f97316",
-   "txt": "tripleS a sorti le single digital « Lit Pop » le 25 décembre à 14 h (heure de Séoul). Un cadeau de Noël à écouter et à regarder sur la chaîne officielle.",
-   "url": "https://www.youtube.com/watch?v=twH-miruUPY",
-   "src": "YouTube"
   },
   {
    "id": "v99",
@@ -646,6 +621,45 @@
    "url": "https://www.youtube.com/results?search_query=MODYSSEY+Winter+After+Winter+MV",
    "src": "Recherche YouTube",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/261823/1798327427-image.png"
+  },
+  {
+   "id": "n431",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "EXO",
+   "title": "EXO : SM confirme le départ de Chen, Baekhyun et Xiumin le 8 janvier 2027",
+   "at": "2026-12-30T03:15:03Z",
+   "c": "#f472b6",
+   "txt": "Le 30 décembre, SM Entertainment a annoncé que Chen, Baekhyun et Xiumin ne feront plus partie d’EXO à partir du 8 janvier 2027, date de fin de leurs contrats. L’utilisation des noms EXO et EXO-CBX prend fin au même moment. EXO continue avec six membres : Suho, Chanyeol, D.O., Kai, Sehun et Lay. Un désaccord sur les frais de répartition des revenus avait déjà été rapporté par les médias coréens.",
+   "url": "https://www.koreatimes.co.kr/entertainment/20261230/sm-says-chen-baekhyun-and-xiumin-will-no-longer-be-exo-members-in-2027",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/30/8ab49c48-7d65-48c8-8d7d-19df94f244fc.jpg"
+  },
+  {
+   "id": "n432",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ILLIT",
+   "title": "ILLIT : le girl group K-pop le plus écouté sur Spotify en 2026 🎧",
+   "at": "2026-12-30T14:40:00Z",
+   "c": "#60a5fa",
+   "txt": "ILLIT se classe 5e des artistes K-pop les plus écoutés de l’année sur Spotify, la meilleure place pour un girl group K-pop. Le groupe est aussi 6e au classement mondial 2026 de TikTok, et « It’s Me » est 16e du classement annuel de streaming d’Oricon. « Magnetic » a dépassé les 900 millions d’écoutes sur Spotify en octobre 💜",
+   "url": "https://www.allkpop.com/article/2026/12/illit-become-spotifys-most-streamed-k-pop-girl-group-of-2026-ranking-no-5-overall",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/300112/web_data/_1798611150_il-hdr.jpg"
+  },
+  {
+   "id": "cl-20261230",
+   "kind": "news",
+   "vtype": "Classement",
+   "artist": "K-Seoulmate",
+   "title": "Classements de la semaine : Stray Kids bondit au Billboard 200 📈",
+   "at": "2026-12-30T07:00:00Z",
+   "c": "#2dd4bf",
+   "txt": "• Stray Kids · « This & That » : n°46 au Billboard 200 (n°115 la semaine précédente)\n• KATSEYE · « WILD » : n°37 au Billboard 200\n• TXT · « PERFECT STORM » : n°124 au Billboard 200, n°2 au classement World Albums\n• BTS · ARIRANG : n°82 au Billboard 200, 40e semaine\n• KATSEYE · « Animal » : n°70 au Billboard Hot 100, 22e semaine d’affilée",
+   "url": "https://www.allkpop.com/article/2026/12/stray-kids-jump-69-spots-on-billboard-200-as-katseye-and-txt-also-climb",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/300325/web_data/_1798619179_sk-hdr.jpg"
   }
  ],
  "dramas": [
