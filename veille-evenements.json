@@ -409,22 +409,19 @@
    "cle": "https://www.jds.fr/artistes/k-pop-live-32683_N|K-Pop Live Bar-le-Duc (hors pôles)|2027-04-24",
    "statut": "refuse",
    "vu": "2026-12-29"
+  },
+  {
+   "cle": "https://www.ldlcarena.com/evenement/ateez-lyon-avril-2027/|ATEEZ 5 avril – LDLC Arena (2e date non confirmée, sources contradictoires)|2027-04-05",
+   "statut": "refuse",
+   "vu": "2026-12-30"
+  },
+  {
+   "cle": "https://www.tickettailor.com/events/officialkeventsfr|OfficialKEvents KPOP nights fév. 2027 Lyon/Toulouse/Aix/Paris (soirées club, 18+ probable)|2027-02-12",
+   "statut": "refuse",
+   "vu": "2026-12-30"
   }
  ],
  "candidats": [
-  {
-   "id": "v-20261215-1",
-   "city": "Paris",
-   "by": "Association ACTISCE – Centre Paris Anim' Hautefeuille",
-   "title": "Cours de danse K-pop au Centre Paris Anim' Hautefeuille",
-   "type": "cours",
-   "date": "2026-12-16",
-   "time": "18:00",
-   "venue": "Centre Paris Anim' – Antenne Hautefeuille, 19 rue Hautefeuille, Paris 6e",
-   "price": "selon quotient familial",
-   "desc": "Envie d'apprendre les chorés de tes groupes préférés ? Ce cours K-pop a lieu chaque mercredi (hors vacances scolaires) jusqu'en juin 2027 : 17h-18h pour les 9-14 ans, 18h-19h30 pour les 12 ans et plus, tous niveaux. Inscription en ligne ou par téléphone.",
-   "url": "https://www.paris.fr/activites/k-pop-124819"
-  },
   {
    "id": "v-20261217-1",
    "city": "Nantes",
