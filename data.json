@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:42:00.071Z",
+ "updated": "2026-12-31T16:46:31.109Z",
  "poll": {
   "q": "Team danse ou team voix ? 💃🎤",
   "o": [
@@ -584,19 +584,6 @@
    "img": "https://d.kpopstarz.com/en/full/1727748/tws-soda-soda-performance-film.jpg"
   },
   {
-   "id": "n430",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "IU",
-   "title": "IU : KBS juge le titre « Good Girl Recipe » inapte à la diffusion 📺",
-   "at": "2026-12-30T06:00:00Z",
-   "c": "#f472b6",
-   "txt": "Le 30 décembre, KBS a classé le titre principal « Good Girl Recipe » d'IU comme inapte à la diffusion à cause de certaines paroles (langage familier et expressions jugées vulgaires). Il pourra passer à l'antenne si les paroles signalées sont modifiées et validées lors d'un nouvel examen. Les 11 autres titres de son 6e album « Unknown Person » ont été approuvés. L'album sort toujours le 4 janvier à 18 h (heure de Séoul) 💜",
-   "url": "https://www.allkpop.com/article/2026/12/ius-title-track-good-girl-recipe-deemed-unfit-for-broadcast-by-kbs-over-profanity",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/300324/web_data/_1798619070_iu-hdr.jpg"
-  },
-  {
    "id": "v104",
    "kind": "video",
    "vtype": "Single",
@@ -753,17 +740,30 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/310019/web_data/_1798694369_ae-hdr.jpg"
   },
   {
-   "id": "n454",
+   "id": "n460",
    "kind": "news",
    "vtype": "Actu",
    "artist": "BTS",
-   "title": "BTS : « ARIRANG » clôt un mois de folie à Singapour 💜",
-   "at": "2026-12-31T05:20:00Z",
+   "title": "BTS termine 2026 avec 4,83 millions de fans sur 77 concerts complets 💜",
+   "at": "2026-12-31T05:34:03Z",
    "c": "#c084fc",
-   "txt": "La campagne « BTS THE CITY ARIRANG - SINGAPORE » s'achève ce 31 décembre après un mois d'animations avec 37 partenaires : lieux illuminés en rouge, « ARIRANG RUN » à Sentosa et quatre concerts au National Stadium. Des feux d'artifice continuent à Resorts World Sentosa jusqu'au 2 janvier.",
-   "url": "https://www.allkpop.com/article/2026/12/bts-wrap-up-month-long-singapore-takeover-as-3000-fans-run-to-arirang",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/301914/web_data/_1798676094_c-hdr.jpg"
+   "txt": "La tournée mondiale « ARIRANG » de BTS a réuni 4,83 millions de fans lors de 77 concerts à guichets fermés dans 30 villes, selon l’agence BigHit Music. À Kuala Lumpur, environ 92 000 personnes par soir ont assisté aux concerts, égalant le record par concert établi à Paris en juillet. Les derniers shows de 2026 ont lieu à Jakarta, et la tournée, prévue sur 97 dates dans 35 villes, reprend en février à Melbourne et Sydney.",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261231/bts-world-tour-draws-483-mil-fans-across-77-sold-out-shows-this-year",
+   "src": "The Korea Times",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/31/c74b3bd7-367e-45ab-856f-71e6efaea590.jpg"
+  },
+  {
+   "id": "n461",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "IU",
+   "title": "IU modifie les paroles de « Good Girl Recipe » après l’avis de KBS 🎤",
+   "at": "2026-12-31T01:44:00Z",
+   "c": "#f472b6",
+   "txt": "Après la décision de KBS jugeant le titre inapte à la diffusion pour ses paroles, l’agence Edam Entertainment a confirmé que les paroles en question ont été modifiées. L’album « Unknown Person », qui contient le titre, sort lundi 4 janvier. Le détail des passages changés n’a pas été précisé.",
+   "url": "https://www.koreajoongangdaily.com/entertainment/iu-revises-lyrics-to-upcoming-single-after-kbs-deems-it-unfit-for-broadcast/13048645",
+   "src": "Korea JoongAng Daily",
+   "img": "https://image.koreajoongangdaily.com/13048656.jpg?imageId=13048656&x=0&y=9.76&cropw=100&croph=80.48&panox=0&panoy=9.76&panow=100&panoh=80.48&width=1200&height=683"
   }
  ],
  "dramas": [
