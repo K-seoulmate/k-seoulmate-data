@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:41:34.904Z",
+ "updated": "2026-12-31T09:42:00.071Z",
  "poll": {
   "q": "Team danse ou team voix ? 💃🎤",
   "o": [
@@ -699,6 +699,71 @@
    "url": "https://www.allkpop.com/article/2026/12/hybe-picked-as-preferred-bidder-for-company-behind-baeksang-and-golden-disc-awards",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/302233/web_data/_1798688031_hb-hdr.jpg"
+  },
+  {
+   "id": "n450",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "Jaehyun (NCT)",
+   "title": "Jaehyun (NCT) annonce sa première tournée solo en Asie 🎤",
+   "at": "2026-12-31T05:57:05Z",
+   "c": "#f472b6",
+   "txt": "Jaehyun lance « NO.001 : STEREO. », sa première tournée solo, avec deux dates à Séoul (KSPO DOME) les 13 et 14 mars 2027. Elle continue ensuite avec 11 concerts au total dans plusieurs villes d'Asie : Kuala Lumpur, Macao, Bangkok, Jakarta, Hong Kong, Tokyo et Kaohsiung. Son deuxième album solo est prévu le 25 janvier 2027. La billetterie de Séoul ouvre le 8 janvier.",
+   "url": "https://www.soompi.com/article/1901763wpp/ncts-jaehyun-announces-first-solo-concert-tour-in-asia-new-album-release-date",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/31145645/jaehyun-solo-con-1.jpg"
+  },
+  {
+   "id": "n451",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "IU",
+   "title": "IU termine l'année par des dons de 300 millions de wons à six organisations 💜",
+   "at": "2026-12-31T05:12:28Z",
+   "c": "#a78bfa",
+   "txt": "Sous le nom « IUENA », IU a partagé 300 millions de wons à parts égales entre six organisations. Les dons soutiennent notamment des implants cochléaires, des livraisons de lait pour des seniors isolés, des fournitures pour des femmes sans abri et des enfants atteints de cancer. Ce geste s'ajoute à ses autres dons de 2026.",
+   "url": "https://www.soompi.com/article/1901758wpp/iu-makes-generous-year-end-donations-to-6-organizations",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/31141041/iu-2026-6.jpg"
+  },
+  {
+   "id": "n452",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "N.Flying",
+   "title": "N.Flying : Kim Jae Hyun absent du Billboard Korea NIGHT : COUNTDOWN 🤍",
+   "at": "2026-12-31T06:16:54Z",
+   "c": "#38bdf8",
+   "txt": "FNC Entertainment a annoncé que Kim Jae Hyun ne participera pas au concert de ce soir parce qu'il ne se sent pas bien. Les quatre autres membres de N.Flying monteront sur scène sans lui. L'agence s'est excusée pour l'annonce tardive et dit privilégier sa santé et sa récupération.",
+   "url": "https://www.soompi.com/article/1901769wpp/n-flyings-kim-jae-hyun-to-sit-out-billboard-korea-night-countdown-due-to-health",
+   "src": "Soompi",
+   "img": "https://0.soompi.io/wp-content/uploads/2026/12/31151645/n-flying-kim-jae-hyun-1.jpg"
+  },
+  {
+   "id": "n453",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "aespa",
+   "title": "aespa clôt 2026 avec un 8e million de ventes 🎉",
+   "at": "2026-12-31T08:40:00Z",
+   "c": "#818cf8",
+   "txt": "Le 2e album d'aespa, « LEMONADE », dépasse le million d'exemplaires : c'est leur 8e disque à franchir ce cap. Son titre principal a débuté n°50 au classement mondial de Spotify avec 2 189 171 streams, leur meilleur début sur la plateforme, et l'album a atteint la 9e place du Billboard 200. La tournée « SYNK : COMPLæXITY » reprend à Manchester le 14 janvier 2027.",
+   "url": "https://www.allkpop.com/article/2026/12/aespa-close-2026-with-eighth-million-seller-and-highest-spotify-debut-of-their-career",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/310019/web_data/_1798694369_ae-hdr.jpg"
+  },
+  {
+   "id": "n454",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "BTS",
+   "title": "BTS : « ARIRANG » clôt un mois de folie à Singapour 💜",
+   "at": "2026-12-31T05:20:00Z",
+   "c": "#c084fc",
+   "txt": "La campagne « BTS THE CITY ARIRANG - SINGAPORE » s'achève ce 31 décembre après un mois d'animations avec 37 partenaires : lieux illuminés en rouge, « ARIRANG RUN » à Sentosa et quatre concerts au National Stadium. Des feux d'artifice continuent à Resorts World Sentosa jusqu'au 2 janvier.",
+   "url": "https://www.allkpop.com/article/2026/12/bts-wrap-up-month-long-singapore-takeover-as-3000-fans-run-to-arirang",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/301914/web_data/_1798676094_c-hdr.jpg"
   }
  ],
  "dramas": [
