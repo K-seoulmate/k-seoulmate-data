@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T16:46:33.358Z",
+ "updated": "2026-12-31T04:41:34.904Z",
  "poll": {
-  "q": "Quelle sortie de janvier t'attire le plus ? 🎶",
+  "q": "Team danse ou team voix ? 💃🎤",
   "o": [
-   "IU · 6e album (4 janvier) 💜",
-   "The Wind · « Second Wind » (5 janvier) 🌬️",
-   "ZEROBASEONE · « Fine Control » (18 janvier) 🔥",
-   "Lee Know · « KNOW » (19 janvier) 🐺"
+   "Team danse 💃",
+   "Team voix 🎤",
+   "Team rap 🔥",
+   "Team visuel ✨"
   ]
  },
  "events": [
@@ -234,19 +234,6 @@
    "url": "https://www.allkpop.com/video/2026/12/stray-kids-lee-know-unveils-know-solo-debut-trailer-featuring-special-guest",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221116/1797956175_.jpg"
-  },
-  {
-   "id": "cl-20261223",
-   "kind": "news",
-   "vtype": "Classement",
-   "artist": "K-Seoulmate",
-   "title": "Classements de la semaine : BTS toujours présent au Billboard 📈",
-   "at": "2026-12-22T23:00:00Z",
-   "c": "#2dd4bf",
-   "txt": "• BTS · ARIRANG : n°81 au Billboard 200 (classement daté du 26 déc.), 39e semaine d'affilée\n• BTS · « SWIM » : n°65 au Billboard Global 200\n• CODE KUNST feat. Jung Kook · « Love is Blind » : n°53 au Billboard Global 200\n• « SWIM » : n°32 au Billboard Global Excl. US\n• « Love is Blind » : n°22 au Billboard Global Excl. US",
-   "url": "https://www.allkpop.com/article/2026/12/btss-arirang-hits-39-straight-weeks-on-billboard-200-after-no-1-debut",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/221743/web_data/allkpop_1797979465_bts-arirang-hdr.jpg"
   },
   {
    "id": "a46",
@@ -660,6 +647,58 @@
    "url": "https://www.allkpop.com/article/2026/12/stray-kids-jump-69-spots-on-billboard-200-as-katseye-and-txt-also-climb",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/300325/web_data/_1798619179_sk-hdr.jpg"
+  },
+  {
+   "id": "v105",
+   "kind": "video",
+   "vtype": "Single",
+   "artist": "Joshua (SEVENTEEN)",
+   "title": "Joshua (SEVENTEEN) sort le MV de « 24hours » pour son anniversaire 🎂",
+   "at": "2026-12-30T01:00:00+09:00",
+   "c": "#60a5fa",
+   "txt": "Le 30 décembre, jour de son anniversaire, Joshua de SEVENTEEN a dévoilé le single « 24hours » et son MV. Cette ballade pop acoustique, portée par la guitare et de douces harmonies, suit les émotions d’une personne pendant les 24 heures qui suivent une rupture. Le titre a été réalisé en collaboration avec NetEase Cloud Music.",
+   "url": "https://www.youtube.com/watch?v=X4gIf07OH_s",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/291824/web_data/allkpop_1798586689_joshua-24hours-hdr.jpg"
+  },
+  {
+   "id": "n440",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "ablume (ex-FIFTY FIFTY)",
+   "title": "ablume annonce un mini-album pour le premier semestre 2027 💫",
+   "at": "2026-12-31T03:00:00Z",
+   "c": "#f472b6",
+   "txt": "Saena, Sio et Aran, trio connu sous le nom d’ablume (ex-FIFTY FIFTY), préparent un mini-album pour la première moitié de 2027, après 14 mois sans actualité. Leur agence, MASSIVE E&C, s’est excusée pour ce long silence. Ce sera leur premier retour sans le producteur Ahn Sung Il. Le litige avec leur ancienne agence ATTRAKT se poursuit.",
+   "url": "https://www.allkpop.com/article/2026/12/former-fifty-fifty-trio-ablume-announce-2027-comeback-as-agency-apologizes-for-14-month-hiatus",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/301839/web_data/_1798674130_a-hdr.jpg"
+  },
+  {
+   "id": "n441",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "n Moi (Jellyfish)",
+   "title": "n Moi : Jellyfish dévoile les cinq membres de son nouveau girl group 🚗",
+   "at": "2026-12-31T02:40:00Z",
+   "c": "#a78bfa",
+   "txt": "Jellyfish Entertainment a publié le 29 décembre des trailers individuels qui révèlent les noms des cinq membres de n Moi : Yuon, Natalie, Serin, Tiya et Nara. Les images prolongent le concept sur le thème de la voiture du premier teaser. Le groupe débutera en janvier 2027 et sera le premier girl group de l’agence depuis gugudan.",
+   "url": "https://www.allkpop.com/article/2026/12/jellyfishs-new-girl-group-n-moi-introduce-all-five-members-ahead-of-january-debut",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/301835/web_data/_1798673750_m-hdr.jpg"
+  },
+  {
+   "id": "n442",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "HYBE",
+   "title": "HYBE choisi comme repreneur privilégié de la société des Baeksang et des Golden Disc 🏆",
+   "at": "2026-12-31T04:00:00Z",
+   "c": "#fb923c",
+   "txt": "Selon allkpop, HYBE serait le candidat retenu en priorité pour racheter HLL JoongAng, la société qui organise les Baeksang Arts Awards et les Golden Disc Awards. Le prix et la structure de l’accord ne sont pas encore fixés. Il faut encore un contrat final et l’accord du tribunal des faillites avant que la vente puisse être conclue.",
+   "url": "https://www.allkpop.com/article/2026/12/hybe-picked-as-preferred-bidder-for-company-behind-baeksang-and-golden-disc-awards",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/302233/web_data/_1798688031_hb-hdr.jpg"
   }
  ],
  "dramas": [
