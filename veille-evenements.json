@@ -1,574 +1,607 @@
 {
- "vus": [
-  {
-   "cle": "https://www.zenithdelille.com/en/event/k-pop-forever/|K-POP Forever – le show au Zénith de Lille|2026-12-22",
-   "statut": "propose",
-   "vu": "2026-11-28"
-  },
-  {
-   "cle": "https://www.ldlcarena.com/evenement/k-pop-forever-lyon-decembre-2026/|K-Pop Forever ! à la LDLC Arena|2026-12-27",
-   "statut": "propose",
-   "vu": "2026-11-28"
-  },
-  {
-   "cle": "https://www.koreantoursfestival.com/|Korean Tours Festival – 3e édition|2027-02-26",
-   "statut": "propose",
-   "vu": "2026-11-28"
-  },
-  {
-   "cle": "https://www.44dansestudio.com/stages-intensifs-k-pop/|Stage intensif K-pop (week-end)|2027-03-06",
-   "statut": "propose",
-   "vu": "2026-11-28"
-  },
-  {
-   "cle": "https://www.kpopisforcoolkids.com/event-details/ive-5th-anniversary-2-au-3-decembre-2026|IVE 5th Anniversary – fan-event au Kick Café|2026-12-02",
-   "statut": "publie",
-   "vu": "2026-11-29"
-  },
-  {
-   "cle": "https://www.kpopisforcoolkids.com/event-details/sunghoon-niki-birthdays-5-au-6-decembre-2026|SUNGHOON & NIKI (ENHYPEN) – Birthdays au Kick Café|2026-12-05",
-   "statut": "publie",
-   "vu": "2026-11-29"
-  },
-  {
-   "cle": "https://www.kpopisforcoolkids.com/event-details/newbeat-1er-idol-barista-a-paris-lundi-14-decembre-2026|NEWBEAT – 1er idol barista à Paris|2026-12-14",
-   "statut": "publie",
-   "vu": "2026-11-29"
-  },
-  {
-   "cle": "https://altselection.ouest-france.fr/seventeen-enhypen-txt-illit-hybe-ouvre-une-boutique-a-paris-juste-avant-noel/|Holiday House : pop-up HYBE MUSIC GROUP à la Fnac Ternes|2026-12-17",
-   "statut": "publie",
-   "vu": "2026-11-29"
-  },
-  {
-   "cle": "https://www.coree-culture.org/?lang=fr|K-Zone – espace K-lifestyle au Centre Culturel Coréen|2026-12-01",
-   "statut": "publie",
-   "vu": "2026-11-29"
-  },
-  {
-   "cle": "https://billetterie-indigo-productions.tickandlive.com/reserver/k-pop-forever/144536|K-Pop Forever ! à l'Arkéa Arena|2026-12-13",
-   "statut": "propose",
-   "vu": "2026-11-30"
-  },
-  {
-   "cle": "https://www.fnacspectacles.com/en/event/k-pop-forever-tournee-zenith-de-nantes-metropole-21054301/|K-Pop Forever ! au Zénith de Nantes|2026-12-14",
-   "statut": "propose",
-   "vu": "2026-11-30"
-  },
-  {
-   "cle": "https://www.frequence-sud.fr/art-113805-k-pop_forever___marseille|K-Pop Forever ! au Dôme de Marseille|2026-12-28",
-   "statut": "propose",
-   "vu": "2026-11-30"
-  },
-  {
-   "cle": "https://spectacles.bleucitron.net/reserver/k-pop-forever-zenith-toulouse/8289|K-Pop Forever ! au Zénith de Toulouse|2026-12-29",
-   "statut": "propose",
-   "vu": "2026-11-30"
-  },
-  {
-   "cle": "https://www.jds.fr/montpellier/spectacles/k-pop-forever-tournee-1279465_A|K-Pop Forever ! au Zénith Sud|2026-12-30",
-   "statut": "propose",
-   "vu": "2026-11-30"
-  },
-  {
-   "cle": "https://www.zenith-strasbourg.fr/evenement/k-pop-sensations/|K-Pop Sensations au Zénith de Strasbourg|2027-03-05",
-   "statut": "propose",
-   "vu": "2026-11-30"
-  },
-  {
-   "cle": "https://www.zenith-de-rouen.com/evenement/k-pop-sensations/|K-Pop Sensations au Zénith de Rouen|2027-03-07",
-   "statut": "propose",
-   "vu": "2026-11-30"
-  },
-  {
-   "cle": "https://www.explorenicecotedazur.com/en/event/k-pop-forever/|K-Pop Forever ! au Palais Nikaïa|2027-03-16",
-   "statut": "propose",
-   "vu": "2026-11-30"
-  },
-  {
-   "cle": "https://www.kpopisforcoolkids.com/event-details/mcnd-concert-event-8-au-9-decembre-2026|MCND Concert Event – fan-event au Kick Café|2026-12-08",
-   "statut": "propose",
-   "vu": "2026-12-01"
-  },
-  {
-   "cle": "https://www.kpopisforcoolkids.com/event-details/kisu-idol-barista-a-paris-mardi-8-decembre-2026|KISU Idol Barista à Paris|2026-12-08",
-   "statut": "propose",
-   "vu": "2026-12-01"
-  },
-  {
-   "cle": "https://www.kpopisforcoolkids.com/event-details/verivery-concert-event-10-au-11-decembre-2026|VERIVERY Concert Event – fan-event au Kick Café|2026-12-10",
-   "statut": "propose",
-   "vu": "2026-12-01"
-  },
-  {
-   "cle": "https://www.kpopisforcoolkids.com/event-details/kim-seokjin-birthday-18-au-20-decembre-2026|KIM SEOKJIN (BTS) Birthday au Kick Café|2026-12-18",
-   "statut": "propose",
-   "vu": "2026-12-01"
-  },
-  {
-   "cle": "https://www.kpopisforcoolkids.com/event-details/kim-tae-hyung-birthday-28-au-30-decembre-2026|KIM TAE-HYUNG (V, BTS) Birthday au Kick Café|2026-12-28",
-   "statut": "propose",
-   "vu": "2026-12-01"
-  },
-  {
-   "cle": "https://cultucoree.fr/event/boutique-ephemere-de-noel-coreenne-a-saint-brieuc/|Boutique éphémère de Noël coréenne à Saint-Brieuc|2026-12-01",
-   "statut": "propose",
-   "vu": "2026-12-01"
-  },
-  {
-   "cle": "https://dlgaming.fr/d-awards-2027-a-paris-la-premiere-ceremonie-k-pop-en-europe-aura-lieu-en-janvier-idA4786.html|D Awards Paris 2027 – première cérémonie K-pop en Europe|2027-01-15",
-   "statut": "propose",
-   "vu": "2026-12-02"
-  },
-  {
-   "cle": "https://shotgun.live/fr/festivals/marche-de-noel-coreen|Marché de Noël coréen – Village Coréen|2026-12-06",
-   "statut": "propose",
-   "vu": "2026-12-03"
-  },
-  {
-   "cle": "https://www.accorarena.com/fr/programmation/2026-27-aespa-live-toursynkcomplaexity--ccab2|aespa LIVE TOUR – SYNK : COMPLAEXITY à l'Accor Arena|2027-02-02",
-   "statut": "propose",
-   "vu": "2026-12-03"
-  },
-  {
-   "cle": "https://www.fnacspectacles.com/event/k-pop-forever-tournee-la-seine-musicale-boulogne-billancourt-21076318/|K-Pop Forever ! à La Seine Musicale|2026-12-18",
-   "statut": "propose",
-   "vu": "2026-12-03"
-  },
-  {
-   "cle": "https://billetterie-indigo-productions.tickandlive.com/tournee/k-pop-forever|K-Pop Forever ! au Liberté de Rennes|2026-12-12",
-   "statut": "propose",
-   "vu": "2026-12-04"
-  },
-  {
-   "cle": "https://label-ln.trium.fr/fr/t/-/event/64762|K-Pop Forever au Zénith de Dijon|2026-12-20",
-   "statut": "propose",
-   "vu": "2026-12-04"
-  },
-  {
-   "cle": "https://www.parisladefense.com/en/news/events/enhyphen-concert-paris-defense-arena-saturday-february-27-2027|ENHYPEN en concert à la Plenitude Arena|2027-02-27",
-   "statut": "propose",
-   "vu": "2026-12-05"
-  },
-  {
-   "cle": "https://www.jds.fr/lyon/spectacles/spectacle-musical/k-pop-shadow-hunters-tournee-1387898_A|K-Pop Shadow Hunters (Lyon)|2027-01-03",
-   "statut": "refuse",
-   "vu": "2026-12-05"
-  },
-  {
-   "cle": "https://shotgun.live/events/newbeat-break-the-sound-paris|NEWBEAT – Break The Sound à Paris|2026-12-15",
-   "statut": "propose",
-   "vu": "2026-12-06"
-  },
-  {
-   "cle": "https://shotgun.live/events/ntx-2027-europe-tour-x-connect-paris|NTX – 2027 Europe Tour « X:Connect » à Paris|2027-01-20",
-   "statut": "propose",
-   "vu": "2026-12-06"
-  },
-  {
-   "cle": "https://www.jds.fr/paris/concerts/pop-folk/2026-verivery-concert-give-me-five-keep-that-vibe-europe-1717238_A|VERIVERY – Give Me Five, Keep That Vibe (Europe) au Bataclan|2026-12-11",
-   "statut": "propose",
-   "vu": "2026-12-06"
-  },
-  {
-   "cle": "https://www.jds.fr/paris/concerts/pop-folk/evnne-fan-concert-one-take-europe-1787456_A|EVNNE – fan-concert « One Take » Europe au Bataclan|2027-02-14",
-   "statut": "propose",
-   "vu": "2026-12-06"
-  },
-  {
-   "cle": "https://www.ticketmaster.fr/fr/manifestation/k-pop-forever-billet/idmanif/653406/idtier/27206069|K-Pop Forever ! au Zénith de Toulon|2027-03-17",
-   "statut": "propose",
-   "vu": "2026-12-06"
-  },
-  {
-   "cle": "https://www.fnacspectacles.com/en/event/k-pop-forever-tournee-zenith-de-saint-etienne-21475047/|K-Pop Forever ! au Zénith de Saint-Étienne|2027-03-18",
-   "statut": "propose",
-   "vu": "2026-12-06"
-  },
-  {
-   "cle": "https://agenda-des-sorties.com/detail.php?id=337520|K-Pop Forever ! à Tours|2027-03-09",
-   "statut": "propose",
-   "vu": "2026-12-06"
-  },
-  {
-   "cle": "https://billetterie-lesdernierscouches.tickandlive.com/reserver/k-pop-forever/153681|K-Pop Sensations au Zénith d'Auvergne|2027-03-11",
-   "statut": "propose",
-   "vu": "2026-12-08"
-  },
-  {
-   "cle": "https://www.fnacspectacles.com/event/justb-k-pop-rave-2027-europe-tour-le-bataclan-22391402/|JUSTB – K-POP Rave 2027 Europe Tour|2027-02-26",
-   "statut": "propose",
-   "vu": "2026-12-08"
-  },
-  {
-   "cle": "https://www.paris.fr/activites/k-pop-123396|K-pop – cours hebdo Paris Anim' Oudiné|2026-12-16",
-   "statut": "propose",
-   "vu": "2026-12-10"
-  },
-  {
-   "cle": "https://www.helloasso.com/associations/dance-club-de-voiron/evenements/saison-2026-2027-stages-de-k-pop-avec-jessis|Stages K-pop Voiron/Coublevie|2026-12-12",
-   "statut": "refuse",
-   "vu": "2026-12-10"
-  },
-  {
-   "cle": "https://www.tickettailor.com/events/officialkeventsfr/|OfficialKEvents KPOP night (18+)|2026",
-   "statut": "refuse",
-   "vu": "2026-12-10"
-  },
-  {
-   "cle": "https://75.agendaculturel.fr/concert/k-pop-sensations.html|K-Pop Sensations au Zénith de Paris La Villette|2027-03-14",
-   "statut": "propose",
-   "vu": "2026-12-11"
-  },
-  {
-   "cle": "https://www.jds.fr/artistes/k-pop-superstars-32505_N|K-Pop Superstars au Zénith d'Amiens|2027-03-21",
-   "statut": "propose",
-   "vu": "2026-12-11"
-  },
-  {
-   "cle": "https://www.fnacspectacles.com/event/d-awards-after-le-nama-22206393/|D-Awards After – Le Nama Paris (cérémonie D Awards annulée le 8/12, statut incertain)|2027-01-17",
-   "statut": "refuse",
-   "vu": "2026-12-11"
-  },
-  {
-   "cle": "https://www.cenon.fr/a-la-une/agenda/stage-de-urban-dance-kpop-house-shuflfe-mois-de-la-danse-2027|Stage de danse K-pop – Mois de la danse 2027 (Cenon)|2027-01-16",
-   "statut": "propose",
-   "vu": "2026-12-12"
-  },
-  {
-   "cle": "https://www.visiterlyon.com/sortir/l-agenda/musique-concerts/ateez|ATEEZ – World Tour 2027 « ZERO TO ALL » à la LDLC Arena|2027-04-04",
-   "statut": "propose",
-   "vu": "2026-12-12"
-  },
-  {
-   "cle": "https://www.paris.fr/activites/k-pop-124819|K-pop – cours hebdo Paris Anim' Hautefeuille|2026-12-16",
-   "statut": "propose",
-   "vu": "2026-12-15"
-  },
-  {
-   "cle": "https://www.123seollal.com|1,2,3 Seollal Lille (dates provisoires non confirmées)|2027-01-16",
-   "statut": "refuse",
-   "vu": "2026-12-15"
-  },
-  {
-   "cle": "https://www.44dansestudio.com/event/stage-progressif-k-pop-8/|Stage progressif K-Pop (Nantes)|2027-01-31",
-   "statut": "propose",
-   "vu": "2026-12-17"
-  },
-  {
-   "cle": "https://cultucoree.fr/event/d-awards-2027-paris/|D Awards Paris 2027 (annulé, selon Cultu'Corée)|2027-01-15",
-   "statut": "refuse",
-   "vu": "2026-12-17"
-  },
-  {
-   "cle": "https://www.bataclan.fr/evenement/adela_2027-01-22_en|Adéla – Red Bottoms Tour (artiste non K-pop)|2027-01-22",
-   "statut": "refuse",
-   "vu": "2026-12-19"
-  },
-  {
-   "cle": "https://www.jds.fr/artistes/wild-wild-27324_N|WILD WILD (spectacle de danse, pas K-pop)|2027-03-08",
-   "statut": "refuse",
-   "vu": "2026-12-19"
-  },
-  {
-   "cle": "https://www.eventbrite.co.uk/e/oceanfromtheblue-back-to-blue-europe-tour-2027-paris-tickets-1999948061489|OCEANFROMTHEBLUE – Back To Blue à La Bellevilloise (non vérifié)|2027-03-14",
-   "statut": "refuse",
-   "vu": "2026-12-19"
-  },
-  {
-   "cle": "https://www.jds.fr/paris/foires-et-salons/foires/korea-expo-paris-853230_A|Korea Expo Paris 2027 (17-19 juin, hors fenêtre 4 mois)|2027-06-17",
-   "statut": "refuse",
-   "vu": "2026-12-20"
-  },
-  {
-   "cle": "https://www.jds.fr/marseille/foires-et-salons/foires/japan-expo-sud-marseille-170837_A|Japan Expo Sud 2027 (date non confirmée)|2027-02",
-   "statut": "refuse",
-   "vu": "2026-12-20"
-  },
-  {
-   "cle": "https://shotgun.live/fr/festivals/stray-kids-corner|Stray Kids Évent – journée fan à Paris (Koree Event)|2027-01-17",
-   "statut": "propose",
-   "vu": "2026-12-21"
-  },
-  {
-   "cle": "https://www.provenceguide.com/fetes-et-manifestations/avignon/k-pop-live/provence-8060710-1.html|K-Pop Live à Confluence Spectacles (Avignon)|2027-04-17",
-   "statut": "propose",
-   "vu": "2026-12-22"
-  },
-  {
-   "cle": "https://www.jds.fr/bordeaux/concerts/k-pop-live-1761320_A|K-Pop Live au Pin Galant (Mérignac) – hors fenêtre 4 mois|2027-05-06",
-   "statut": "refuse",
-   "vu": "2026-12-22"
-  },
-  {
-   "cle": "https://75.agendaculturel.fr/concert/kpop-night.html|Kpop Night au Dôme de Paris – hors fenêtre 4 mois|2027-05-05",
-   "statut": "refuse",
-   "vu": "2026-12-22"
-  },
-  {
-   "cle": "https://www.jds.fr/toulouse/concerts/k-pop-live-1761062_A|K-Pop Live à Muret – hors fenêtre 4 mois|2027-05-07",
-   "statut": "refuse",
-   "vu": "2026-12-22"
-  },
-  {
-   "cle": "https://www.visiterlyon.com/sortir/l-agenda/foires-et-salons/japan-touch-haru-geek-touch|Japan Touch Haru Lyon (culture japonaise uniquement, hors fenêtre)|2027-04-24",
-   "statut": "refuse",
-   "vu": "2026-12-22"
-  },
-  {
-   "cle": "https://www.jds.fr/artistes/k-pop-live-32683_N|K-Pop Live à Béziers (Zinga Zanga)|2027-04-18",
-   "statut": "propose",
-   "vu": "2026-12-23"
-  },
-  {
-   "cle": "https://www.jds.fr/artistes/k-pop-live-32683_N|K-Pop Live à Perpignan (Palais des Congrès)|2027-04-16",
-   "statut": "propose",
-   "vu": "2026-12-23"
-  },
-  {
-   "cle": "https://cultucoree.fr/event/les-aperos-coreens-de-noel-a-paris/|Apéros coréens de Noël (repas au restaurant, pas un événement fan)|2026-12-31",
-   "statut": "refuse",
-   "vu": "2026-12-23"
-  },
-  {
-   "cle": "https://www.nice.fr/noel-a-nice/?paged=2|Animations K-Pop – Play Azur au Village de Noël de Nice|2026-12-30",
-   "statut": "propose",
-   "vu": "2026-12-24"
-  },
-  {
-   "cle": "https://75.agendaculturel.fr/concert/concert-les-chasseresses-de-la-k-pop.html|Les Chasseresses de la K-POP – Théâtre de la Tour Eiffel|2027-01-30",
-   "statut": "propose",
-   "vu": "2026-12-24"
-  },
-  {
-   "cle": "https://www.geeklife.fr/lemans/concours-kpop/|K-Life · concours de danse K-pop au Mans (Geek Life)|2027-01-16",
-   "statut": "propose",
-   "vu": "2026-12-26"
-  },
-  {
-   "cle": "https://www.geeklife.fr/rouen/concours-kpop/|K-Life · concours de danse K-pop à Rouen (Geek Life)|2027-02-13",
-   "statut": "propose",
-   "vu": "2026-12-26"
-  },
-  {
-   "cle": "https://www.geeklife.fr/brest/concours-kpop/|K-Life · concours de danse K-pop à Brest (Geek Life)|2027-03-20",
-   "statut": "propose",
-   "vu": "2026-12-26"
-  },
-  {
-   "cle": "https://www.festivalkoreazur.wixsite.com/festivalkoreazur|Festival KoreAzur 2027 Aix-en-Provence (dates non fixées)|2027",
-   "statut": "refuse",
-   "vu": "2026-12-26"
-  },
-  {
-   "cle": "https://www.jds.fr/marseille/foires-et-salons/foires/japan-expo-sud-marseille-170837_A|Japan Expo Sud Marseille 2027 (dates et K-pop non confirmés)|2027-02",
-   "statut": "refuse",
-   "vu": "2026-12-26"
-  },
-  {
-   "cle": "https://www.eventbrite.fr/e/festival-terres-dasie-2027-edition-coree-entree-gratuite-tickets-2005628195924|Festival Terres d'Asie 2027 – Édition Corée (Saint-Brice-sous-Forêt)|2027-02-13",
-   "statut": "propose",
-   "vu": "2026-12-27"
-  },
-  {
-   "cle": "https://www.nice.fr/agenda/k-pop-mudae/|K-Pop Mudae Nice (passé, 14/11/2026)|2026-11-14",
-   "statut": "refuse",
-   "vu": "2026-12-27"
-  },
-  {
-   "cle": "https://www.lillegrandpalais.com/evenement/festival-123-seollal/|123 Seollal Lille (page = édition 2025, 2027 non confirmé)|2027-01",
-   "statut": "refuse",
-   "vu": "2026-12-27"
-  },
-  {
-   "cle": "https://www.jds.fr/lyon/concerts/k-pop-live-1763639_A|K-Pop Live Lyon Bourse du Travail (date 19/12/2027, hors fenêtre)|2027-12-19",
-   "statut": "refuse",
-   "vu": "2026-12-28"
-  },
-  {
-   "cle": "https://www.kpopisforcoolkids.com/evenements/concert-fanmeeting-kpop-paris|1VERSE Europe Tour Paris (lieu non précisé)|2027-01-28",
-   "statut": "refuse",
-   "vu": "2026-12-28"
-  },
-  {
-   "cle": "https://www.printempscoreen.com/|Festival Printemps Coréen Nantes (mai 2027, dates non annoncées, hors fenêtre)|2027-05",
-   "statut": "refuse",
-   "vu": "2026-12-29"
-  },
-  {
-   "cle": "https://www.kpopdemonhunterstoureurope.com|KPop Demon Hunters Golden World Tour Paris (5 oct. 2027, hors fenêtre)|2027-10-05",
-   "statut": "refuse",
-   "vu": "2026-12-29"
-  },
-  {
-   "cle": "https://www.strasbourg.eu/evenement/-/entity/id/624363779/club-in-europe-2027|CLUB'IN EUROPE 2027 Strasbourg (house/hip-hop, pas K-pop)|2027-01-28",
-   "statut": "refuse",
-   "vu": "2026-12-29"
-  },
-  {
-   "cle": "https://www.jds.fr/artistes/k-pop-live-32683_N|K-Pop Live Bar-le-Duc (hors pôles)|2027-04-24",
-   "statut": "refuse",
-   "vu": "2026-12-29"
-  },
-  {
-   "cle": "https://www.ldlcarena.com/evenement/ateez-lyon-avril-2027/|ATEEZ 5 avril – LDLC Arena (2e date non confirmée, sources contradictoires)|2027-04-05",
-   "statut": "refuse",
-   "vu": "2026-12-30"
-  },
-  {
-   "cle": "https://www.tickettailor.com/events/officialkeventsfr|OfficialKEvents KPOP nights fév. 2027 Lyon/Toulouse/Aix/Paris (soirées club, 18+ probable)|2027-02-12",
-   "statut": "refuse",
-   "vu": "2026-12-30"
-  },
-  {
-   "cle": "https://unidivers.fr/event/k-pop-shadow-hunters-maison-de-la-culture-clermont-ferrand-2027-02-28/|K-Pop Shadow Hunters (Clermont-Ferrand, organisateur et billetterie non précisés)|2027-02-28",
-   "statut": "refuse",
-   "vu": "2026-12-31"
-  }
- ],
- "candidats": [
-  {
-   "id": "v-20261217-1",
-   "city": "Nantes",
-   "by": "44 Danse Studio",
-   "title": "Stage progressif K-Pop – 44 Danse Studio",
-   "type": "cours",
-   "date": "2027-01-31",
-   "time": "11:00",
-   "venue": "44 Danse Studio, 6 rue Gabriel, Nantes (quartier Saint-Jacques)",
-   "price": "45 € à 390 € (selon formule)",
-   "desc": "Un stage K-pop progressif pour apprendre des chorés de tes groupes préférés, du débutant au confirmé, de 11h à 17h45 dans un studio nantais. Idéal pour se lancer ou progresser entre fans !",
-   "url": "https://www.44dansestudio.com/event/stage-progressif-k-pop-8/"
-  },
-  {
-   "id": "v-20261221-1",
-   "city": "Paris",
-   "by": "Koree Event",
-   "title": "Stray Kids Évent – journée fan à Paris",
-   "type": "conv",
-   "date": "2027-01-17",
-   "time": "11:00",
-   "venue": "43 rue Notre-Dame-de-Nazareth, Paris 3e",
-   "price": "29 € (formule Public, cocktail inclus)",
-   "desc": "Une journée 100 % Stray Kids pour les Stays : morceaux et clips en diffusion, sessions d'écoute, un moment Random Dance pour refaire les chorés, plus goodies et animations. De 11h à 20h, avec une formule VIP en option !",
-   "url": "https://shotgun.live/fr/festivals/stray-kids-corner"
-  },
-  {
-   "id": "v-20261222-1",
-   "city": "Marseille",
-   "by": "Confluence Spectacles",
-   "title": "K-Pop Live – le show à Avignon",
-   "type": "live",
-   "date": "2027-04-17",
-   "time": "20:00",
-   "venue": "Confluence Spectacles, 2 place de l'Europe, Avignon",
-   "price": "36 à 45 €",
-   "desc": "Un show K-pop plein de lumières, d'effets spéciaux, d'écrans géants et de chorégraphies, avec des reprises de BTS, Blackpink, Twice, Stray Kids ou Katseye. Pour chanter et danser entre fans (spectacle de reprises, pas les artistes originaux).",
-   "url": "https://www.provenceguide.com/fetes-et-manifestations/avignon/k-pop-live/provence-8060710-1.html"
-  },
-  {
-   "city": "Montpellier",
-   "by": "non précisé",
-   "type": "live",
-   "time": "20:00",
-   "price": "39 € à 45 €",
-   "url": "https://www.jds.fr/artistes/k-pop-live-32683_N",
-   "id": "v-20261223-1",
-   "title": "K-Pop Live – le show à Béziers",
-   "date": "2027-04-18",
-   "venue": "Zinga Zanga, Béziers",
-   "desc": "Le show K-pop en tournée fait étape à Béziers : hits, chorégraphies et ambiance fans pour une soirée à chanter et danser sur tes titres préférés !"
-  },
-  {
-   "city": "Montpellier",
-   "by": "non précisé",
-   "type": "live",
-   "time": "20:00",
-   "price": "39 € à 45 €",
-   "url": "https://www.jds.fr/artistes/k-pop-live-32683_N",
-   "id": "v-20261223-2",
-   "title": "K-Pop Live – le show à Perpignan",
-   "date": "2027-04-16",
-   "venue": "Palais des Congrès, Perpignan",
-   "desc": "Le show K-pop en tournée s'arrête à Perpignan : une soirée de hits et de chorégraphies à partager entre fans, à deux pas de Montpellier."
-  },
-  {
-   "id": "v-20261224-1",
-   "city": "Nice",
-   "by": "Play Azur (Ville de Nice)",
-   "title": "Animations K-Pop au Village de Noël de Nice",
-   "type": "dance",
-   "date": "2026-12-30",
-   "time": "15:00",
-   "venue": "Village de Noël, Jardin Albert 1er, Nice",
-   "price": "Gratuit",
-   "desc": "Un mercredi après-midi 100 % K-pop sous les illuminations de Noël ! Atelier d'initiation à la choré à 15h, puis random play dance vers 16h : tu suis les chorés de tes groupes préférés avec les autres fans. Gratuit et ouvert à tous, viens avec tes potes !",
-   "url": "https://www.nice.fr/noel-a-nice/?paged=2"
-  },
-  {
-   "id": "v-20261224-2",
-   "city": "Paris",
-   "by": "Space Whale Production (d'après Oazis)",
-   "title": "Les Chasseresses de la K-POP – concert de reprises",
-   "type": "live",
-   "date": "2027-01-30",
-   "time": "15:00",
-   "venue": "Théâtre de la Tour Eiffel, 4 square Rapp, Paris 7e",
-   "price": "dès 25 €",
-   "desc": "Une heure de reprises K-pop façon KPop Demon Hunters : trio vocal, danse, jeux de lumière et piano live. Spectacle familial dès 3 ans, parfait pour y aller avec les petits frères et sœurs ! Deuxième séance le dimanche 31 janvier à 15h. Non affilié au film ni à Netflix.",
-   "url": "https://75.agendaculturel.fr/concert/concert-les-chasseresses-de-la-k-pop.html"
-  },
-  {
-   "id": "v-20261226-1",
-   "city": "Nantes",
-   "by": "JCK Production (Geek Life)",
-   "title": "K-Life · concours de danse K-pop – étape Le Mans (Geek Life)",
-   "type": "dance",
-   "date": "2027-01-16",
-   "time": "14:00",
-   "venue": "Centre des Expositions, 1 avenue du Parc des Expositions, Le Mans",
-   "price": "Entrée salon : non précisé",
-   "desc": "Ton crew rêve de grande scène ? Le Mans accueille une étape du concours K-Life pendant le festival Geek Life : groupes de 2 à 7 danseurs, jury de pros, 500 € à gagner et ticket pour la finale nationale à Caen. Passages dès 14h, résultats à 16h. Inscriptions gratuites jusqu'au 9 janvier, sur dossier avec vidéo. Et si tu viens juste kiffer, c'est le spectacle !",
-   "url": "https://www.geeklife.fr/lemans/concours-kpop/"
-  },
-  {
-   "id": "v-20261226-2",
-   "city": "Rouen",
-   "by": "JCK Production (Geek Life)",
-   "title": "K-Life · concours de danse K-pop – étape Rouen (Geek Life)",
-   "type": "dance",
-   "date": "2027-02-13",
-   "time": "14:00",
-   "venue": "Parc Expo Rouen Normandie, 46 avenue des Canadiens, Le Grand-Quevilly",
-   "price": "Entrée salon : non précisé",
-   "desc": "Le concours de danse K-pop K-Life pose ses enceintes sur la grande scène de Geek Life Rouen ! Groupes de 2 à 7 danseurs, jury de pros (technique, tenues, présence scénique), 500 € pour le podium et une place en finale nationale à Caen. Passages dès 14h, résultats à 16h. Inscriptions gratuites jusqu'au 6 février.",
-   "url": "https://www.geeklife.fr/rouen/concours-kpop/"
-  },
-  {
-   "id": "v-20261226-3",
-   "city": "Rennes",
-   "by": "JCK Production (Geek Life)",
-   "title": "K-Life · concours de danse K-pop – étape Brest (Geek Life)",
-   "type": "dance",
-   "date": "2027-03-20",
-   "time": "14:00",
-   "venue": "Brest Expo, Parc des Expositions de Penfeld, Guilers (près de Brest)",
-   "price": "Entrée salon dès 14 €",
-   "desc": "Bretagne, à vos chorés ! Le concours K-Life fait étape à Brest pendant Geek Life : groupes de 2 à 7 danseurs, jury de pros, 500 € pour le podium et ticket pour la finale nationale à Caen. Passages dès 14h, résultats à 16h. Inscriptions gratuites jusqu'au 13 mars.",
-   "url": "https://www.geeklife.fr/brest/concours-kpop/"
-  },
-  {
-   "id": "v-20261227-1",
-   "city": "Paris",
-   "by": "Blender Magazine",
-   "title": "Festival Terres d'Asie 2027 · Édition Corée",
-   "type": "conv",
-   "date": "2027-02-13",
-   "time": "12:00",
-   "venue": "Gymnase Intercommunal Lionel Terray, Saint-Brice-sous-Forêt (95)",
-   "price": "Gratuit (réservation obligatoire)",
-   "desc": "Un week-end (13 et 14 février) 100 % Corée et K-pop : showcases d'artistes et dédicaces, random dance, quiz K-pop, scène dance cover, DJ sets, stands de créateurs et street food asiatique. Entrée gratuite, mais pense à réserver ton billet sur Eventbrite !",
-   "url": "https://www.eventbrite.fr/e/festival-terres-dasie-2027-edition-coree-entree-gratuite-tickets-2005628195924"
-  }
- ]
+  "vus": [
+    {
+      "cle": "https://www.zenithdelille.com/en/event/k-pop-forever/|K-POP Forever – le show au Zénith de Lille|2026-12-22",
+      "statut": "propose",
+      "vu": "2026-11-28"
+    },
+    {
+      "cle": "https://www.ldlcarena.com/evenement/k-pop-forever-lyon-decembre-2026/|K-Pop Forever ! à la LDLC Arena|2026-12-27",
+      "statut": "propose",
+      "vu": "2026-11-28"
+    },
+    {
+      "cle": "https://www.koreantoursfestival.com/|Korean Tours Festival – 3e édition|2027-02-26",
+      "statut": "propose",
+      "vu": "2026-11-28"
+    },
+    {
+      "cle": "https://www.44dansestudio.com/stages-intensifs-k-pop/|Stage intensif K-pop (week-end)|2027-03-06",
+      "statut": "propose",
+      "vu": "2026-11-28"
+    },
+    {
+      "cle": "https://www.kpopisforcoolkids.com/event-details/ive-5th-anniversary-2-au-3-decembre-2026|IVE 5th Anniversary – fan-event au Kick Café|2026-12-02",
+      "statut": "publie",
+      "vu": "2026-11-29"
+    },
+    {
+      "cle": "https://www.kpopisforcoolkids.com/event-details/sunghoon-niki-birthdays-5-au-6-decembre-2026|SUNGHOON & NIKI (ENHYPEN) – Birthdays au Kick Café|2026-12-05",
+      "statut": "publie",
+      "vu": "2026-11-29"
+    },
+    {
+      "cle": "https://www.kpopisforcoolkids.com/event-details/newbeat-1er-idol-barista-a-paris-lundi-14-decembre-2026|NEWBEAT – 1er idol barista à Paris|2026-12-14",
+      "statut": "publie",
+      "vu": "2026-11-29"
+    },
+    {
+      "cle": "https://altselection.ouest-france.fr/seventeen-enhypen-txt-illit-hybe-ouvre-une-boutique-a-paris-juste-avant-noel/|Holiday House : pop-up HYBE MUSIC GROUP à la Fnac Ternes|2026-12-17",
+      "statut": "publie",
+      "vu": "2026-11-29"
+    },
+    {
+      "cle": "https://www.coree-culture.org/?lang=fr|K-Zone – espace K-lifestyle au Centre Culturel Coréen|2026-12-01",
+      "statut": "publie",
+      "vu": "2026-11-29"
+    },
+    {
+      "cle": "https://billetterie-indigo-productions.tickandlive.com/reserver/k-pop-forever/144536|K-Pop Forever ! à l'Arkéa Arena|2026-12-13",
+      "statut": "propose",
+      "vu": "2026-11-30"
+    },
+    {
+      "cle": "https://www.fnacspectacles.com/en/event/k-pop-forever-tournee-zenith-de-nantes-metropole-21054301/|K-Pop Forever ! au Zénith de Nantes|2026-12-14",
+      "statut": "propose",
+      "vu": "2026-11-30"
+    },
+    {
+      "cle": "https://www.frequence-sud.fr/art-113805-k-pop_forever___marseille|K-Pop Forever ! au Dôme de Marseille|2026-12-28",
+      "statut": "propose",
+      "vu": "2026-11-30"
+    },
+    {
+      "cle": "https://spectacles.bleucitron.net/reserver/k-pop-forever-zenith-toulouse/8289|K-Pop Forever ! au Zénith de Toulouse|2026-12-29",
+      "statut": "propose",
+      "vu": "2026-11-30"
+    },
+    {
+      "cle": "https://www.jds.fr/montpellier/spectacles/k-pop-forever-tournee-1279465_A|K-Pop Forever ! au Zénith Sud|2026-12-30",
+      "statut": "propose",
+      "vu": "2026-11-30"
+    },
+    {
+      "cle": "https://www.zenith-strasbourg.fr/evenement/k-pop-sensations/|K-Pop Sensations au Zénith de Strasbourg|2027-03-05",
+      "statut": "propose",
+      "vu": "2026-11-30"
+    },
+    {
+      "cle": "https://www.zenith-de-rouen.com/evenement/k-pop-sensations/|K-Pop Sensations au Zénith de Rouen|2027-03-07",
+      "statut": "propose",
+      "vu": "2026-11-30"
+    },
+    {
+      "cle": "https://www.explorenicecotedazur.com/en/event/k-pop-forever/|K-Pop Forever ! au Palais Nikaïa|2027-03-16",
+      "statut": "propose",
+      "vu": "2026-11-30"
+    },
+    {
+      "cle": "https://www.kpopisforcoolkids.com/event-details/mcnd-concert-event-8-au-9-decembre-2026|MCND Concert Event – fan-event au Kick Café|2026-12-08",
+      "statut": "propose",
+      "vu": "2026-12-01"
+    },
+    {
+      "cle": "https://www.kpopisforcoolkids.com/event-details/kisu-idol-barista-a-paris-mardi-8-decembre-2026|KISU Idol Barista à Paris|2026-12-08",
+      "statut": "propose",
+      "vu": "2026-12-01"
+    },
+    {
+      "cle": "https://www.kpopisforcoolkids.com/event-details/verivery-concert-event-10-au-11-decembre-2026|VERIVERY Concert Event – fan-event au Kick Café|2026-12-10",
+      "statut": "propose",
+      "vu": "2026-12-01"
+    },
+    {
+      "cle": "https://www.kpopisforcoolkids.com/event-details/kim-seokjin-birthday-18-au-20-decembre-2026|KIM SEOKJIN (BTS) Birthday au Kick Café|2026-12-18",
+      "statut": "propose",
+      "vu": "2026-12-01"
+    },
+    {
+      "cle": "https://www.kpopisforcoolkids.com/event-details/kim-tae-hyung-birthday-28-au-30-decembre-2026|KIM TAE-HYUNG (V, BTS) Birthday au Kick Café|2026-12-28",
+      "statut": "propose",
+      "vu": "2026-12-01"
+    },
+    {
+      "cle": "https://cultucoree.fr/event/boutique-ephemere-de-noel-coreenne-a-saint-brieuc/|Boutique éphémère de Noël coréenne à Saint-Brieuc|2026-12-01",
+      "statut": "propose",
+      "vu": "2026-12-01"
+    },
+    {
+      "cle": "https://dlgaming.fr/d-awards-2027-a-paris-la-premiere-ceremonie-k-pop-en-europe-aura-lieu-en-janvier-idA4786.html|D Awards Paris 2027 – première cérémonie K-pop en Europe|2027-01-15",
+      "statut": "propose",
+      "vu": "2026-12-02"
+    },
+    {
+      "cle": "https://shotgun.live/fr/festivals/marche-de-noel-coreen|Marché de Noël coréen – Village Coréen|2026-12-06",
+      "statut": "propose",
+      "vu": "2026-12-03"
+    },
+    {
+      "cle": "https://www.accorarena.com/fr/programmation/2026-27-aespa-live-toursynkcomplaexity--ccab2|aespa LIVE TOUR – SYNK : COMPLAEXITY à l'Accor Arena|2027-02-02",
+      "statut": "propose",
+      "vu": "2026-12-03"
+    },
+    {
+      "cle": "https://www.fnacspectacles.com/event/k-pop-forever-tournee-la-seine-musicale-boulogne-billancourt-21076318/|K-Pop Forever ! à La Seine Musicale|2026-12-18",
+      "statut": "propose",
+      "vu": "2026-12-03"
+    },
+    {
+      "cle": "https://billetterie-indigo-productions.tickandlive.com/tournee/k-pop-forever|K-Pop Forever ! au Liberté de Rennes|2026-12-12",
+      "statut": "propose",
+      "vu": "2026-12-04"
+    },
+    {
+      "cle": "https://label-ln.trium.fr/fr/t/-/event/64762|K-Pop Forever au Zénith de Dijon|2026-12-20",
+      "statut": "propose",
+      "vu": "2026-12-04"
+    },
+    {
+      "cle": "https://www.parisladefense.com/en/news/events/enhyphen-concert-paris-defense-arena-saturday-february-27-2027|ENHYPEN en concert à la Plenitude Arena|2027-02-27",
+      "statut": "propose",
+      "vu": "2026-12-05"
+    },
+    {
+      "cle": "https://www.jds.fr/lyon/spectacles/spectacle-musical/k-pop-shadow-hunters-tournee-1387898_A|K-Pop Shadow Hunters (Lyon)|2027-01-03",
+      "statut": "refuse",
+      "vu": "2026-12-05"
+    },
+    {
+      "cle": "https://shotgun.live/events/newbeat-break-the-sound-paris|NEWBEAT – Break The Sound à Paris|2026-12-15",
+      "statut": "propose",
+      "vu": "2026-12-06"
+    },
+    {
+      "cle": "https://shotgun.live/events/ntx-2027-europe-tour-x-connect-paris|NTX – 2027 Europe Tour « X:Connect » à Paris|2027-01-20",
+      "statut": "propose",
+      "vu": "2026-12-06"
+    },
+    {
+      "cle": "https://www.jds.fr/paris/concerts/pop-folk/2026-verivery-concert-give-me-five-keep-that-vibe-europe-1717238_A|VERIVERY – Give Me Five, Keep That Vibe (Europe) au Bataclan|2026-12-11",
+      "statut": "propose",
+      "vu": "2026-12-06"
+    },
+    {
+      "cle": "https://www.jds.fr/paris/concerts/pop-folk/evnne-fan-concert-one-take-europe-1787456_A|EVNNE – fan-concert « One Take » Europe au Bataclan|2027-02-14",
+      "statut": "propose",
+      "vu": "2026-12-06"
+    },
+    {
+      "cle": "https://www.ticketmaster.fr/fr/manifestation/k-pop-forever-billet/idmanif/653406/idtier/27206069|K-Pop Forever ! au Zénith de Toulon|2027-03-17",
+      "statut": "propose",
+      "vu": "2026-12-06"
+    },
+    {
+      "cle": "https://www.fnacspectacles.com/en/event/k-pop-forever-tournee-zenith-de-saint-etienne-21475047/|K-Pop Forever ! au Zénith de Saint-Étienne|2027-03-18",
+      "statut": "propose",
+      "vu": "2026-12-06"
+    },
+    {
+      "cle": "https://agenda-des-sorties.com/detail.php?id=337520|K-Pop Forever ! à Tours|2027-03-09",
+      "statut": "propose",
+      "vu": "2026-12-06"
+    },
+    {
+      "cle": "https://billetterie-lesdernierscouches.tickandlive.com/reserver/k-pop-forever/153681|K-Pop Sensations au Zénith d'Auvergne|2027-03-11",
+      "statut": "propose",
+      "vu": "2026-12-08"
+    },
+    {
+      "cle": "https://www.fnacspectacles.com/event/justb-k-pop-rave-2027-europe-tour-le-bataclan-22391402/|JUSTB – K-POP Rave 2027 Europe Tour|2027-02-26",
+      "statut": "propose",
+      "vu": "2026-12-08"
+    },
+    {
+      "cle": "https://www.paris.fr/activites/k-pop-123396|K-pop – cours hebdo Paris Anim' Oudiné|2026-12-16",
+      "statut": "propose",
+      "vu": "2026-12-10"
+    },
+    {
+      "cle": "https://www.helloasso.com/associations/dance-club-de-voiron/evenements/saison-2026-2027-stages-de-k-pop-avec-jessis|Stages K-pop Voiron/Coublevie|2026-12-12",
+      "statut": "refuse",
+      "vu": "2026-12-10"
+    },
+    {
+      "cle": "https://www.tickettailor.com/events/officialkeventsfr/|OfficialKEvents KPOP night (18+)|2026",
+      "statut": "refuse",
+      "vu": "2026-12-10"
+    },
+    {
+      "cle": "https://75.agendaculturel.fr/concert/k-pop-sensations.html|K-Pop Sensations au Zénith de Paris La Villette|2027-03-14",
+      "statut": "propose",
+      "vu": "2026-12-11"
+    },
+    {
+      "cle": "https://www.jds.fr/artistes/k-pop-superstars-32505_N|K-Pop Superstars au Zénith d'Amiens|2027-03-21",
+      "statut": "propose",
+      "vu": "2026-12-11"
+    },
+    {
+      "cle": "https://www.fnacspectacles.com/event/d-awards-after-le-nama-22206393/|D-Awards After – Le Nama Paris (cérémonie D Awards annulée le 8/12, statut incertain)|2027-01-17",
+      "statut": "refuse",
+      "vu": "2026-12-11"
+    },
+    {
+      "cle": "https://www.cenon.fr/a-la-une/agenda/stage-de-urban-dance-kpop-house-shuflfe-mois-de-la-danse-2027|Stage de danse K-pop – Mois de la danse 2027 (Cenon)|2027-01-16",
+      "statut": "propose",
+      "vu": "2026-12-12"
+    },
+    {
+      "cle": "https://www.visiterlyon.com/sortir/l-agenda/musique-concerts/ateez|ATEEZ – World Tour 2027 « ZERO TO ALL » à la LDLC Arena|2027-04-04",
+      "statut": "propose",
+      "vu": "2026-12-12"
+    },
+    {
+      "cle": "https://www.paris.fr/activites/k-pop-124819|K-pop – cours hebdo Paris Anim' Hautefeuille|2026-12-16",
+      "statut": "propose",
+      "vu": "2026-12-15"
+    },
+    {
+      "cle": "https://www.123seollal.com|1,2,3 Seollal Lille (dates provisoires non confirmées)|2027-01-16",
+      "statut": "refuse",
+      "vu": "2026-12-15"
+    },
+    {
+      "cle": "https://www.44dansestudio.com/event/stage-progressif-k-pop-8/|Stage progressif K-Pop (Nantes)|2027-01-31",
+      "statut": "propose",
+      "vu": "2026-12-17"
+    },
+    {
+      "cle": "https://cultucoree.fr/event/d-awards-2027-paris/|D Awards Paris 2027 (annulé, selon Cultu'Corée)|2027-01-15",
+      "statut": "refuse",
+      "vu": "2026-12-17"
+    },
+    {
+      "cle": "https://www.bataclan.fr/evenement/adela_2027-01-22_en|Adéla – Red Bottoms Tour (artiste non K-pop)|2027-01-22",
+      "statut": "refuse",
+      "vu": "2026-12-19"
+    },
+    {
+      "cle": "https://www.jds.fr/artistes/wild-wild-27324_N|WILD WILD (spectacle de danse, pas K-pop)|2027-03-08",
+      "statut": "refuse",
+      "vu": "2026-12-19"
+    },
+    {
+      "cle": "https://www.eventbrite.co.uk/e/oceanfromtheblue-back-to-blue-europe-tour-2027-paris-tickets-1999948061489|OCEANFROMTHEBLUE – Back To Blue à La Bellevilloise (non vérifié)|2027-03-14",
+      "statut": "refuse",
+      "vu": "2026-12-19"
+    },
+    {
+      "cle": "https://www.jds.fr/paris/foires-et-salons/foires/korea-expo-paris-853230_A|Korea Expo Paris 2027 (17-19 juin, hors fenêtre 4 mois)|2027-06-17",
+      "statut": "refuse",
+      "vu": "2026-12-20"
+    },
+    {
+      "cle": "https://www.jds.fr/marseille/foires-et-salons/foires/japan-expo-sud-marseille-170837_A|Japan Expo Sud 2027 (date non confirmée)|2027-02",
+      "statut": "refuse",
+      "vu": "2026-12-20"
+    },
+    {
+      "cle": "https://shotgun.live/fr/festivals/stray-kids-corner|Stray Kids Évent – journée fan à Paris (Koree Event)|2027-01-17",
+      "statut": "propose",
+      "vu": "2026-12-21"
+    },
+    {
+      "cle": "https://www.provenceguide.com/fetes-et-manifestations/avignon/k-pop-live/provence-8060710-1.html|K-Pop Live à Confluence Spectacles (Avignon)|2027-04-17",
+      "statut": "propose",
+      "vu": "2026-12-22"
+    },
+    {
+      "cle": "https://www.jds.fr/bordeaux/concerts/k-pop-live-1761320_A|K-Pop Live au Pin Galant (Mérignac) – hors fenêtre 4 mois|2027-05-06",
+      "statut": "refuse",
+      "vu": "2026-12-22"
+    },
+    {
+      "cle": "https://75.agendaculturel.fr/concert/kpop-night.html|Kpop Night au Dôme de Paris – hors fenêtre 4 mois|2027-05-05",
+      "statut": "refuse",
+      "vu": "2026-12-22"
+    },
+    {
+      "cle": "https://www.jds.fr/toulouse/concerts/k-pop-live-1761062_A|K-Pop Live à Muret – hors fenêtre 4 mois|2027-05-07",
+      "statut": "refuse",
+      "vu": "2026-12-22"
+    },
+    {
+      "cle": "https://www.visiterlyon.com/sortir/l-agenda/foires-et-salons/japan-touch-haru-geek-touch|Japan Touch Haru Lyon (culture japonaise uniquement, hors fenêtre)|2027-04-24",
+      "statut": "refuse",
+      "vu": "2026-12-22"
+    },
+    {
+      "cle": "https://www.jds.fr/artistes/k-pop-live-32683_N|K-Pop Live à Béziers (Zinga Zanga)|2027-04-18",
+      "statut": "propose",
+      "vu": "2026-12-23"
+    },
+    {
+      "cle": "https://www.jds.fr/artistes/k-pop-live-32683_N|K-Pop Live à Perpignan (Palais des Congrès)|2027-04-16",
+      "statut": "propose",
+      "vu": "2026-12-23"
+    },
+    {
+      "cle": "https://cultucoree.fr/event/les-aperos-coreens-de-noel-a-paris/|Apéros coréens de Noël (repas au restaurant, pas un événement fan)|2026-12-31",
+      "statut": "refuse",
+      "vu": "2026-12-23"
+    },
+    {
+      "cle": "https://www.nice.fr/noel-a-nice/?paged=2|Animations K-Pop – Play Azur au Village de Noël de Nice|2026-12-30",
+      "statut": "propose",
+      "vu": "2026-12-24"
+    },
+    {
+      "cle": "https://75.agendaculturel.fr/concert/concert-les-chasseresses-de-la-k-pop.html|Les Chasseresses de la K-POP – Théâtre de la Tour Eiffel|2027-01-30",
+      "statut": "propose",
+      "vu": "2026-12-24"
+    },
+    {
+      "cle": "https://www.geeklife.fr/lemans/concours-kpop/|K-Life · concours de danse K-pop au Mans (Geek Life)|2027-01-16",
+      "statut": "propose",
+      "vu": "2026-12-26"
+    },
+    {
+      "cle": "https://www.geeklife.fr/rouen/concours-kpop/|K-Life · concours de danse K-pop à Rouen (Geek Life)|2027-02-13",
+      "statut": "propose",
+      "vu": "2026-12-26"
+    },
+    {
+      "cle": "https://www.geeklife.fr/brest/concours-kpop/|K-Life · concours de danse K-pop à Brest (Geek Life)|2027-03-20",
+      "statut": "propose",
+      "vu": "2026-12-26"
+    },
+    {
+      "cle": "https://www.festivalkoreazur.wixsite.com/festivalkoreazur|Festival KoreAzur 2027 Aix-en-Provence (dates non fixées)|2027",
+      "statut": "refuse",
+      "vu": "2026-12-26"
+    },
+    {
+      "cle": "https://www.jds.fr/marseille/foires-et-salons/foires/japan-expo-sud-marseille-170837_A|Japan Expo Sud Marseille 2027 (dates et K-pop non confirmés)|2027-02",
+      "statut": "refuse",
+      "vu": "2026-12-26"
+    },
+    {
+      "cle": "https://www.eventbrite.fr/e/festival-terres-dasie-2027-edition-coree-entree-gratuite-tickets-2005628195924|Festival Terres d'Asie 2027 – Édition Corée (Saint-Brice-sous-Forêt)|2027-02-13",
+      "statut": "propose",
+      "vu": "2026-12-27"
+    },
+    {
+      "cle": "https://www.nice.fr/agenda/k-pop-mudae/|K-Pop Mudae Nice (passé, 14/11/2026)|2026-11-14",
+      "statut": "refuse",
+      "vu": "2026-12-27"
+    },
+    {
+      "cle": "https://www.lillegrandpalais.com/evenement/festival-123-seollal/|123 Seollal Lille (page = édition 2025, 2027 non confirmé)|2027-01",
+      "statut": "refuse",
+      "vu": "2026-12-27"
+    },
+    {
+      "cle": "https://www.jds.fr/lyon/concerts/k-pop-live-1763639_A|K-Pop Live Lyon Bourse du Travail (date 19/12/2027, hors fenêtre)|2027-12-19",
+      "statut": "refuse",
+      "vu": "2026-12-28"
+    },
+    {
+      "cle": "https://www.kpopisforcoolkids.com/evenements/concert-fanmeeting-kpop-paris|1VERSE Europe Tour Paris (lieu non précisé)|2027-01-28",
+      "statut": "refuse",
+      "vu": "2026-12-28"
+    },
+    {
+      "cle": "https://www.printempscoreen.com/|Festival Printemps Coréen Nantes (mai 2027, dates non annoncées, hors fenêtre)|2027-05",
+      "statut": "refuse",
+      "vu": "2026-12-29"
+    },
+    {
+      "cle": "https://www.kpopdemonhunterstoureurope.com|KPop Demon Hunters Golden World Tour Paris (5 oct. 2027, hors fenêtre)|2027-10-05",
+      "statut": "refuse",
+      "vu": "2026-12-29"
+    },
+    {
+      "cle": "https://www.strasbourg.eu/evenement/-/entity/id/624363779/club-in-europe-2027|CLUB'IN EUROPE 2027 Strasbourg (house/hip-hop, pas K-pop)|2027-01-28",
+      "statut": "refuse",
+      "vu": "2026-12-29"
+    },
+    {
+      "cle": "https://www.jds.fr/artistes/k-pop-live-32683_N|K-Pop Live Bar-le-Duc (hors pôles)|2027-04-24",
+      "statut": "refuse",
+      "vu": "2026-12-29"
+    },
+    {
+      "cle": "https://www.ldlcarena.com/evenement/ateez-lyon-avril-2027/|ATEEZ 5 avril – LDLC Arena (2e date non confirmée, sources contradictoires)|2027-04-05",
+      "statut": "refuse",
+      "vu": "2026-12-30"
+    },
+    {
+      "cle": "https://www.tickettailor.com/events/officialkeventsfr|OfficialKEvents KPOP nights fév. 2027 Lyon/Toulouse/Aix/Paris (soirées club, 18+ probable)|2027-02-12",
+      "statut": "refuse",
+      "vu": "2026-12-30"
+    },
+    {
+      "cle": "https://unidivers.fr/event/k-pop-shadow-hunters-maison-de-la-culture-clermont-ferrand-2027-02-28/|K-Pop Shadow Hunters (Clermont-Ferrand, organisateur et billetterie non précisés)|2027-02-28",
+      "statut": "refuse",
+      "vu": "2026-12-31"
+    },
+    {
+      "cle": "https://provence-alpes-cotedazur.com/en/things-to-do/events/all-events/concert-k-pop-forever-toulon-en-6677008/|K-Pop Sensations Toulon|2027-03-17",
+      "statut": "propose",
+      "vu": "2027-01-01"
+    },
+    {
+      "cle": "https://www.citizenkid.com/sortie/k-pop-forever-a1071458|K-Pop Forever Zénith d'Auvergne Cournon|2027-03-11",
+      "statut": "propose",
+      "vu": "2027-01-01"
+    },
+    {
+      "cle": "https://www.helloasso.com/associations/litchee/adhesions/press-play-marseille-annee-2026-27|Press Play Marseille adhésion annuelle (pas de date/lieu précis)",
+      "statut": "refuse",
+      "vu": "2027-01-01"
+    },
+    {
+      "cle": "https://www.kpop-france.com/ou-vivre-la-kpop-en-france/|Kpop Night Dôme de Paris 5 mai 2027 (hors fenêtre)|Kpop Night 2027-05-05",
+      "statut": "refuse",
+      "vu": "2027-01-01"
+    }
+  ],
+  "candidats": [
+    {
+      "id": "v-20261221-1",
+      "city": "Paris",
+      "by": "Koree Event",
+      "title": "Stray Kids Évent – journée fan à Paris",
+      "type": "conv",
+      "date": "2027-01-17",
+      "time": "11:00",
+      "venue": "43 rue Notre-Dame-de-Nazareth, Paris 3e",
+      "price": "29 € (formule Public, cocktail inclus)",
+      "desc": "Une journée 100 % Stray Kids pour les Stays : morceaux et clips en diffusion, sessions d'écoute, un moment Random Dance pour refaire les chorés, plus goodies et animations. De 11h à 20h, avec une formule VIP en option !",
+      "url": "https://shotgun.live/fr/festivals/stray-kids-corner"
+    },
+    {
+      "id": "v-20261222-1",
+      "city": "Marseille",
+      "by": "Confluence Spectacles",
+      "title": "K-Pop Live – le show à Avignon",
+      "type": "live",
+      "date": "2027-04-17",
+      "time": "20:00",
+      "venue": "Confluence Spectacles, 2 place de l'Europe, Avignon",
+      "price": "36 à 45 €",
+      "desc": "Un show K-pop plein de lumières, d'effets spéciaux, d'écrans géants et de chorégraphies, avec des reprises de BTS, Blackpink, Twice, Stray Kids ou Katseye. Pour chanter et danser entre fans (spectacle de reprises, pas les artistes originaux).",
+      "url": "https://www.provenceguide.com/fetes-et-manifestations/avignon/k-pop-live/provence-8060710-1.html"
+    },
+    {
+      "city": "Montpellier",
+      "by": "non précisé",
+      "type": "live",
+      "time": "20:00",
+      "price": "39 € à 45 €",
+      "url": "https://www.jds.fr/artistes/k-pop-live-32683_N",
+      "id": "v-20261223-1",
+      "title": "K-Pop Live – le show à Béziers",
+      "date": "2027-04-18",
+      "venue": "Zinga Zanga, Béziers",
+      "desc": "Le show K-pop en tournée fait étape à Béziers : hits, chorégraphies et ambiance fans pour une soirée à chanter et danser sur tes titres préférés !"
+    },
+    {
+      "city": "Montpellier",
+      "by": "non précisé",
+      "type": "live",
+      "time": "20:00",
+      "price": "39 € à 45 €",
+      "url": "https://www.jds.fr/artistes/k-pop-live-32683_N",
+      "id": "v-20261223-2",
+      "title": "K-Pop Live – le show à Perpignan",
+      "date": "2027-04-16",
+      "venue": "Palais des Congrès, Perpignan",
+      "desc": "Le show K-pop en tournée s'arrête à Perpignan : une soirée de hits et de chorégraphies à partager entre fans, à deux pas de Montpellier."
+    },
+    {
+      "id": "v-20261224-1",
+      "city": "Nice",
+      "by": "Play Azur (Ville de Nice)",
+      "title": "Animations K-Pop au Village de Noël de Nice",
+      "type": "dance",
+      "date": "2026-12-30",
+      "time": "15:00",
+      "venue": "Village de Noël, Jardin Albert 1er, Nice",
+      "price": "Gratuit",
+      "desc": "Un mercredi après-midi 100 % K-pop sous les illuminations de Noël ! Atelier d'initiation à la choré à 15h, puis random play dance vers 16h : tu suis les chorés de tes groupes préférés avec les autres fans. Gratuit et ouvert à tous, viens avec tes potes !",
+      "url": "https://www.nice.fr/noel-a-nice/?paged=2"
+    },
+    {
+      "id": "v-20261224-2",
+      "city": "Paris",
+      "by": "Space Whale Production (d'après Oazis)",
+      "title": "Les Chasseresses de la K-POP – concert de reprises",
+      "type": "live",
+      "date": "2027-01-30",
+      "time": "15:00",
+      "venue": "Théâtre de la Tour Eiffel, 4 square Rapp, Paris 7e",
+      "price": "dès 25 €",
+      "desc": "Une heure de reprises K-pop façon KPop Demon Hunters : trio vocal, danse, jeux de lumière et piano live. Spectacle familial dès 3 ans, parfait pour y aller avec les petits frères et sœurs ! Deuxième séance le dimanche 31 janvier à 15h. Non affilié au film ni à Netflix.",
+      "url": "https://75.agendaculturel.fr/concert/concert-les-chasseresses-de-la-k-pop.html"
+    },
+    {
+      "id": "v-20261226-1",
+      "city": "Nantes",
+      "by": "JCK Production (Geek Life)",
+      "title": "K-Life · concours de danse K-pop – étape Le Mans (Geek Life)",
+      "type": "dance",
+      "date": "2027-01-16",
+      "time": "14:00",
+      "venue": "Centre des Expositions, 1 avenue du Parc des Expositions, Le Mans",
+      "price": "Entrée salon : non précisé",
+      "desc": "Ton crew rêve de grande scène ? Le Mans accueille une étape du concours K-Life pendant le festival Geek Life : groupes de 2 à 7 danseurs, jury de pros, 500 € à gagner et ticket pour la finale nationale à Caen. Passages dès 14h, résultats à 16h. Inscriptions gratuites jusqu'au 9 janvier, sur dossier avec vidéo. Et si tu viens juste kiffer, c'est le spectacle !",
+      "url": "https://www.geeklife.fr/lemans/concours-kpop/"
+    },
+    {
+      "id": "v-20261226-2",
+      "city": "Rouen",
+      "by": "JCK Production (Geek Life)",
+      "title": "K-Life · concours de danse K-pop – étape Rouen (Geek Life)",
+      "type": "dance",
+      "date": "2027-02-13",
+      "time": "14:00",
+      "venue": "Parc Expo Rouen Normandie, 46 avenue des Canadiens, Le Grand-Quevilly",
+      "price": "Entrée salon : non précisé",
+      "desc": "Le concours de danse K-pop K-Life pose ses enceintes sur la grande scène de Geek Life Rouen ! Groupes de 2 à 7 danseurs, jury de pros (technique, tenues, présence scénique), 500 € pour le podium et une place en finale nationale à Caen. Passages dès 14h, résultats à 16h. Inscriptions gratuites jusqu'au 6 février.",
+      "url": "https://www.geeklife.fr/rouen/concours-kpop/"
+    },
+    {
+      "id": "v-20261226-3",
+      "city": "Rennes",
+      "by": "JCK Production (Geek Life)",
+      "title": "K-Life · concours de danse K-pop – étape Brest (Geek Life)",
+      "type": "dance",
+      "date": "2027-03-20",
+      "time": "14:00",
+      "venue": "Brest Expo, Parc des Expositions de Penfeld, Guilers (près de Brest)",
+      "price": "Entrée salon dès 14 €",
+      "desc": "Bretagne, à vos chorés ! Le concours K-Life fait étape à Brest pendant Geek Life : groupes de 2 à 7 danseurs, jury de pros, 500 € pour le podium et ticket pour la finale nationale à Caen. Passages dès 14h, résultats à 16h. Inscriptions gratuites jusqu'au 13 mars.",
+      "url": "https://www.geeklife.fr/brest/concours-kpop/"
+    },
+    {
+      "id": "v-20261227-1",
+      "city": "Paris",
+      "by": "Blender Magazine",
+      "title": "Festival Terres d'Asie 2027 · Édition Corée",
+      "type": "conv",
+      "date": "2027-02-13",
+      "time": "12:00",
+      "venue": "Gymnase Intercommunal Lionel Terray, Saint-Brice-sous-Forêt (95)",
+      "price": "Gratuit (réservation obligatoire)",
+      "desc": "Un week-end (13 et 14 février) 100 % Corée et K-pop : showcases d'artistes et dédicaces, random dance, quiz K-pop, scène dance cover, DJ sets, stands de créateurs et street food asiatique. Entrée gratuite, mais pense à réserver ton billet sur Eventbrite !",
+      "url": "https://www.eventbrite.fr/e/festival-terres-dasie-2027-edition-coree-entree-gratuite-tickets-2005628195924"
+    },
+    {
+      "id": "v-20270101-1",
+      "city": "Marseille",
+      "by": "Zénith Toulon Oméga Live (organisateur non précisé)",
+      "title": "K-Pop Sensations – concert tribute au Zénith de Toulon",
+      "type": "live",
+      "date": "2027-03-17",
+      "time": "19:30",
+      "venue": "Zénith Toulon, bd du Commandant Nicolas, Toulon",
+      "price": "54–74 €",
+      "desc": "Une soirée concert-hommage pour chanter les tubes de la K-pop avec les copines et copains ! Un spectacle live sur les hits de groupes cultes, dans la grande salle du Zénith de Toulon. Parfait pour une sortie fans dans le Var.",
+      "url": "https://provence-alpes-cotedazur.com/en/things-to-do/events/all-events/concert-k-pop-forever-toulon-en-6677008/"
+    },
+    {
+      "id": "v-20270101-2",
+      "city": "Clermont-Ferrand",
+      "by": "Les Derniers Couches",
+      "title": "K-Pop Forever – concert au Zénith d'Auvergne",
+      "type": "live",
+      "date": "2027-03-11",
+      "time": "19:30",
+      "venue": "Zénith d'Auvergne, Cournon-d'Auvergne",
+      "price": "à partir de 54 €",
+      "desc": "Le show K-pop Forever fait escale près de Clermont-Ferrand ! Une soirée concert-hommage qui reprend les plus gros hits de la K-pop, à vivre en groupe avec toute la commu.",
+      "url": "https://www.citizenkid.com/sortie/k-pop-forever-a1071458"
+    }
+  ]
 }
