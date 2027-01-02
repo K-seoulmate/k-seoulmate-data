@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T16:46:37.521Z",
+ "updated": "2027-01-02T04:46:39.955Z",
  "poll": {
-  "q": "Ton vœu K-pop pour 2027 ? 🎆",
+  "q": "Quel comeback de janvier t'attire le plus ? 💿",
   "o": [
-   "Voir mon groupe en concert 🎤",
-   "Un comeback surprise 💿",
-   "Un MV toutes les semaines 🎬",
-   "Un trophée pour mon bias 🏆"
+   "IU · 6e album 💜",
+   "ZEROBASEONE · « Fine Control » ⚡",
+   "Lee Know · débuts solo « KNOW » 🔥",
+   "UNB · retour après 8 ans 💫"
   ]
  },
  "events": [
@@ -62,6 +62,84 @@
   }
  ],
  "posts": [
+  {
+   "id": "n500",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "TXT",
+   "title": "TXT boucle 2026 sur les trois grandes cérémonies de fin d’année 🎤",
+   "at": "2027-01-01T06:00:00Z",
+   "c": "#60a5fa",
+   "txt": "TXT a terminé l’année sur les trois shows de fin d’année des grandes chaînes coréennes, avec un dernier passage au Gayo Daejejeon de MBC le 31 décembre. Au programme : des scènes en sous-unités et en solo, dont Soobin et Beomgyu, ou Yeonjun avec Sungchan. Le groupe reprend sa tournée « STEAL THE WIND » au Tokyo Dome les 7 et 8 janvier 🌬️",
+   "url": "https://www.allkpop.com/article/2027/01/txt-sweep-koreas-three-big-year-end-shows-with-tokyo-dome-up-next-week",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/311926/web_data/_1798763226_t-hdr.jpg"
+  },
+  {
+   "id": "n501",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "SEVENTEEN · Jeonghan",
+   "title": "Jeonghan (SEVENTEEN) devient ambassadeur PUMA pour l’Asie-Pacifique 👟",
+   "at": "2027-01-02T01:20:00Z",
+   "c": "#f472b6",
+   "txt": "PUMA a nommé Jeonghan de SEVENTEEN ambassadeur Asie-Pacifique le 1er janvier, aux côtés de ROSÉ, A$AP Rocky et Skepta pour la ligne Sportstyle. Sa première campagne, tournée dans les rues de Séoul, met en avant la Suede Classic rouge, une basket née en 1968 ✨",
+   "url": "https://www.allkpop.com/article/2027/01/seventeens-jeonghan-becomes-pumas-asia-pacific-ambassador-with-a-stroll-through-seoul-alleys",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2027/01/content/010625/web_data/_1798802775_pu-hdr.jpg"
+  },
+  {
+   "id": "n502",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "BTS · RM",
+   "title": "RM répond aux fans qui réclament de l’anglais en live : « Nous sommes coréens » 💬",
+   "at": "2027-01-02T01:40:00Z",
+   "c": "#a78bfa",
+   "txt": "Lors de son live Weverse du 1er janvier, RM a expliqué qu’il parlerait coréen parce qu’il est coréen, et anglais quand il en aurait envie. Il a demandé aux fans d’être attentifs, car ces demandes mettent aussi la pression sur les autres artistes qui font des lives. Il a répété son message en anglais à la fin, et dit vouloir se ressourcer avant la reprise de la tournée de BTS en février 💜",
+   "url": "https://www.allkpop.com/article/2027/01/btss-rm-pushes-back-at-fans-demanding-english-on-livestream-we-are-korean",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2027/01/content/012004/web_data/_1798851909_rm-hdr.jpg"
+  },
+  {
+   "id": "n503",
+   "kind": "news",
+   "vtype": "Coulisses",
+   "artist": "SEVENTEEN · ASTRO",
+   "title": "Wonwoo, Cha Eun Woo, Woozi… ces idols qui reviennent du service en 2027 🪖",
+   "at": "2027-01-02T03:00:00Z",
+   "c": "#34d399",
+   "txt": "Au moins huit stars de la K-pop terminent leur service militaire en 2027 : Wonwoo (SEVENTEEN) le 2 janvier, Cha Eun Woo (ASTRO) le 27 janvier, Woozi le 14 mars, Rowoon le 26 avril, Doyoung et Jungwoo le 7 juin, puis Kang Daniel et I.M le 8 août. Hoshi est déjà rentré plus tôt après une blessure au genou 🎉",
+   "url": "https://www.allkpop.com/article/2027/01/seventeens-wonwoo-and-astros-cha-eun-woo-lead-the-idols-returning-from-service-in-2027",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2027/01/content/010822/web_data/_1798809763_ce-hdr.jpg"
+  },
+  {
+   "id": "n504",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "JYP Entertainment",
+   "title": "JYP fête ses 30 ans avec JYP SHIKGOO, une famille de quatre mascottes 🎈",
+   "at": "2027-01-02T02:20:00Z",
+   "c": "#fbbf24",
+   "txt": "JYP Entertainment ouvre son année anniversaire le 1er janvier avec JYP SHIKGOO, quatre personnages originaux. Les deux héros, Gonggibani et Soribani, s’inspirent de la célèbre phrase de J.Y. Park sur le chant, « moitié air, moitié son ». Ils sont accompagnés de KongTTeok et BBoraengi ✨",
+   "url": "https://www.allkpop.com/article/2027/01/jyp-turns-jy-parks-half-air-half-sound-line-into-mascots-for-30th-anniversary",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2027/01/content/010656/web_data/_1798804636_jc-hdr.jpg"
+  },
+  {
+   "id": "n505",
+   "kind": "news",
+   "vtype": "Actu",
+   "artist": "izna · MEOVV",
+   "title": "izna et MEOVV échangent leurs titres sur la scène du Gayo Daejejeon de MBC 🔄",
+   "at": "2027-01-01T18:20:00Z",
+   "c": "#2dd4bf",
+   "txt": "Le 31 décembre au Gayo Daejejeon de MBC, izna et MEOVV ont échangé leurs chansons, izna se séparant en deux sous-unités pour l’occasion. izna a aussi clos l’année sur les shows de KBS et SBS, avant sa tournée au Japon en mars (Fukuoka, Tokyo, Nagoya, Osaka) 🎶",
+   "url": "https://www.allkpop.com/article/2027/01/izna-and-meovv-swap-hits-at-mbc-year-end-show-before-march-japan-tour",
+   "src": "allkpop",
+   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/311951/web_data/_1798764744_z-hdr.jpg"
+  },
   {
    "id": "c11",
    "kind": "live",
@@ -325,32 +403,6 @@
    "img": "https://d.kpopstarz.com/en/full/661811/boyz.jpg"
   },
   {
-   "id": "n410",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "Fin.K.L",
-   "title": "Fin.K.L : Lee Hyori se confie avant le grand retour du groupe 💗",
-   "at": "2026-12-29T08:00:00Z",
-   "c": "#f472b6",
-   "txt": "Lee Hyori a partagé un long message sur le compte du studio de yoga qu’elle dirige, remerciant ses élèves pour leur soutien. Côté Fin.K.L, le show de retrouvailles « NOW FIN.K.L » aura lieu le 21 janvier à l’Arena de Jangchung, à Séoul : leur première rencontre sur scène avec les fans en 22 ans. La série « Fin.K.L Company » démarre le 15 janvier sur KBS2.",
-   "url": "https://www.allkpop.com/article/2026/12/lee-hyori-admits-she-has-been-physically-struggling-ahead-of-finkls-long-awaited-comeback",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/290045/web_data/allkpop_1798523173_lee-hyori-finkl-comeback-hdr.jpg"
-  },
-  {
-   "id": "n411",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BESTie · RESCENE",
-   "title": "SBS Entertainment Awards : BESTie et RESCENE sur scène le 30 décembre 🎤",
-   "at": "2026-12-29T07:00:00Z",
-   "c": "#a78bfa",
-   "txt": "BESTie, dont « Love Condition » remonte les classements 13 ans après sa sortie, et RESCENE, qui reprendra « Pretty Girl » de KARA, se produiront aux SBS Entertainment Awards, en direct le 30 décembre à 20 h 50 (heure de Séoul). Jung Seung Hwan chantera aussi en duo avec Kim So Yeon.",
-   "url": "https://www.allkpop.com/article/2026/12/chart-climbing-bestie-and-rescene-to-perform-at-2026-sbs-entertainment-awards",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/290020/web_data/allkpop_1798521615_rescene-bestie-sbs-awards-hdr.jpg"
-  },
-  {
    "id": "v103",
    "kind": "video",
    "vtype": "MV",
@@ -389,45 +441,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/282206/web_data/allkpop_1798513631_nouera-toast-mv-teaser-hdr.jpg"
   },
   {
-   "kind": "news",
-   "c": "#60a5fa",
-   "id": "n420",
-   "vtype": "Actu",
-   "artist": "YG Entertainment",
-   "title": "YG annonce un nouveau boys band et un nouveau girl group pour 2027 🚀",
-   "at": "2026-12-30T00:39:47Z",
-   "txt": "YG Entertainment a annoncé le 30 décembre son projet de lancer un nouveau groupe masculin et un nouveau groupe féminin en 2027. Côté filles, le projet connu sous le nom « NEXT MONSTER » compte pour l'instant Evelli, Chanya et Kayci ; les membres du groupe de garçons n'ont pas encore été dévoilés. Yang Hyun Suk supervise ces débuts tout en préparant de nouveaux albums pour TREASURE et BABYMONSTER.",
-   "url": "https://www.soompi.com/article/1901436wpp/yg-announces-plans-to-debut-new-boy-group-and-girl-group-in-2027",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/30093720/20261013210549_yg.png"
-  },
-  {
-   "kind": "news",
-   "c": "#60a5fa",
-   "id": "n421",
-   "vtype": "Actu",
-   "artist": "KBS Drama Awards",
-   "title": "KBS Drama Awards 2026 : rendez-vous le 31 décembre, sans grand favori 🏆",
-   "at": "2026-12-30T04:19:09Z",
-   "txt": "Les KBS Drama Awards 2026 seront diffusés en direct sur KBS2 le 31 décembre à 19 h 15 (heure coréenne), depuis le KBS Hall à Séoul. Jang Sung Kyu, Choi Sooyoung (Girls' Generation) et Moon Sang Min animeront la soirée. D'après un aperçu de StarNews relayé par KpopStarz, aucun drame de la chaîne ne s'impose clairement pour le grand prix cette année.",
-   "url": "https://www.kpopstarz.com/articles/323755/20261229/2026-kbs-drama-awards-broadcast-hosts-grand-prize.htm",
-   "src": "KpopStarz",
-   "img": "https://d.kpopstarz.com/en/full/1727756/2026-kbs-drama-awards.jpg"
-  },
-  {
-   "kind": "news",
-   "c": "#60a5fa",
-   "id": "n422",
-   "vtype": "Coulisses",
-   "artist": "TWS",
-   "title": "TWS passe le million d’exemplaires avec « NO TRAGEDY » 🎉",
-   "at": "2026-12-29T23:01:28Z",
-   "txt": "Le 5e mini-album de TWS, « NO TRAGEDY », a dépassé 1,11 million d'exemplaires vendus la première semaine : une première pour le groupe. Au Japon, le single « SODA SODA » (sorti le 4 août) est aussi certifié double platine par la RIAJ, une première là-bas également. Belle façon de finir l'année !",
-   "url": "https://www.kpopstarz.com/articles/323748/20261229/tws-2026-million-seller-double-platinum-japan.htm",
-   "src": "KpopStarz",
-   "img": "https://d.kpopstarz.com/en/full/1727748/tws-soda-soda-performance-film.jpg"
-  },
-  {
    "id": "v104",
    "kind": "video",
    "vtype": "Single",
@@ -439,32 +452,6 @@
    "url": "https://www.youtube.com/results?search_query=MODYSSEY+Winter+After+Winter+MV",
    "src": "Recherche YouTube",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/261823/1798327427-image.png"
-  },
-  {
-   "id": "n431",
-   "kind": "news",
-   "vtype": "Coulisses",
-   "artist": "EXO",
-   "title": "EXO : SM confirme le départ de Chen, Baekhyun et Xiumin le 8 janvier 2027",
-   "at": "2026-12-30T03:15:03Z",
-   "c": "#f472b6",
-   "txt": "Le 30 décembre, SM Entertainment a annoncé que Chen, Baekhyun et Xiumin ne feront plus partie d’EXO à partir du 8 janvier 2027, date de fin de leurs contrats. L’utilisation des noms EXO et EXO-CBX prend fin au même moment. EXO continue avec six membres : Suho, Chanyeol, D.O., Kai, Sehun et Lay. Un désaccord sur les frais de répartition des revenus avait déjà été rapporté par les médias coréens.",
-   "url": "https://www.koreatimes.co.kr/entertainment/20261230/sm-says-chen-baekhyun-and-xiumin-will-no-longer-be-exo-members-in-2027",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/12/30/8ab49c48-7d65-48c8-8d7d-19df94f244fc.jpg"
-  },
-  {
-   "id": "n432",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ILLIT",
-   "title": "ILLIT : le girl group K-pop le plus écouté sur Spotify en 2026 🎧",
-   "at": "2026-12-30T14:40:00Z",
-   "c": "#60a5fa",
-   "txt": "ILLIT se classe 5e des artistes K-pop les plus écoutés de l’année sur Spotify, la meilleure place pour un girl group K-pop. Le groupe est aussi 6e au classement mondial 2026 de TikTok, et « It’s Me » est 16e du classement annuel de streaming d’Oricon. « Magnetic » a dépassé les 900 millions d’écoutes sur Spotify en octobre 💜",
-   "url": "https://www.allkpop.com/article/2026/12/illit-become-spotifys-most-streamed-k-pop-girl-group-of-2026-ranking-no-5-overall",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/300112/web_data/_1798611150_il-hdr.jpg"
   },
   {
    "id": "cl-20261230",
@@ -493,32 +480,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/291824/web_data/allkpop_1798586689_joshua-24hours-hdr.jpg"
   },
   {
-   "id": "n440",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "ablume (ex-FIFTY FIFTY)",
-   "title": "ablume annonce un mini-album pour le premier semestre 2027 💫",
-   "at": "2026-12-31T03:00:00Z",
-   "c": "#f472b6",
-   "txt": "Saena, Sio et Aran, trio connu sous le nom d’ablume (ex-FIFTY FIFTY), préparent un mini-album pour la première moitié de 2027, après 14 mois sans actualité. Leur agence, MASSIVE E&C, s’est excusée pour ce long silence. Ce sera leur premier retour sans le producteur Ahn Sung Il. Le litige avec leur ancienne agence ATTRAKT se poursuit.",
-   "url": "https://www.allkpop.com/article/2026/12/former-fifty-fifty-trio-ablume-announce-2027-comeback-as-agency-apologizes-for-14-month-hiatus",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/301839/web_data/_1798674130_a-hdr.jpg"
-  },
-  {
-   "id": "n441",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "n Moi (Jellyfish)",
-   "title": "n Moi : Jellyfish dévoile les cinq membres de son nouveau girl group 🚗",
-   "at": "2026-12-31T02:40:00Z",
-   "c": "#a78bfa",
-   "txt": "Jellyfish Entertainment a publié le 29 décembre des trailers individuels qui révèlent les noms des cinq membres de n Moi : Yuon, Natalie, Serin, Tiya et Nara. Les images prolongent le concept sur le thème de la voiture du premier teaser. Le groupe débutera en janvier 2027 et sera le premier girl group de l’agence depuis gugudan.",
-   "url": "https://www.allkpop.com/article/2026/12/jellyfishs-new-girl-group-n-moi-introduce-all-five-members-ahead-of-january-debut",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/301835/web_data/_1798673750_m-hdr.jpg"
-  },
-  {
    "id": "n442",
    "kind": "news",
    "vtype": "Coulisses",
@@ -530,19 +491,6 @@
    "url": "https://www.allkpop.com/article/2026/12/hybe-picked-as-preferred-bidder-for-company-behind-baeksang-and-golden-disc-awards",
    "src": "allkpop",
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/302233/web_data/_1798688031_hb-hdr.jpg"
-  },
-  {
-   "id": "n450",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "Jaehyun (NCT)",
-   "title": "Jaehyun (NCT) annonce sa première tournée solo en Asie 🎤",
-   "at": "2026-12-31T05:57:05Z",
-   "c": "#f472b6",
-   "txt": "Jaehyun lance « NO.001 : STEREO. », sa première tournée solo, avec deux dates à Séoul (KSPO DOME) les 13 et 14 mars 2027. Elle continue ensuite avec 11 concerts au total dans plusieurs villes d'Asie : Kuala Lumpur, Macao, Bangkok, Jakarta, Hong Kong, Tokyo et Kaohsiung. Son deuxième album solo est prévu le 25 janvier 2027. La billetterie de Séoul ouvre le 8 janvier.",
-   "url": "https://www.soompi.com/article/1901763wpp/ncts-jaehyun-announces-first-solo-concert-tour-in-asia-new-album-release-date",
-   "src": "Soompi",
-   "img": "https://0.soompi.io/wp-content/uploads/2026/12/31145645/jaehyun-solo-con-1.jpg"
   },
   {
    "id": "n451",
@@ -569,32 +517,6 @@
    "url": "https://www.soompi.com/article/1901769wpp/n-flyings-kim-jae-hyun-to-sit-out-billboard-korea-night-countdown-due-to-health",
    "src": "Soompi",
    "img": "https://0.soompi.io/wp-content/uploads/2026/12/31151645/n-flying-kim-jae-hyun-1.jpg"
-  },
-  {
-   "id": "n453",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "aespa",
-   "title": "aespa clôt 2026 avec un 8e million de ventes 🎉",
-   "at": "2026-12-31T08:40:00Z",
-   "c": "#818cf8",
-   "txt": "Le 2e album d'aespa, « LEMONADE », dépasse le million d'exemplaires : c'est leur 8e disque à franchir ce cap. Son titre principal a débuté n°50 au classement mondial de Spotify avec 2 189 171 streams, leur meilleur début sur la plateforme, et l'album a atteint la 9e place du Billboard 200. La tournée « SYNK : COMPLæXITY » reprend à Manchester le 14 janvier 2027.",
-   "url": "https://www.allkpop.com/article/2026/12/aespa-close-2026-with-eighth-million-seller-and-highest-spotify-debut-of-their-career",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/310019/web_data/_1798694369_ae-hdr.jpg"
-  },
-  {
-   "id": "n460",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "BTS",
-   "title": "BTS termine 2026 avec 4,83 millions de fans sur 77 concerts complets 💜",
-   "at": "2026-12-31T05:34:03Z",
-   "c": "#c084fc",
-   "txt": "La tournée mondiale « ARIRANG » de BTS a réuni 4,83 millions de fans lors de 77 concerts à guichets fermés dans 30 villes, selon l’agence BigHit Music. À Kuala Lumpur, environ 92 000 personnes par soir ont assisté aux concerts, égalant le record par concert établi à Paris en juillet. Les derniers shows de 2026 ont lieu à Jakarta, et la tournée, prévue sur 97 dates dans 35 villes, reprend en février à Melbourne et Sydney.",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261231/bts-world-tour-draws-483-mil-fans-across-77-sold-out-shows-this-year",
-   "src": "The Korea Times",
-   "img": "https://newsimg.koreatimes.co.kr/2026/12/31/c74b3bd7-367e-45ab-856f-71e6efaea590.jpg"
   },
   {
    "id": "n461",
@@ -701,19 +623,6 @@
    "img": "https://www.allkpop.com/og-image/upload/2026/12/content/311836/web_data/_1798760218_k-hdr.jpg"
   },
   {
-   "id": "n477",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "KiiiKiii",
-   "title": "KiiiKiii en tête du classement Forbes des chansons K-pop les plus saluées de 2026 🏆",
-   "at": "2026-12-31T22:30:00Z",
-   "c": "#fb7185",
-   "txt": "Forbes a publié le 30 décembre sa liste des chansons K-pop les plus saluées de 2026, basée sur plus de 20 classements de fin d’année (Billboard, NME, Rolling Stone…). « 404 (New Era) » de KiiiKiii se classe n°1. Le titre a aussi atteint la 1re place du TOP100 de Melon.",
-   "url": "https://www.allkpop.com/article/2026/12/kiiikiii-tops-forbes-list-of-2026s-most-acclaimed-k-pop-songs-dominating-year-end-rankings-worldwide",
-   "src": "allkpop",
-   "img": "https://www.allkpop.com/og-image/upload/2026/12/content/311527/1798748837-allkpop-header-photo.jpg"
-  },
-  {
    "id": "n478",
    "kind": "news",
    "vtype": "Coulisses",
@@ -735,8 +644,8 @@
    "at": "2027-01-01T00:00:00+09:00",
    "c": "#f59e0b",
    "txt": "Solmi et Jaily, duo de MEPC, sortent leur single album « We go » avec son MV, le 1er janvier à minuit (heure de Séoul). Titre produit par Imperial Bounce, label GBK Entertainment.",
-   "url": "https://www.youtube.com/results?search_query=MEPZ+We+go+MV",
-   "src": "Recherche YouTube",
+   "url": "https://www.youtube.com/watch?v=veEK6BQsgw8",
+   "src": "YouTube (chaîne officielle citée par kpopcomebacks)",
    "img": "https://cdn.topstarnews.net/news/photo/202612/16314745_2132611_4734_crop.jpg"
   },
   {
@@ -777,19 +686,6 @@
    "url": "https://www.koreajoongangdaily.com/entertainment/2027-is-finally-here-bts-other-kpop-artists-share-new-years-greetings/13050406",
    "src": "Korea JoongAng Daily",
    "img": "https://image.koreajoongangdaily.com/13050412.jpg?imageId=13050412&x=0&y=0.33&cropw=100&croph=84.87&panox=0&panoy=0.33&panow=100&panoh=84.87&width=1200&height=683"
-  },
-  {
-   "id": "n481",
-   "kind": "news",
-   "vtype": "Actu",
-   "artist": "RESCENE · MEOVV · tuide",
-   "title": "Nés en 2008 : cinq idols montent sur scène ensemble pour leur passage à l’âge adulte 🎤",
-   "at": "2026-12-31T04:59:26Z",
-   "c": "#a78bfa",
-   "txt": "Pour le MBC Gayo Daejejeon du 31 décembre, May et Zena de RESCENE, Ella de MEOVV ainsi qu’Elena et Jia de tuide partagent une scène spéciale. Toutes sont nées en 2008 et deviennent majeures en 2027. Le titre et le concept n’avaient pas encore été annoncés. Le Korea Herald cite 17 idols qui auront 19 ans en 2027.",
-   "url": "https://www.koreaherald.com/article/10985394",
-   "src": "The Korea Herald",
-   "img": "https://wimg.heraldcorp.com/news/cms/2026/12/31/news-p.v1.20261231.1ab11789d06446f199885c68c9c64237_P2.jpg"
   },
   {
    "id": "n490",
